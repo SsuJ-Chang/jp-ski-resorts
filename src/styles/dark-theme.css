@@ -1,0 +1,507 @@
+/* Shared blue night theme; component overrides below keep the light theme untouched. */
+.site-header__theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid rgba(23, 33, 31, 0.14);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.62);
+  color: #334643;
+  cursor: pointer;
+}
+
+.site-header__theme-toggle svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.site-header__theme-toggle:focus-visible {
+  outline: 2px solid #1d5d64;
+  outline-offset: 2px;
+}
+
+.site-header__theme-toggle:hover {
+  background: #eef7f2;
+  color: #1d5d64;
+}
+
+html[data-theme='light'] .site-header__theme-icon--sun,
+html[data-theme='blue-night'] .site-header__theme-icon--moon {
+  display: none;
+}
+
+html[data-theme='blue-night'] {
+  --night-bg: #0b1726;
+  --night-surface: #15283b;
+  --night-surface-raised: #1d354b;
+  --night-text: #eaf3f8;
+  --night-muted: #a8becd;
+  --night-accent: #79c9de;
+  --night-warm: #f0bd75;
+  --night-glow: rgba(65, 137, 182, 0.2);
+  --night-border: rgba(153, 195, 217, 0.26);
+  color-scheme: dark;
+  background: var(--night-bg);
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body {
+  background:
+    radial-gradient(ellipse 56% 44% at 81% 52%, var(--night-glow), transparent 100%),
+    radial-gradient(ellipse 46% 50% at 4% 96%, color-mix(in srgb, var(--night-glow) 48%, transparent), transparent 100%),
+    linear-gradient(145deg, var(--night-bg), color-mix(in srgb, var(--night-surface) 30%, var(--night-bg)));
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(.site-header__nav a, .site-header__popular-trigger) {
+  color: var(--night-text);
+  text-decoration-color: var(--night-border);
+}
+
+html[data-theme='blue-night'] body :is(.eyebrow, .home-hero__stat, .site-footer, .site-footer__link, .site-footer__contact, .site-footer__divider, .home-map-navigation__hint) {
+  color: var(--night-muted);
+}
+
+html[data-theme='blue-night'] body :is(.home-hero__lead, .home-region-guide__heading h2) {
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .home-hero__title {
+  text-shadow: 0 10px 42px color-mix(in srgb, var(--night-bg) 70%, transparent);
+}
+
+html[data-theme='blue-night'] body :is(.site-search__field, .site-search__toggle, .site-search__submit, .site-header__menu-toggle, .site-header__theme-toggle, .home-hero-search, .home-quick-tag, .search-suggestions) {
+  border-color: var(--night-border);
+  background: color-mix(in srgb, var(--night-surface) 92%, transparent);
+  color: var(--night-text);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+}
+
+html[data-theme='blue-night'] body :is(.home-hero-search input, .site-search__field input, .search-suggestion__name) {
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(.home-hero-search input, .site-search__field input)::placeholder {
+  color: var(--night-muted);
+  opacity: 1;
+}
+
+html[data-theme='blue-night'] body :is(.home-hero-search button, .site-search__submit) {
+  border-color: transparent;
+  background: var(--night-accent);
+  color: var(--night-bg);
+}
+
+html[data-theme='blue-night'] body :is(.home-hero-search button, .site-search__submit):is(:hover, :focus-visible) {
+  background: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .home-quick-tag--learn {
+  --chip-border-hover: var(--night-accent);
+  color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body .home-quick-tag--trip {
+  --chip-border-hover: var(--night-warm);
+  color: var(--night-warm);
+}
+
+html[data-theme='blue-night'] body .home-quick-tag--powder {
+  --chip-border-hover: var(--night-muted);
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(.home-quick-tag, .site-header__theme-toggle):hover {
+  border-color: var(--night-accent);
+  background: var(--night-surface-raised);
+  color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] .site-header__theme-toggle:focus-visible {
+  outline-color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body .map-region {
+  --region-fill: color-mix(in srgb, var(--region-color) 54%, var(--night-surface));
+  --region-fill-hover: color-mix(in srgb, var(--region-color) 72%, var(--night-surface));
+}
+
+html[data-theme='blue-night'] body .map-region path {
+  stroke: #456875;
+}
+
+html[data-theme='blue-night'] body .map-region:is(:hover, :focus-visible) path {
+  stroke: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(.map-region text, .map-region-labels text) {
+  fill: #fff;
+  paint-order: stroke;
+  stroke: rgba(8, 21, 25, 0.66);
+  stroke-width: 2px;
+}
+
+html[data-theme='blue-night'] body :is(.map-region tspan + tspan, .map-region-labels tspan + tspan) {
+  fill: #e9f1f4;
+}
+
+html[data-theme='blue-night'] body :is(.region-strip, .home-map-hover-card) {
+  border-color: var(--night-border);
+  background: var(--night-surface);
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(.region-strip, .home-map-hover-card)::before {
+  background: linear-gradient(120deg,
+    color-mix(in srgb, var(--region-color) 18%, transparent) 0 44%,
+    transparent 44% 60%,
+    color-mix(in srgb, var(--region-color) 28%, transparent) 60% 78%,
+    color-mix(in srgb, var(--region-color) 45%, transparent) 78% 100%);
+  opacity: 1;
+}
+
+html[data-theme='blue-night'] body :is(.region-strip__meta, .region-strip__examples, .home-map-hover-card__meta) {
+  color: var(--night-muted);
+  text-shadow: none;
+}
+
+html[data-theme='blue-night'] body .home-map-hover-card__name {
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .region-strip:is(:hover, :focus-visible) {
+  background: var(--night-surface-raised);
+  outline-color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body :is(.search-suggestion__secondary, .search-suggestion__meta, .search-suggestions__empty, .popular-resort__meta, .popular-resorts__period, .popular-resorts__description) {
+  color: var(--night-muted);
+}
+
+html[data-theme='blue-night'] body :is(.search-suggestion, .search-suggestions__all) {
+  border-color: var(--night-border);
+}
+
+html[data-theme='blue-night'] body :is(.search-suggestion:hover, .search-suggestion:focus-visible, .search-suggestion--active, .search-suggestions__all:hover, .search-suggestions__all:focus-visible) {
+  background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body .search-suggestions__all {
+  color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body :is(.site-footer__link, .site-footer__contact):is(:hover, :focus-visible) {
+  color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body .back-to-top-button {
+  border-color: var(--night-border);
+  background: var(--night-surface);
+  color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body .popular-resorts__dialog {
+  border-color: var(--night-border);
+  background: var(--night-surface);
+  color: var(--night-text);
+  scrollbar-color: var(--night-border) transparent;
+}
+
+html[data-theme='blue-night'] body .popular-resorts__dialog::-webkit-scrollbar-thumb {
+  border-color: var(--night-surface);
+  background: var(--night-border);
+}
+
+html[data-theme='blue-night'] body .popular-resorts__close {
+  border-color: var(--night-border);
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .popular-resorts__close:is(:hover, :focus-visible) {
+  border-color: var(--night-accent);
+  background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body .popular-resort {
+  border-color: var(--night-border);
+}
+
+html[data-theme='blue-night'] body .popular-resort:is(:hover, :focus-visible) {
+  background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body :is(.popular-resort__rank, .popular-resort__data, .popular-resort__change--same) {
+  color: var(--night-muted);
+}
+
+html[data-theme='blue-night'] body .popular-resort--rank-1 {
+  background: linear-gradient(90deg, color-mix(in srgb, var(--night-warm) 18%, transparent), transparent 75%);
+}
+
+html[data-theme='blue-night'] body .popular-resort--rank-1 :is(.popular-resort__rank, .popular-resort__name) {
+  color: var(--night-warm);
+}
+
+html[data-theme='blue-night'] body .popular-resort--rank-2 :is(.popular-resort__rank, .popular-resort__name) {
+  color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body .popular-resort--rank-3 :is(.popular-resort__rank, .popular-resort__name) {
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .popular-resort__change--up { color: #ff9b89; }
+html[data-theme='blue-night'] body .popular-resort__change--down { color: #8bd3ab; }
+html[data-theme='blue-night'] body .popular-resort__change--new { color: var(--night-accent); }
+
+@media (max-width: 820px) {
+  .site-header__theme-toggle {
+    width: 44px;
+    height: 44px;
+  }
+
+  html[data-theme='blue-night'] body .site-header__nav {
+    border: 1px solid var(--night-border);
+    background: var(--night-surface);
+  }
+
+  html[data-theme='blue-night'] body :is(.site-header__nav a, .site-header__popular-trigger):is(:hover, :focus-visible) {
+    background: var(--night-surface-raised);
+    color: var(--night-accent);
+  }
+
+  html[data-theme='blue-night'] body .site-header--menu-open .site-header__menu-toggle {
+    background: var(--night-surface-raised);
+    color: var(--night-accent);
+  }
+}
+
+/* Content pages share the same surface and text scale as the homepage. */
+html[data-theme='blue-night'] body {
+  --color-text-muted: var(--night-muted);
+}
+
+html[data-theme='blue-night'] body :is(
+  .info-panel, .footer-page-card, .resort-card, .ski-area-card,
+  .course-card, .course-level-section, .empty-state, .filter-menu__panel,
+  .filter-menu__footer, .prefecture-link-card, .access-card, .ticket-card,
+  .weather-summary div, .weather-table th, .weather-table td,
+  .external-guide-card, .ski-area-position-map, .ski-area-position-map__node
+) {
+  border-color: var(--night-border);
+  background: var(--night-surface);
+  color: var(--night-text);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.13);
+}
+
+html[data-theme='blue-night'] body :is(
+  .footer-page-card, .resort-card, .ski-area-card, .prefecture-link-card,
+  .ski-area-position-map__node--resort
+):is(:hover, :focus-visible, :focus-within) {
+  border-color: var(--night-accent);
+  background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body :is(
+  .page-heading p:not(.eyebrow), .thanks-lead, .privacy-hero p:not(.eyebrow),
+  .contact-hero p:not(.eyebrow), .about-hero p:not(.eyebrow),
+  .footer-page-card__description, .resort-card p, .ski-area-card p,
+  .ski-area-hero p, .content-body, .fact-list dd, .access-steps,
+  .course-card p, .info-panel p, .empty-state p, .detail-hero__names
+) {
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(
+  .footer-page-card__eyebrow, .thanks-note, .resort-list-summary,
+  .resort-card__meta, .ski-area-card__footer, .ski-area-hero .ski-area-meta,
+  .ski-area-meta__label, .ski-area-map-note, .section-count,
+  .detail-hero__names span, .fact-list dt, .panel-note, .resource-list span,
+  .resource-provider, .access-card__origin, .access-card__note,
+  .ticket-card ul, .ticket-card small, .weather-summary span,
+  .weather-table th, .weather-updated, .subsection-title,
+  .course-level-count, .course-facts dt, .ski-area-position-map__direction,
+  .elevation-mountain__drop, .filter-menu__header span
+) {
+  color: var(--night-muted);
+}
+
+html[data-theme='blue-night'] body :is(
+  .footer-page-card__title, .ski-area-meta__value, .access-card h3,
+  .ticket-card__prices li, .weather-summary strong, .weather-table td,
+  .filter-menu__header strong, .course-facts dd
+) {
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(
+  .text-link, .resort-actions a, .inline-actions a, .listing-toolbar__link,
+  .section-heading-row a, .detail-breadcrumb a:is(:hover, :focus-visible),
+  .ski-area-pill-link, .prefecture-link-card strong, .footer-page-card__link,
+  .link-list a, .fact-list a, .resource-list a, .resource-provider a,
+  .resource-provider a:visited, .resource-detail-link, .course-video-links a,
+  .external-guide-card__link, .external-guide-card h2, .course-level-toggle
+) {
+  color: var(--night-accent);
+  text-decoration-color: var(--night-border);
+}
+
+html[data-theme='blue-night'] body :is(
+  .tag-list span, .ski-area-traits span, .access-card__badges span,
+  .copy-resort-url, .ski-area-pill-link,
+  .footer-page-card__link, .contact-link, .fact-list a.official-link,
+  .filter-menu__button, .filter-option:hover, .filter-option:focus-within
+) {
+  border-color: var(--night-border);
+  background: var(--night-surface-raised);
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .access-steps li::before {
+  background: var(--night-surface-raised);
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(.tag-list span, .ski-area-traits span, .access-card__badges span) {
+  color: var(--night-muted);
+}
+
+html[data-theme='blue-night'] body :is(
+  .footer-page-card__link, .contact-link, .fact-list a.official-link,
+  .copy-resort-url, .ski-area-pill-link
+) {
+  color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body :is(.copy-resort-url--copied, .copy-resort-url--copied:hover) {
+  border-color: var(--night-accent);
+  background: var(--night-accent);
+  color: var(--night-bg);
+}
+
+html[data-theme='blue-night'] body :is(
+  .filter-menu__button, .filter-menu__panel, .filter-menu__footer
+) {
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .filter-menu__chevron {
+  border-color: var(--night-muted);
+}
+
+html[data-theme='blue-night'] body .filter-option {
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .filter-option input {
+  accent-color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body .filter-menu__footer {
+  border-top-color: var(--night-border);
+}
+
+html[data-theme='blue-night'] body .button-link {
+  color: var(--night-muted);
+}
+
+html[data-theme='blue-night'] body .button-primary {
+  border-color: var(--night-accent);
+  background: var(--night-accent);
+  color: var(--night-bg);
+}
+
+html[data-theme='blue-night'] body :is(
+  .course-level-header, .course-video-links, .weather-table th,
+  .weather-table td
+) {
+  border-color: var(--night-border);
+}
+
+html[data-theme='blue-night'] body .access-steps li:not(:last-child)::after {
+  background: var(--night-border);
+}
+
+html[data-theme='blue-night'] body .course-difficulty-chart__pie {
+  background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body .course-difficulty-chart__slice--beginner { --slice-color: #69c991; }
+html[data-theme='blue-night'] body .course-difficulty-chart__slice--intermediate { --slice-color: #8bbde8; }
+html[data-theme='blue-night'] body .course-difficulty-chart__slice--advanced { --slice-color: #d5e2ea; }
+
+html[data-theme='blue-night'] body .course-difficulty-chart__label--beginner { color: #8cddaa; }
+html[data-theme='blue-night'] body .course-difficulty-chart__label--intermediate { color: #a3cdf2; }
+html[data-theme='blue-night'] body .course-difficulty-chart__label--advanced { color: var(--night-text); }
+
+html[data-theme='blue-night'] body .elevation-mountain__shape--top { fill: #3d7f89; }
+html[data-theme='blue-night'] body .elevation-mountain__shape--bottom { fill: #25445d; }
+
+html[data-theme='blue-night'] body .elevation-mountain__value {
+  color: var(--night-text);
+  text-shadow: 0 2px 8px var(--night-bg);
+}
+
+html[data-theme='blue-night'] body .elevation-mountain__ridge { stroke: var(--night-border); }
+
+html[data-theme='blue-night'] body .ski-area-position-map {
+  background:
+    repeating-linear-gradient(45deg, rgba(121, 201, 222, 0.045) 0 1px, transparent 1px 24px),
+    var(--night-surface);
+}
+
+html[data-theme='blue-night'] body .ski-area-position-map__axis {
+  background: linear-gradient(transparent, var(--night-border), transparent);
+}
+
+html[data-theme='blue-night'] body .ski-area-position-map__node--hub {
+  background: #23425e;
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .ski-area-position-map__node--zone {
+  background: #234b4e;
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body :is(.course-level-title, .difficulty-badge) {
+  color: var(--night-text);
+  background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body :is(.course-level-title--beginner, .difficulty-badge--beginner) { background: #27533e; }
+html[data-theme='blue-night'] body :is(.course-level-title--intermediate, .difficulty-badge--intermediate) { background: #244b71; }
+html[data-theme='blue-night'] body :is(.course-level-title--advanced, .course-level-title--expert, .difficulty-badge--advanced, .difficulty-badge--expert) { background: #633c46; }
+html[data-theme='blue-night'] body :is(.course-level-title--ungroomed, .course-level-title--mixed, .difficulty-badge--ungroomed, .difficulty-badge--mixed) { background: #504368; }
+
+html[data-theme='blue-night'] body .rj-opinion {
+  border-left-color: var(--night-accent);
+  color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .rj-opinion__badge {
+  background: var(--night-surface-raised);
+  color: var(--night-accent);
+}
+
+html[data-theme='blue-night'] body .rj-opinion__content code {
+  background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body :is(.rj-opinion__toggle, .collapsible-link-list__toggle) {
+  color: var(--night-muted);
+  text-decoration-color: var(--night-border);
+}
+
+html[data-theme='blue-night'] body :is(.rj-opinion__toggle, .collapsible-link-list__toggle):is(:hover, :focus-visible) {
+  color: var(--night-accent);
+}
+
