@@ -26,7 +26,8 @@ html[data-theme='blue-night'] .site-header__snow-toggle[aria-pressed='true'] {
   color: var(--night-accent);
 }
 
-html[data-theme='light'] .site-header__snow-toggle {
+/* Keep the switch wired up so it can be shown again later. */
+.site-header__snow-toggle {
   display: none;
 }
 
