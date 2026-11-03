@@ -1,5 +1,6 @@
 ---
 import '../styles/dark-theme.css'
+import '../styles/snowfall.css'
 import '../styles/global.css'
 import BackToTopButton from '../components/BackToTopButton.astro'
 import HeaderSearch from '../components/HeaderSearch.astro'
@@ -64,7 +65,7 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
 ---
 
 <!doctype html>
-<html lang="zh-Hant-TW" data-theme="blue-night">
+<html lang="zh-Hant-TW" data-theme="blue-night" data-snow="on">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -75,6 +76,9 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
         if (savedTheme === 'light') {
           document.documentElement.dataset.theme = 'light'
           document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#f7f8f3')
+        }
+        if (localStorage.getItem('jp-ski-snow-enabled') === 'false') {
+          document.documentElement.dataset.snow = 'off'
         }
       } catch {
         // Private browsing can disable local storage; keep the default theme.
@@ -130,6 +134,7 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
     <GoogleAnalytics />
   </head>
   <body class={bodyClass}>
+    <canvas class="snowfall-layer" data-snowfall aria-hidden="true"></canvas>
     <header class="site-header">
       <a class="site-header__brand" href={withBasePath('/')}>
         <img
@@ -155,7 +160,19 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
           <HeaderSearch resortsUrl={resortListPath} searchIndexUrl={searchIndexPath} />
         )}
         <button
-          class="site-header__theme-toggle"
+          class="site-header__icon-toggle site-header__snow-toggle"
+          type="button"
+          aria-label="關閉降雪效果"
+          aria-pressed="true"
+          title="關閉降雪效果"
+          data-snow-toggle
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M12 2l-2.4 2.4M12 2l2.4 2.4M12 22l-2.4-2.4M12 22l2.4-2.4M3.34 7l3.28.88M3.34 7l.88 3.28M20.66 17l-3.28-.88M20.66 17l-.88-3.28M3.34 17l.88-3.28M3.34 17l3.28-.88M20.66 7l-.88 3.28M20.66 7l-3.28.88" />
+          </svg>
+        </button>
+        <button
+          class="site-header__icon-toggle site-header__theme-toggle"
           type="button"
           aria-label="切換為淺色模式"
           aria-pressed="true"
@@ -225,6 +242,7 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
       import '../scripts/deferredEnhancements.ts'
       import '../scripts/mobileHeader.ts'
       import '../scripts/themeToggle.ts'
+      import '../scripts/snowfall.ts'
     </script>
   </body>
 </html>
