@@ -40,14 +40,18 @@ html[data-theme='blue-night'] .site-header__theme-icon--moon {
 
 html[data-theme='blue-night'] {
   --night-bg: #0b1726;
-  --night-surface: #15283b;
-  --night-surface-raised: #1d354b;
+  --night-surface: rgb(20 40 58 / 88%);
+  --night-surface-inset: #081b2a;
+  --night-map-canvas: #123248;
+  --night-surface-raised: rgb(27 54 76 / 92%);
+  --night-surface-hover: rgb(32 65 88 / 96%);
   --night-text: #eaf3f8;
   --night-muted: #a8becd;
   --night-accent: #79c9de;
   --night-warm: #f0bd75;
   --night-glow: rgba(65, 137, 182, 0.2);
-  --night-border: rgba(153, 195, 217, 0.26);
+  --night-border: rgba(153, 195, 217, 0.28);
+  --night-border-strong: rgba(153, 195, 217, 0.42);
   color-scheme: dark;
   background: var(--night-bg);
   color: var(--night-text);
@@ -302,12 +306,34 @@ html[data-theme='blue-night'] body :is(
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.13);
 }
 
+/* Nested content uses explicit semantic layers instead of inheriting its parent's surface. */
+html[data-theme='blue-night'] body :is(
+  .access-card, .ticket-card, .course-card,
+  .prefecture-group .prefecture-link-card, .info-panel .resort-card,
+  .weather-summary div, .weather-table th, .weather-table td
+) {
+  border-color: var(--night-border-strong);
+  background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body .course-level-section {
+  border-color: var(--night-border-strong);
+  background: var(--night-surface-inset);
+}
+
 html[data-theme='blue-night'] body :is(
   .footer-page-card, .resort-card, .ski-area-card, .prefecture-link-card,
   .ski-area-position-map__node--resort
 ):is(:hover, :focus-visible, :focus-within) {
   border-color: var(--night-accent);
   background: var(--night-surface-raised);
+}
+
+html[data-theme='blue-night'] body :is(
+  .prefecture-group .prefecture-link-card, .info-panel .resort-card,
+  .ski-area-position-map__node--resort
+):is(:hover, :focus-visible, :focus-within) {
+  background: var(--night-surface-hover);
 }
 
 html[data-theme='blue-night'] body :is(
@@ -366,8 +392,12 @@ html[data-theme='blue-night'] body :is(
 }
 
 html[data-theme='blue-night'] body .access-steps li::before {
-  background: var(--night-surface-raised);
+  background: var(--night-surface-inset);
   color: var(--night-text);
+}
+
+html[data-theme='blue-night'] body .access-card__badges span {
+  background: var(--night-surface-inset);
 }
 
 html[data-theme='blue-night'] body :is(.tag-list span, .ski-area-traits span, .access-card__badges span) {
@@ -431,7 +461,7 @@ html[data-theme='blue-night'] body .access-steps li:not(:last-child)::after {
 }
 
 html[data-theme='blue-night'] body .course-difficulty-chart__pie {
-  background: var(--night-surface-raised);
+  background: var(--night-surface-inset);
 }
 
 html[data-theme='blue-night'] body .course-difficulty-chart__slice--beginner { --slice-color: #69c991; }
@@ -454,21 +484,39 @@ html[data-theme='blue-night'] body .elevation-mountain__ridge { stroke: var(--ni
 
 html[data-theme='blue-night'] body .ski-area-position-map {
   background:
-    repeating-linear-gradient(45deg, rgba(121, 201, 222, 0.045) 0 1px, transparent 1px 24px),
-    var(--night-surface);
+    radial-gradient(ellipse 70% 56% at 52% 48%, rgb(109 193 222 / 14%), transparent 76%),
+    repeating-linear-gradient(45deg, rgb(174 224 239 / 5.5%) 0 1px, transparent 1px 24px),
+    var(--night-map-canvas);
+  border-color: var(--night-border-strong);
+}
+
+html[data-theme='blue-night'] body .ski-area-position-map::before {
+  background:
+    radial-gradient(circle at 26% 18%, rgb(124 205 233 / 13%), transparent 24%),
+    radial-gradient(circle at 68% 48%, rgb(98 177 202 / 10%), transparent 26%),
+    radial-gradient(circle at 48% 78%, rgb(76 143 184 / 12%), transparent 28%);
+}
+
+html[data-theme='blue-night'] body .ski-area-position-map__node--resort {
+  border-color: rgb(151 210 230 / 46%);
+  background: rgb(30 68 93 / 96%);
+}
+
+html[data-theme='blue-night'] body .ski-area-position-map__node--resort:is(:hover, :focus-visible) {
+  background: rgb(42 91 120 / 98%);
 }
 
 html[data-theme='blue-night'] body .ski-area-position-map__axis {
-  background: linear-gradient(transparent, var(--night-border), transparent);
+  background: linear-gradient(transparent, rgb(74 120 145 / 72%), transparent);
 }
 
 html[data-theme='blue-night'] body .ski-area-position-map__node--hub {
-  background: #23425e;
+  background: rgb(43 94 130 / 96%);
   color: var(--night-text);
 }
 
 html[data-theme='blue-night'] body .ski-area-position-map__node--zone {
-  background: #234b4e;
+  background: rgb(35 95 99 / 96%);
   color: var(--night-text);
 }
 
