@@ -65,6 +65,9 @@ tickets:
   source: https://gala.co.jp/winter/hours-pricing/
   note: 學齡前兒童由一名成人帶同時，前兩名免費；第三名起以小學生票價計。
   earlyBird:
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17258
+      deadline: "2027-03-22"
     - name: 官網一日券（數量限制）
       url: https://gala.co.jp/winter/information/lifttickethayawarisale20261015/
       deadline: "2026-11-30"

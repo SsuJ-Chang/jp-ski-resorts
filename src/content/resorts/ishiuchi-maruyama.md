@@ -66,6 +66,9 @@ tickets:
   source: https://ishiuchi.or.jp/winter/price/
   note: 事前 Web 票最遲須於使用前一日購買；國內事前 Web 票採變動價格。小國中生為 6 ~ 15 歲，長者為 65 歲以上，未就學兒為 4 ~ 6 歲。
   earlyBird:
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17258
+      deadline: "2027-03-22"
     - name: 【完美行 WAmazing】纜車1日券（全天）
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15692
       deadline: "2026-12-14"
