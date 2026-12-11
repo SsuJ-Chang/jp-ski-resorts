@@ -51,6 +51,18 @@ tickets:
   source: https://www.kumanoyu.co.jp/lift/index.html#ticket
   note: 熊之湯限定票價；成人為18至59歲、長者為60歲以上、兒童為0歲至小學生。
   earlyBird:
+    - name: 【完美行 WAmazing】志賀高原熊之湯滑雪場區域限定 滑雪季初期纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15075
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原熊之湯滑雪場區域限定纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15072
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原熊之湯滑雪場區域限定纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15073
+      deadline: "2027-03-30"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原熊之湯滑雪場區域限定纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15074
+      deadline: "2027-03-29"
     - name: 【完美行 WAmazing】【使用QR Code取票】志賀高原熊之湯滑雪場區域限定纜車1日券
       url: https://tw.wamazing.com/snow/items/15071
       deadline: "2026-10-31"

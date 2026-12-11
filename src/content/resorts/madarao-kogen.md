@@ -59,6 +59,12 @@ tickets:
     - name: 【完美行 WAmazing】【早鳥優惠】Mountain Pass 1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15176
       deadline: "2026-12-11"
+    - name: 【完美行 WAmazing】【預售】Mountain Pass1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15177
+      deadline: "2027-03-20"
+    - name: 【完美行 WAmazing】斑尾・杉之原共用 5Days Snow Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15611
+      deadline: "2027-03-23"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0202tk.htm
       deadline: "2026-12-31"
