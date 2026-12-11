@@ -50,6 +50,19 @@ tickets:
   currency: JPY
   source: https://www.fujiten.net/charges/#link04
   note: 官網票價依平日、週末假日／年末年始與特定日區分；所有票種另收 IC 卡保證金 ¥500，歸還卡片後退還。4 歲至小學生適用 Junior，60 歲以上適用 Senior，3 歲以下免費。
+  earlyBird:
+    - name: 【完美行 WAmazing】【平日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16996
+      deadline: "2027-03-19"
+    - name: 【完美行 WAmazing】【週末及國定假日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16997
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16998
+      deadline: "2027-02-23"
+    - name: 【完美行 WAmazing】【適合觀光】觀景纜車來回1次券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16999
+      deadline: "2027-03-19"
   plans:
     - name: 1 日券（平日）
       priceLines:

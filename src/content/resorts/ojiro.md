@@ -51,6 +51,10 @@ tickets:
   currency: JPY
   source: https://weathernews.jp/ski/spot/36321/
   note: 2025-2026 票價摘要；實際販售條件、日期與折扣請以官方公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早上出發一日遊巴士方案】大阪地區來回・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15867
+      deadline: "2026-12-18"
   plans:
     - name: 入場券
       priceLines:

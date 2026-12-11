@@ -53,6 +53,12 @@ tickets:
   source: https://winghills.net/snow/lift/
   note: 主要票種摘要，實際販售日、兒童區與其他時段券請以官方售票資訊為準。
   earlyBird:
+    - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15968
+      deadline: "2027-03-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0199tk.htm
       deadline: "2027-03-07"

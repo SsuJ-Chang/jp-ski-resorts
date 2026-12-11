@@ -40,6 +40,17 @@ season:
   operatingPeriod: 2025/12/13～2026/03/29
   note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33317/
+tickets:
+  earlyBird:
+    - name: 【完美行 WAmazing】【奧中山高原全套方案】餐券・溫泉入浴券・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17148
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】【奧中山高原空手輕鬆玩方案】單板滑雪全套・餐券・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17149
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】【奧中山高原空手輕鬆玩方案】雙板滑雪全套・餐券・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17150
+      deadline: "2027-03-21"
 snowWeather:
   title: 奧中山高原雪況天氣
   provider: Weathernews

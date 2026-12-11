@@ -40,6 +40,12 @@ tickets:
     - name: 【完美行 WAmazing】【超早鳥7折優惠】成人纜車1日券
       url: https://tw.wamazing.com/snow/items/15053
       deadline: "2026-09-30"
+    - name: 【完美行 WAmazing】【預售】成人纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15057
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】【預售】年長者纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15058
+      deadline: "2027-03-28"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0700tk.htm
       deadline: "2026-11-30"

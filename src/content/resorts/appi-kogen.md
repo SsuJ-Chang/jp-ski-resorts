@@ -52,6 +52,16 @@ tickets:
   currency: JPY
   source: https://www.appi.co.jp/snow-mountain-resort/offseason/ticket/
   note: 主要票種摘要；頁面標示金額皆含 ¥500 IC 卡保証金，退卡可退回。兒童為 12 歲以下免費。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16695
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16696
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16697
+      deadline: "2027-03-26"
   plans:
     - name: Blue Pass 1 日券（一般旺季）
       priceLines:
