@@ -60,6 +60,9 @@ tickets:
     - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券（限雙板滑雪）
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15788
       deadline: "2026-12-23"
+    - name: 【完美行 WAmazing】【玩雪專用】兒童樂園入場券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15792
+      deadline: "2027-03-28"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0156tk.htm
       deadline: "2026-12-23"

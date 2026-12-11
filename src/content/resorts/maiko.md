@@ -65,6 +65,36 @@ tickets:
     - name: 【完美行 WAmazing】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15448
       deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15676
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15677
+      deadline: "2027-03-26"
+    - name: 【完美行 WAmazing】雙板滑雪・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15678
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】單板滑雪・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15679
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・配件3件組・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15680
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】單板滑雪・滑雪服・配件3件組・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15681
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】Smile Resort 通用纜車10日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15876
+      deadline: "2027-03-18"
+    - name: 【完美行 WAmazing】【巴士來回・夜間出發】新宿⇔舞子滑雪場・2日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17418
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔舞子滑雪場・3日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17419
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・夜間出發】新宿⇔舞子滑雪場・3日纜車券（4天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17420
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0020tk.htm
       deadline: "2026-12-18"

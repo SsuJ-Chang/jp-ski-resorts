@@ -61,12 +61,27 @@ tickets:
   source: https://www.yuzawakogen.com/winter/tickets/
   note: 全數為含稅價格。成人為國中生以上，兒童為小學生，銀髮為 65 歲以上；纜車乘車券可搭乘湯澤高原纜車，並可於營運期間進入玩雪公園。
   earlyBird:
-    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車1日券
-      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17258
-      deadline: "2027-03-22"
     - name: 【完美行 WAmazing】【早鳥優惠】1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17109
       deadline: "2026-12-17"
+    - name: 【完美行 WAmazing】滑雪用具組租借＋纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17113
+      deadline: "2027-03-25"
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17258
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17259
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17260
+      deadline: "2027-03-20"
+    - name: 【完美行 WAmazing】湯澤溫泉戲雪樂園門票 附空中纜車
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17111
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】【適合觀光】空中纜車來回票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17112
+      deadline: "2027-04-04"
   plans:
     - name: 初滑 / 春季 1 日券
       priceLines:

@@ -59,6 +59,33 @@ tickets:
   source: https://www.yuzawa-nakazato.com/winter/fee/
   note: 官網目前公開 2025-2026 雪季票價；未滿學齡兒童符合條件時可免費搭乘，身心障礙者可購買優惠票。
   earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15471
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】Smile Resort 通用纜車10日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16652
+      deadline: "2027-03-18"
+    - name: 【完美行 WAmazing】【平日】雙板or單板滑雪・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16906
+      deadline: "2027-03-19"
+    - name: 【完美行 WAmazing】【平日】雙板or單板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16907
+      deadline: "2027-03-19"
+    - name: 【完美行 WAmazing】【週末・國定假日】雙板or單板滑雪・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16908
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔湯澤中里滑雪場・3日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17423
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・夜間出發】新宿⇔湯澤中里滑雪場・3日纜車券（4天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17424
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】Angel Gelande雪上自動步道1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16273
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】【玩雪專用】微笑兒童樂園入場券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16276
+      deadline: "2027-03-28"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0046tk.htm
       deadline: "2026-12-18"

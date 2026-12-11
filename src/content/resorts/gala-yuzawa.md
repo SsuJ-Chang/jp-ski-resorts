@@ -65,9 +65,24 @@ tickets:
   source: https://gala.co.jp/winter/hours-pricing/
   note: 學齡前兒童由一名成人帶同時，前兩名免費；第三名起以小學生票價計。
   earlyBird:
+    - name: 【完美行 WAmazing】箱型纜車・吊椅纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16964
+      deadline: "2027-04-04"
+    - name: 【完美行 WAmazing】箱型纜車・吊椅纜車1日券・雙板或單板滑雪・滑雪服・脖圍
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16966
+      deadline: "2027-04-04"
+    - name: 【完美行 WAmazing】【玩雪專用】箱型纜車＆觀光吊椅纜車券・滑雪服・長靴・雪橇・脖圍
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16968
+      deadline: "2027-05-05"
     - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17258
       deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17259
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17258
+      deadline: "2027-03-20"
     - name: 官網一日券（數量限制）
       url: https://gala.co.jp/winter/information/lifttickethayawarisale20261015/
       deadline: "2026-11-30"
