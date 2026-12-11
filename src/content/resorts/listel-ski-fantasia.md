@@ -44,11 +44,6 @@ season:
   hours: 8:30-16:30
   note: 票價頁目前標示為 2025-2026 季；纜車營業時間可能依天候與活動調整，Royal Christi 本季不提供夜間滑雪。
   source: https://www.listel-inawashiro.jp/snow_season/price.php#lift-tickets
-tickets:
-  earlyBird:
-    - name: 【完美行 WAmazing】纜車1日券
-      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15672
-      deadline: "2027-03-28"
 trailMaps:
   - label: Listel Ski Fantasia 雪道資訊
     language: 日本語
@@ -68,6 +63,10 @@ tickets:
   currency: JPY
   source: https://www.listel-inawashiro.jp/snow_season/price.php#lift-tickets
   note: 票價分為一般販售與住宿者優惠；小人為 3 歲至小學生，長者為 60 歲以上。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15672
+      deadline: "2027-03-28"
   plans:
     - name: 1 日券
       priceLines:

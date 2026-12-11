@@ -66,7 +66,7 @@ tickets:
       deadline: "2027-04-03"
     - name: 【完美行 WAmazing】下午券（Afternoon Ticket）
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15253
-      deadline: "2027-034-03"
+      deadline: "2027-04-03"
   plans:
     - name: 1 日券
       priceLines:
