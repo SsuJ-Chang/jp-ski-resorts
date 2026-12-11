@@ -59,6 +59,30 @@ tickets:
     - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15142
       deadline: "2026-12-07"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15143
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15144
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】纜車5小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15145
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車3小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15146
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【網路限定價】雙板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15152
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【網路限定價】雙板滑雪・滑雪服・纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15153
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】【網路限定價】單板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15154
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【網路限定價】單板滑雪・滑雪服・纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15155
+      deadline: "2027-03-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0326tk.htm
       deadline: "2026-12-07"

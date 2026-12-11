@@ -52,6 +52,12 @@ tickets:
   currency: JPY
   source: https://shigakogen.co.jp/winter/lift-price/
   earlyBird:
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原中央區域限定纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15663
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】【快速入場】志賀高原中央區域限定纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15665
+      deadline: "2027-03-31"
     - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15201
       deadline: "2027-03-31"
