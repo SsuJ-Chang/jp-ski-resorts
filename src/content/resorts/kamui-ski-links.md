@@ -56,6 +56,13 @@ tickets:
   currency: JPY
   source: https://www.kamui-skilinks.com/guide/
   note: 另收 IC 卡押金 ¥500，退卡時退還；長者為 65 歲以上，小學生票適用 12 歲以下或小學生。未就學兒童免費，仍需支付卡片押金。
+  earlyBird:
+    - name: 【完美行 WAmazing】北海道Powder Belt共通5日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15011
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15178
+      deadline: "2027-03-31"
   plans:
     - name: 1 日券
       priceLines:
