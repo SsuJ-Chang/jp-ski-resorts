@@ -185,6 +185,9 @@ terrainSummary:
   intermediate: 中級雪道約 40%，Swallow、Seagull 與 Stork 等路線提供壓雪坡面、波浪地形與轉彎練習。
   advanced: 高級雪道約 25%，Dynamic、Condor 與 Eagle 位於頂部未壓雪場域，最大斜度達 33°。
   powder: 約 25% 為未壓雪區域，頂部 off-piste field 可享受粉雪；管理區域外山岳路線需申請並自行承擔額外風險。
+externalGuide:
+  title: Muica Snow Resort，從六日町出發，滑一趟八海山景
+  url: https://www.japowdb.com/zh-tw/resorts/muika-snow-resort/
 ---
 
 Muica Snow Resort 位於新潟縣南魚沼市，設有 12 條雪道與 4 座纜車，標高 348～748m，最大斜度 33°、最長滑行距離 2,812m。最大寬度 200m 的超寬主雪道可眺望八海山與南魚沼市街，初級與中級路線適合家庭及初學者練習；雪場頂部的未壓雪場域則提供 Dynamic、Condor、Eagle 等進階粉雪路線，並設有適合初學者入門的 ROOKIE 雪上公園。
