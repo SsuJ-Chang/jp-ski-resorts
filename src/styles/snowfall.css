@@ -1,0 +1,43 @@
+.snowfall-layer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+html[data-theme='blue-night'][data-snow='on'] .snowfall-layer {
+  display: block;
+}
+
+.site-shell,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+html[data-theme='blue-night'] .site-header__snow-toggle[aria-pressed='false'] {
+  color: var(--night-muted);
+}
+
+html[data-theme='blue-night'] .site-header__snow-toggle[aria-pressed='true'] {
+  color: var(--night-accent);
+}
+
+/* Keep the switch wired up so it can be shown again later. */
+.site-header__snow-toggle {
+  display: none;
+}
+
+html[data-theme='blue-night'][data-snow='on'] .site-footer__inner {
+  width: fit-content;
+  max-width: calc(100% - 24px);
+  padding: 4px 12px;
+  border-radius: 12px;
+  background: rgba(11, 23, 38, 0.78);
+  backdrop-filter: blur(8px);
+}
+
+

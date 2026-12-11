@@ -1,4 +1,6 @@
 ---
+import '../styles/dark-theme.css'
+import '../styles/snowfall.css'
 import '../styles/global.css'
 import BackToTopButton from '../components/BackToTopButton.astro'
 import HeaderSearch from '../components/HeaderSearch.astro'
@@ -73,15 +75,48 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
 ---
 
 <!doctype html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant-TW" data-theme="blue-night" data-snow="on">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1726" />
+    <script is:inline>
+      try {
+        const savedTheme = localStorage.getItem('jp-ski-theme') ?? localStorage.getItem('jp-ski-home-theme')
+        if (savedTheme === 'light') {
+          document.documentElement.dataset.theme = 'light'
+          document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#f7f8f3')
+        }
+        if (localStorage.getItem('jp-ski-snow-enabled') === 'false') {
+          document.documentElement.dataset.snow = 'off'
+        }
+      } catch {
+        // Private browsing can disable local storage; keep the default theme.
+      }
+    </script>
+    <style is:inline>
+      html[data-theme='blue-night'],
+      html[data-theme='blue-night'] body {
+        background: #0b1726;
+        color: #eaf3f8;
+        color-scheme: dark;
+      }
+
+      html[data-theme='light'] {
+        background: #d7ded8;
+        color: #17211f;
+        color-scheme: light;
+      }
+
+      :where(html[data-theme='light'] body) {
+        background: #d7ded8;
+        color: #17211f;
+      }
+    </style>
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={noindex ? 'noindex,nofollow' : 'index,follow'} />
     <meta name="author" content="RJ" />
-    <meta name="theme-color" content="#f7f8f3" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" href={withBasePath('/favicon.ico')} sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href={withBasePath('/favicon-32x32.png')} />
@@ -109,6 +144,7 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
     <GoogleAnalytics />
   </head>
   <body class={bodyClass}>
+    <canvas class="snowfall-layer" data-snowfall aria-hidden="true"></canvas>
     <header class="site-header">
       <a class="site-header__brand" href={withBasePath('/')}>
         <img
@@ -133,6 +169,33 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
         {showHeaderSearch && (
           <HeaderSearch resortsUrl={resortListPath} searchIndexUrl={searchIndexPath} />
         )}
+        <button
+          class="site-header__icon-toggle site-header__snow-toggle"
+          type="button"
+          aria-label="關閉降雪效果"
+          aria-pressed="true"
+          title="關閉降雪效果"
+          data-snow-toggle
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M12 2l-2.4 2.4M12 2l2.4 2.4M12 22l-2.4-2.4M12 22l2.4-2.4M3.34 7l3.28.88M3.34 7l.88 3.28M20.66 17l-3.28-.88M20.66 17l-.88-3.28M3.34 17l.88-3.28M3.34 17l3.28-.88M20.66 7l-.88 3.28M20.66 7l-3.28.88" />
+          </svg>
+        </button>
+        <button
+          class="site-header__icon-toggle site-header__theme-toggle"
+          type="button"
+          aria-label="切換為淺色模式"
+          aria-pressed="true"
+          data-theme-toggle
+        >
+          <svg class="site-header__theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+          </svg>
+          <svg class="site-header__theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z" />
+          </svg>
+        </button>
         <button
           class="site-header__menu-toggle"
           type="button"
@@ -188,6 +251,8 @@ const isHomePage = Astro.url.pathname === withBasePath('/')
     <script>
       import '../scripts/deferredEnhancements.ts'
       import '../scripts/mobileHeader.ts'
+      import '../scripts/themeToggle.ts'
+      import '../scripts/snowfall.ts'
     </script>
   </body>
 </html>
