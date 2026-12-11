@@ -68,6 +68,32 @@ tickets:
   currency: JPY
   source: https://zaomountainresort.com/chrage/
   note: 官方票價分為一般季、尖峰季、春季、開季 / 終盤季；這裡整理一般遊客最常用票種，團體、季票、10 小時券與點數券請以官方頁為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】【巴士去程】成田機場⇒藏王溫泉滑雪場＋1日雪票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15837
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士去程】成田機場⇒藏王溫泉滑雪場＋2日雪票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15838
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士去程】成田機場⇒藏王溫泉滑雪場＋3日雪票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15839
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士去程】成田機場⇒藏王溫泉滑雪場＋4日雪票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15840
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15613
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15614
+      deadline: "2027-03-30"
+    - name: 【完美行 WAmazing】纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15615
+      deadline: "2027-03-29"
+    - name: 【完美行 WAmazing】纜車1日券（兒童用）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15616
+      deadline: "2027-03-31"
+    
   plans:
     - name: 4 小時券
       priceLines:
