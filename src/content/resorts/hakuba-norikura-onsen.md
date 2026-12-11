@@ -40,7 +40,7 @@ contact:
   phone: 0261-82-2821
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/12-2027/4/4（3/22-4/4 僅若栗側營業）
+  operatingPeriod: 2026/12/12～2027/4/4（3/22～4/4 僅若栗側營業）
   hours: 8:00-16:30 左右，依纜車與當日運行公告調整
   note: 官方預定 2026/12/12 開季、2027/4/4 結束；若栗第 3 高速雙人纜車等部分纜車有不同時段，積雪與天候也可能影響開放。
   source: https://www.hakunori.com/ticket/
@@ -55,6 +55,13 @@ tickets:
   currency: JPY
   source: https://www.hakunori.com/ticket/
   note: 2026-2027 票價為白馬乘鞍溫泉與白馬 Cortina 共通票；成人為中學生以上，小學生適用兒童票，未滿 6 歲幼兒在家長陪同下免費。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15125
+      deadline: "2026-12-11"
+    - name: 【完美行 WAmazing】共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15126
+      deadline: "2027-03-14"
   plans:
     - name: 白馬乘鞍・Cortina 共通 1 日券
       priceLines:
@@ -88,10 +95,6 @@ tickets:
         - 兒童（小學生）：¥26,450
         - 長者（60 歲以上）：¥52,670
       note: 未使用且於 2027/1/31 前申請可取消，退款為通常季票價格的 80%。
-  earlyBird:
-    - name: 完美行
-      url: https://tw.wamazing.com/snow/items/15125
-      deadline: "2026-12-11"
 snowWeather:
   title: 白馬乘鞍溫泉雪況天氣
   provider: Weathernews

@@ -43,7 +43,7 @@ contact:
   phone: 0136-46-3111
 season:
   label: 2026-2027
-  operatingPeriod: 2026/11/28-2027/3/31
+  operatingPeriod: 2026/11/28～2027/3/31
   hours: 平日：9:00〜20:00 ※季票始めと3/31は17:00止 假日：9:00〜20:00 ※季票始めと3/31は17:00止 夜滑：16:00〜20:00
   note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
   source: https://rusutsu.com/winter-lift-tickets/
@@ -53,6 +53,13 @@ tickets:
   currency: JPY
   source: https://rusutsu.com/winter-lift-tickets/
   note: 2026-2027 正式雪季票價；線上購票通常較現場優惠，實際販售條件與營業狀況請以官方公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回】札幌市區各飯店出發⇔留壽都渡假村的來回車票・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15849
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回】札幌市區各飯店出發⇔留壽都渡假村的來回車票・午餐券套票（餐券＋纜車1日券）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15850
+      deadline: "2026-12-21"
   plans:
     - name: 25 小時券（一般雪季）
       priceLines:

@@ -22,19 +22,23 @@ const skiAreas = await getPublishedSkiAreas()
 const resortCount = resorts.length
 const homeQuickTags: Array<{
   tag: ResortTag
-  tone: 'learn' | 'trip' | 'powder'
+  tone: 'learn' | 'trip' | 'powder' | 'early_bird'
 }> = [
+  {
+    tag: 'early_bird',
+    tone: 'early_bird',
+  },
   {
     tag: 'beginner_friendly',
     tone: 'learn',
   },
   {
-    tag: 'good_for_first_japan_trip',
-    tone: 'trip',
-  },
-  {
     tag: 'powder',
     tone: 'powder',
+  },
+  {
+    tag: 'good_for_first_japan_trip',
+    tone: 'trip',
   },
 ]
 const regionExampleLimit = 2

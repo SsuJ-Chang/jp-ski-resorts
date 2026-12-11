@@ -49,7 +49,7 @@ contact:
   phone: 025-783-2222
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/18-2027/4/4（預定）
+  operatingPeriod: 2026/12/18～2027/4/4（預定）
   hours: 8:30～17:00
   nightSkiingHours: 2026/12/26-2027/2/27 每日，之後預定至 3 月中旬的週五、週六 16:00-20:00
   note: ハツカ石口、北口與ハツカ石區夜滑資訊尚在準備中；營業期間、時間與開放範圍可能依積雪與天候調整。
@@ -66,15 +66,69 @@ tickets:
   source: https://ishiuchi.or.jp/winter/price/
   note: 事前 Web 票最遲須於使用前一日購買；國內事前 Web 票採變動價格。小國中生為 6 ~ 15 歲，長者為 65 歲以上，未就學兒為 4 ~ 6 歲。
   earlyBird:
-    - name: 纜車1日券（全天）
-      url: https://tw.wamazing.com/snow/items/15692
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17258
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17259
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17259
+      deadline: "2027-03-20"
+    - name: 【完美行 WAmazing】纜車1日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15692
       deadline: "2026-12-14"
-    - name: 纜車2日券（全天）
-      url: https://tw.wamazing.com/snow/items/15693
+    - name: 【完美行 WAmazing】纜車2日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15693
       deadline: "2026-12-14"
-    - name: 纜車1日券×3張（全天）
-      url: https://tw.wamazing.com/snow/items/15694
+    - name: 【完美行 WAmazing】纜車1日券×3張（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15694
       deadline: "2026-12-14"
+    - name: 【完美行 WAmazing】兒童纜車1日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15695
+      deadline: "2027-02-27"
+    - name: 【完美行 WAmazing】纜車1日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15696
+      deadline: "2027-02-27"
+    - name: 【完美行 WAmazing】纜車2日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15697
+      deadline: "2027-02-27"
+    - name: 【完美行 WAmazing】纜車3日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17100
+      deadline: "2027-02-27"
+    - name: 【完美行 WAmazing】纜車4日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17101
+      deadline: "2027-02-27"
+    - name: 【完美行 WAmazing】纜車5日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17102
+      deadline: "2027-02-27"
+    - name: 【完美行 WAmazing】【3月限定】纜車1日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17103
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】【平日成人限定】雙板或單板滑雪租借・纜車1日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17104
+      deadline: "2027-02-27"
+    - name: 【完美行 WAmazing】【平日成人限定】雙板或單板滑雪租借・纜車2日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17105
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】【平日成人限定】雙板或單板滑雪租借・纜車3日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17106
+      deadline: "2027-02-27"
+    - name: 【完美行 WAmazing】【3月平日成人限定】雙板或單板滑雪租借・纜車1日券（全天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17107
+      deadline: "2027-03-25"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔石打丸山滑雪場・2日纜車券（2天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17413
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・夜間出發】新宿⇔石打丸山滑雪場・2日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17414
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔石打丸山滑雪場・3日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17415
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・夜間出發】新宿⇔石打丸山滑雪場・3日纜車券（4天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17416
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0788tk.htm
       deadline: "2026-12-15"
@@ -388,6 +442,9 @@ externalContent:
   - title: 【4K.越後湯沢駅】各スキー場へ行くバスのりばをご案内‼︎【神立舞子石打丸山苗場プリンスホテルシャトルバス発着所|スノボ】EchigoYuzawa Sta. Bus Terminal.Japan
     url: https://www.youtube.com/watch?v=ft3WpoC95rU&t=411s
     note: MIRU tube JAPAN 【Route Guide】
+externalGuide:
+  title: 石打丸山，4,000 公尺長滑道與魚沼平野全景
+  url: https://www.japowdb.com/zh-tw/resorts/ishiuchi-maruyama/
 ---
 
-石打丸山自 1949 年開業，236ha 的雪域自山頂扇狀延伸至中央、北口與ハツカ石三個入口。27 條雪道涵蓋寬緩家庭坡、4,000m 長距離巡航、非壓雪急坡與樹林滑行，並設有分級地形公園；面向魚沼平野與越後群山的開闊視野，讓不同程度的滑行節奏能在同一座山上成立。
+石打丸山自 1949 年開業，236 公頃的雪域自山頂扇狀延伸至中央、北口與ハツカ石三個入口。27 條雪道涵蓋寬緩家庭坡、4,000m 長距離巡航、非壓雪急坡與樹林滑行，並設有分級地形公園；面向魚沼平野與越後群山的開闊視野，讓不同程度的滑行節奏能在同一座山上成立。

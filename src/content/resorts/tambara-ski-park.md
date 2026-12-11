@@ -38,7 +38,7 @@ contact:
   phone: 0278-23-9311
 season:
   label: 2025-2026
-  operatingPeriod: 2026/11/28-2027/05/05
+  operatingPeriod: 2026/11/28～2027/05/05
   hours: 初滑 11/28-12/11 8:30-15:30；旺季平日 12/12-4/4 8:30-16:00／特定日 8:00-16:00；春滑 4/5-4/25 8:00-15:30；GW 7:30-15:00
   note: 特定日包含週末、國定假日與年末年初；營業時間會依積雪與現場狀況調整。
   source: https://www.tambara.co.jp/winter/information/
@@ -54,8 +54,8 @@ tickets:
   source: https://surfsnow.jp/guide/htm/r0170gc2.htm
   note: 成人為國中生以上，兒童為小學生，學齡前兒童為 4 歲以上未就學兒童；長者須年滿 60 歲並出示證件。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0170tk.htm

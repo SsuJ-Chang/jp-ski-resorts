@@ -36,7 +36,7 @@ contact:
   phone: 0278-52-3346
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/06-2026/04/19
+  operatingPeriod: 2025/12/06～2026/04/19
   hours: 旺季平日 8:30-16:00；週末／假日 8:00-16:00；初滑期間 8:30-16:00
   note: 纜車運行時間可能因天候、積雪與日落時間調整，特定日依官方公告為準。
   source: https://www.kawaba.co.jp/lift-prices/
@@ -52,9 +52,12 @@ tickets:
   source: https://www.kawaba.co.jp/lift-prices/
   note: 兒童為小學生與國中生，長者為 50 歲以上；學齡前兒童 2 歲以下可免費入場但需辦理 IC 卡。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17606
+      deadline: "2027-03-28"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0210tk.htm
       deadline: "2026-11-30"

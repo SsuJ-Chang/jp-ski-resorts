@@ -45,7 +45,7 @@ contact:
   phone: 050-1809-2606
 season:
   label: 2026-2027
-  operatingPeriod: 滑走可能日-2027/5/7（1 日券窗口販售自 2026/12/12 起；依積雪狀況調整）
+  operatingPeriod: 2026/12/1～2027/5/7
   hours: 8:00-17:00
   nightSkiingHours: 無夜滑
   note: 官方雪道頁標示滑走可能日至 2027/5/7，實際開放雪道、纜車與春季營業會依積雪、天候及設備狀況調整；2026-2027 雪季取消夜滑。
@@ -61,6 +61,18 @@ tickets:
   source: https://www.tsugaike.gr.jp/snow/price
   note: 2026-2027 官方票價包含窗口券、WEB 早割與取消保障選項；IC 票或季票另收保證金，未滿 6 歲兒童由成人陪同時可免費。2026-2027 雪季不提供夜滑券。
   earlyBird:
+    - name: 【完美行 WAmazing】餐券・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15670
+      deadline: "2027-05-05"
+    - name: 【完美行 WAmazing】【巴士來回 / 一日遊】JR長野站東口⇔HAKUBA VALLEY 栂池高原滑雪場來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17249
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 2日遊】JR長野站東口⇔HAKUBA VALLEY 栂池高原滑雪場來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17250
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回／3日遊】JR長野站東口⇔HAKUBA VALLEY 栂池高原滑雪場來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17251
+      deadline: "2026-12-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0144tk.htm
       deadline: "2026-11-30"

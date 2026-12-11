@@ -60,9 +60,24 @@ tickets:
   source: https://www.princehotels.co.jp/ski/naeba/winter/lift/
   note: 全部票價為含稅價格；成人為國中生以上，小學生以下免費，但須於售票處領取專用票券。Mt. Naeba 券可通用苗場與神樂（神樂、三俣、田代）四區；8 小時券與 4 小時券不可搭乘 Dragondola，也不能使用神樂滑雪場。票價適用期間為 2026/12/18～2027/4/4。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
+    - name: 【完美行 WAmazing】【早鳥優惠】Mt.Naeba1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15918
+      deadline: "2026-12-15"
+    - name: 【完美行 WAmazing】【早鳥優惠】Mt.Naeba2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15919
+      deadline: "2026-12-15"
+    - name: 【完美行 WAmazing】【早鳥優惠】Mt.Naeba3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15920
+      deadline: "2026-12-15"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔苗場滑雪場・2日纜車券（2天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17411
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔苗場滑雪場・3日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17412
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0047tk.htm
       deadline: "2026-11-15"
@@ -111,7 +126,7 @@ courses:
   intermediateRatio: 25
   advancedRatio: 33
   courseInfoPage: https://www.princehotels.co.jp/ski/naeba/winter/coursemap/
-  summary: 苗場擁有約 134ha 的廣大雪場、24 條多樣雪道、2 座雪上公園與 3 座纜車，總滑走距離約 17,986m；高低差約 900m，從初級緩坡到上級非壓雪與地形公園都能找到適合自己的路線。
+  summary: 苗場擁有約 134 公頃的廣大雪場、24 條多樣雪道、2 座雪上公園與 3 座纜車，總滑走距離約 17,986m；高低差約 900m，從初級緩坡到上級非壓雪與地形公園都能找到適合自己的路線。
   details:
   - name: D1 第4高速リフト南側
     difficulty: beginner

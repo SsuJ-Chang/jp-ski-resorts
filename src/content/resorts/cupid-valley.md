@@ -36,7 +36,7 @@ contact:
   phone: 025-593-2041
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/19-2026/3/22
+  operatingPeriod: 2025/12/19～2026/3/22
   hours: 日間 8:30-16:00
   nightSkiingHours: 16:00-20:00（2026/1/2-2/22 的週六與國定假日前一天）
   note: 2026/3/16-3/19 預定休場；夜滑僅於指定日期營業。
@@ -47,8 +47,8 @@ tickets:
   source: https://www.yukidaruma-kogen.com/winter/lift-rental.html#lift
   note: 票券販售至日間 15:45、夜滑 19:45；未就學兒童每位保護者可帶 1 名免費，身心障礙手冊持有人 1 日券半價。
   earlyBird:
-    - name: 完美行
-      url: https://tw.wamazing.com/snow/items/15450
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15450
       deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0150tk.htm

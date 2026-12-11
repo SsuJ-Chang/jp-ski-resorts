@@ -36,7 +36,7 @@ contact:
   phone: 0278-58-2133
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/25-2026/3/22
+  operatingPeriod: 2025/12/25～2026/3/22
   hours: 平日 8:30-16:00；週末及國定假日 8:00-16:00
   note: 官方 2026/3/23 公告 2025-2026 雪季已於 2026/3/22 結束；營業期間與時間可能依天候、積雪與雪道狀況調整。
   source: https://k-hotaka.jp/ogna/
@@ -52,9 +52,15 @@ tickets:
   source: https://k-hotaka.jp/ogna/price/
   note: 票價依官方料金案内頁整理，成人為一般成人，兒童為小學生，長者為 60 歲以上且需證件。纜車券不退費、不取消、不重發；部分券種可能另收 ¥500 保證金，退還 key ticket 時返還。學齡前兒童纜車 1 日券免費但可能需保證金，Snow Escalator 仍需付費。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15622
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】片品村共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
+      deadline: "2027-03-31"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0774tk.htm
       deadline: "2026-12-18"

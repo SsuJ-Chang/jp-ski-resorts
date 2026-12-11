@@ -33,7 +33,7 @@ contact:
   phone: 0267-23-1714
 season:
   label: 2026-2027
-  operatingPeriod: 2026/11/21-2027/4/18
+  operatingPeriod: 2026/11/21～2027/4/18
   hours: 平日 8:30〜16:00；週末及國定假日 8:30〜16:00
   note: 官方公告的預定營業日期；各雪道開放日與實際營運會依積雪與天候調整，出發前請確認官方公告。
   source: https://asama2000.com/slope.html
@@ -48,6 +48,16 @@ tickets:
   currency: JPY
   source: https://asama2000.com/lift.html
   note: 兒童為小學生，中高生與長者（60 歲以上）另有票價；未就學兒童須與監護人同乘纜車並領取纜車票。每月第 1、3 個週日為兒童滑雪日，小學生纜車票免費。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】成人纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15085
+      deadline: "2026-11-20"
+    - name: 【完美行 WAmazing】【一般滑雪季】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15088
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】【春季滑雪】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15089
+      deadline: "2027-04-18"
   plans:
     - name: 開季 1 日券
       priceLines:
@@ -89,10 +99,6 @@ tickets:
       priceLines:
         - 4 歲以上：¥800
       note: 預定 2026/12/22 起，9:00–16:00。
-  earlyBird:
-    - name: 完美行
-      url: https://tw.wamazing.com/snow/items/15085
-      deadline: "2026-11-20"
 snowWeather:
   title: 高峰 Mountain Park 雪況預報
   provider: Weathernews

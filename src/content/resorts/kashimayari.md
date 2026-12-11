@@ -41,7 +41,7 @@ contact:
   phone: 0261-23-1231
 season:
   label: 2026-2027
-  operatingPeriod: 2026-12-12 至 2027-03-22
+  operatingPeriod: 2026-12-12～2027-03-22
   hours: 08:30-16:00
   note: 平日與週末假日的纜車運行時間均為 08:30-16:00；實際開放雪道與纜車仍依當日公告為準。
   source: https://www.kashimayari.net/snow/tickets/
@@ -57,8 +57,8 @@ tickets:
   source: https://www.kashimayari.net/snow/tickets/
   note: 2026-2027 年度票價；IC 卡另收 ¥1,000 保證金，歸還卡片且無損壞或遺失時退還。未就學兒童免費，學生票須出示學生證，官方未販售回數券與半日券。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
   plans:
     - name: 1 日券

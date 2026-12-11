@@ -34,7 +34,7 @@ contact:
   phone: 0267-88-3866
 season:
   label: 2025-2026
-  operatingPeriod: 2025/11/30-2026/4/5
+  operatingPeriod: 2025/11/30～2026/4/5
   hours: 平日 8:45〜16:15；週末及國定假日 8:30〜16:30
   note: 營業期間、營業時間與開放雪道可能依積雪、天候與活動調整，出發前請以官方公告確認。
   source: https://surfsnow.jp/guide/htm/r0840s.htm
@@ -44,6 +44,12 @@ tickets:
   source: https://yachiho-kogen.com/ski/charge.html
   note: 票價依官方頁整理；成人為 18〜49 歲，高中生 / Middle 為高中生與 50 歲以上，兒童為國中生以下，幼兒為學齡前兒童。年末年始 12/29〜1/3 適用週末及國定假日料金。
   earlyBird:
+    - name: 【完美行 WAmazing】優惠券・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15710
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【玩雪專用】纜車1次券・雪鞋及滑雪服租借
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15711
+      deadline: "2027-03-22"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0840tk.htm
       deadline: "2026-11-30"

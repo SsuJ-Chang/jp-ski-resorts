@@ -34,7 +34,7 @@ contact:
     googleMaps: https://maps.app.goo.gl/2Lg8XhpSEu72orzEA
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/06-2026/04/05
+  operatingPeriod: 2025/12/06～2026/04/05
   hours: 日間 8:15-17:00；夜滑 17:00-20:00（週六與指定營業日可至 21:00）
   nightSkiingHours: 17:00-20:00（週六與指定營業日可至 21:00）
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
@@ -45,8 +45,8 @@ tickets:
   source: https://ryuoo.com/winter/price_w/
   note: 成人為國中生以上、兒童為 4 歲以上、長者為 65 歲以上；IC 卡押金 ¥500 於退卡時退還。夜滑依指定日期營業。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0112tk.htm

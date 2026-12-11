@@ -34,7 +34,7 @@ contact:
   phone: 0575-73-2206
 season:
   label: 2025-2026
-  operatingPeriod: 2026/1/5-2026/3/15，實際依官方公告調整
+  operatingPeriod: 2026/1/5～2026/3/15，實際依官方公告調整
   hours: 8:30-16:00
   note: 官方飯店英文首頁列出 2026 年營業期間；TAKASU MOUNTAINS 區域頁仍保留 2024-2025 摘要資訊。
   source: https://www.gujyokogen-hotel.com/en/
@@ -49,6 +49,13 @@ tickets:
   currency: JPY
   source: https://www.takasumountains.com/lift/
   note: TAKASU MOUNTAINS 6 雪場共通券可在郡上高原使用，但官方說明郡上高原不販售共通券；完整單獨券請以飯店現地公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15541
+      deadline: "2027-03-14"
   plans:
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 1 日券
       priceLines:

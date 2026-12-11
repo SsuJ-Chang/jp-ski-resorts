@@ -47,9 +47,15 @@ tickets:
   source: https://www.togakusi.com/ski/charge/
   note: 主要票種依官方 2026-2027 雪季票價整理；高中生以上為成人，中學生以下為兒童，滿 60 歲以上為長者。未就學兒童免費，但需另付發行手續費。
   earlyBird:
-    - name: 完美行
-      url: https://tw.wamazing.com/snow/items/15707
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15707
       deadline: "2026-11-30"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15708
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】【快速入場】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15709
+      deadline: "2027-03-31"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0034tk.htm
       deadline: "2026-12-31"

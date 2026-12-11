@@ -52,7 +52,7 @@ contact:
   phone: 0269-85-3166
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/19-2027/3/28
+  operatingPeriod: 2026/12/19～2027/3/28
   hours: 8:30-16:30；春季部分期間 8:10-16:00
   nightSkiingHours: 17:00-20:00
   note: 2025-2026 冬季營業期間依官方票價頁與雪道狀態頁整理；每日開放雪道與纜車請以官網即時狀態為準。
@@ -69,6 +69,18 @@ tickets:
   source: https://nozawaski.com/winter/lift_price/
   note: 官方 2026–2027 一般票價適用 2026/12/19–2027/3/28；票價均為含稅。兒童為國中生以下，未就學兒童在成人陪同下每位成人可免費帶 1 名；長者為 60 歲以上且須出示證明。IC 卡票券另需 ¥500 押金。
   earlyBird:
+    - name: 【完美行 WAmazing】纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15184
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15185
+      deadline: "2027-03-26"
+    - name: 【完美行 WAmazing】纜車4日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15186
+      deadline: "2027-03-25"
+    - name: 【完美行 WAmazing】纜車5日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15187
+      deadline: "2027-03-24"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0028tk.htm
       deadline: "2026-12-31"

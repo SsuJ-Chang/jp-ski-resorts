@@ -52,6 +52,10 @@ tickets:
   currency: JPY
   source: https://www.princehotels.co.jp/ski/myoko/winter/lift/#lift-fee
   note: 官方票價頁目前仍列示 2025–2026 雪季價格；以下金額依官方現行頁面整理，2026–2027 新季票價待官方更新後確認。票價均含稅，小學生以下免費，長者為 55 歲以上且須出示證明。1 日券使用時間為 8:30～16:00，4 小時券自閘門通過起連續 4 小時有效。
+  earlyBird:
+    - name: 【完美行 WAmazing】斑尾・杉之原共用 5Days Snow Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15611
+      deadline: "2027-03-23"
   plans:
     - name: 1 日券
       priceLines:

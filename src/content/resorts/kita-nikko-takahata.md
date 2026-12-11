@@ -35,10 +35,18 @@ contact:
   phone: 0241-76-2231
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/28-2026/03/22
+  operatingPeriod: 2025/12/28～2026/03/22
   hours: 平日：8:30〜16:00 / 假日：8:30〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/33616/
+tickets:
+  earlyBird:
+    - name: 【完美行 WAmazing】雙板滑雪・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16361
+      deadline: "2027-03-19"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16362
+      deadline: "2027-03-19"
 trailMaps:
 - label: 北日光・高畑 雪道圖
   language: 日文

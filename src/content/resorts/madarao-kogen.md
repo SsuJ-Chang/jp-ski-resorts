@@ -39,7 +39,7 @@ contact:
   phone: 0269-64-3214
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/12-2027/03/28
+  operatingPeriod: 2026/12/12～2027/03/28
   hours: 日間 8:30-16:30；夜滑 16:30-21:00（指定營業日）
   nightSkiingHours: 16:30-21:00（指定營業日）
   note: 夜滑日期與纜車運行時間依當季公告；目前票價頁為 2026-2027 雪季資訊。
@@ -56,9 +56,15 @@ tickets:
   source: https://www.madarao.jp/ski/price
   note: 斑尾高原與 Tangram 全山共通券可使用兩座雪場纜車；IC 卡保證金 ¥500 另計。成人為國中生以上，兒童為 6～12 歲，長者為 55 歲以上，5 歲以下另有幼兒票。
   earlyBird:
-    - name: 完美行
-      url: https://tw.wamazing.com/snow/items/15176
+    - name: 【完美行 WAmazing】【早鳥優惠】Mountain Pass 1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15176
       deadline: "2026-12-11"
+    - name: 【完美行 WAmazing】【預售】Mountain Pass1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15177
+      deadline: "2027-03-20"
+    - name: 【完美行 WAmazing】斑尾・杉之原共用 5Days Snow Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15611
+      deadline: "2027-03-23"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0202tk.htm
       deadline: "2026-12-31"

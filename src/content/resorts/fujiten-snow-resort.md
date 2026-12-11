@@ -35,7 +35,7 @@ contact:
   phone: 0555-85-2000
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/13-2026/4/1
+  operatingPeriod: 2025/12/13～2026/4/1
   hours: 平日 8:30-17:00；假日 8:30-17:00
   nightSkiingHours: 16:00-21:30（特定日期）
   note: 營業期間與夜間滑雪日期會受天候影響；平日、週末假日與特定日的營業時間不同，請以官方公告為準。
@@ -50,6 +50,19 @@ tickets:
   currency: JPY
   source: https://www.fujiten.net/charges/#link04
   note: 官網票價依平日、週末假日／年末年始與特定日區分；所有票種另收 IC 卡保證金 ¥500，歸還卡片後退還。4 歲至小學生適用 Junior，60 歲以上適用 Senior，3 歲以下免費。
+  earlyBird:
+    - name: 【完美行 WAmazing】【平日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16996
+      deadline: "2027-03-19"
+    - name: 【完美行 WAmazing】【週末及國定假日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16997
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16998
+      deadline: "2027-02-23"
+    - name: 【完美行 WAmazing】【適合觀光】觀景纜車來回1次券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16999
+      deadline: "2027-03-19"
   plans:
     - name: 1 日券（平日）
       priceLines:

@@ -40,7 +40,7 @@ contact:
   phone: 0269-65-2359
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/20-2026/3/29
+  operatingPeriod: 2025/12/20～2026/3/29
   hours: 8:30-16:30
   nightSkiingHours: 18:00-20:00
   note: 夜滑預定於 2025/12/27、12/31、2026/1/1、1/3、1/10、1/24、2/7、2/21、3/7、3/21 舉辦，實際開放請以官方公告為準。
@@ -57,6 +57,21 @@ tickets:
   source: https://togari.jp/winter/price/
   note: 兒童為小學生，國中生適用成人票價；長者為 55 歲以上，未就學兒童免費。官方頁也列有指導員資格者、身障者與介助者、季票、夜滑與團體季票等票種。
   earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15542
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔戶狩溫泉滑雪場・2日纜車券（2天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17429
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・夜間出發】新宿⇔戶狩溫泉滑雪場・2日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17430
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔戶狩溫泉滑雪場・3日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17431
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・夜間出發】新宿⇔戶狩溫泉滑雪場・3日纜車券（4天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17432
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0171tk.htm
       deadline: "2026-12-31"

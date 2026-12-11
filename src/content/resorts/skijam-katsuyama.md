@@ -36,7 +36,7 @@ contact:
   phone: 0779-87-6109
 season:
   label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/20-4/5
+  operatingPeriod: 2025-2026 雪季：12/20～4/5
   hours: 平日 8:30-16:30；假日 8:00-16:30
   note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/35707/
@@ -52,9 +52,21 @@ tickets:
   source: https://jamresort.jp/activity-white/lift-ticket/
   note: 官網列有平日與特定日定價，特定日包含 12/29、12/30、1/2、1/3、1/10、1/11、2/21、2/22。購買任何纜車券另收 IC 卡押金 ¥500，還卡後退還；4 歲起需購票。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
+    - name: 【完美行 WAmazing】【早鳥優惠/平日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15295
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【早鳥優惠/全日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15296
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【早上出發一日遊巴士方案】大阪地區來回・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15865
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【晚上出發一日遊巴士方案】大阪地區來回・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15866
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0019tk.htm
       deadline: "2026-12-18"

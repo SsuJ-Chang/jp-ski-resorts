@@ -55,12 +55,18 @@ tickets:
   source: https://alpenblick-resort.com/ski/26-27-ticket-info
   note: 以下一般纜車票價均含稅，另收可退還的 IC 卡押金 ¥500。年齡以 2026 年 12 月 19 日開幕日為準；未就學兒童免費。
   earlyBird:
-    - name: 完美行【超早鳥優惠】纜車1日券
+    - name: 【完美行 WAmazing】【超早鳥優惠】纜車1日券
       url: https://tw.wamazing.com/snow/items/15364
       deadline: "2026-09-30"
-    - name: 完美行【超早鳥優惠】纜車4小時券
+    - name: 【完美行 WAmazing】【超早鳥優惠】纜車4小時券
       url: https://tw.wamazing.com/snow/items/15313
       deadline: "2026-09-30"
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15314
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15315
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0168tk.htm
       deadline: "2026-12-18"

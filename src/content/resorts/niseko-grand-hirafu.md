@@ -40,7 +40,7 @@ contact:
   phone: 0136-22-0109
 season:
   label: 2026-2027
-  operatingPeriod: 2026/11/28-2027/5/5
+  operatingPeriod: 2026/11/28～2027/5/5
   hours: 日間營運依各纜車公告
   nightSkiingHours: 2026/12/12-2027/3/22，16:00-19:00
   note: .Base 售票處營運至 5/5；山麓各售票處與纜車的日期不同。
@@ -56,6 +56,13 @@ tickets:
   currency: JPY
   source: https://www.grand-hirafu.jp/snow/tickets/?stt_lang=ja
   note: 可選 Grand Hirafu + HANAZONO 共通券或 Niseko United 全山共通券；全山券可使用四座雪場。
+  earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回】札幌市區各飯店出發⇔新雪谷東急格蘭比羅夫的來回車票・纜車6小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15851
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回】札幌市區各飯店出發⇔新雪谷東急格蘭比羅夫的來回車票・新雪谷全山纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15852
+      deadline: "2026-12-21"
   plans:
     - name: Grand Hirafu + HANAZONO 共通 1 日券
       priceLines:

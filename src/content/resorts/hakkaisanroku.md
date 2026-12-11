@@ -34,7 +34,7 @@ contact:
   phone: 025-779-3103
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/25-2026/3/15
+  operatingPeriod: 2025/12/25～2026/3/15
   hours: 平日 9:00-16:30；假日 8:00-16:30
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
   source: https://weathernews.jp/ski/spot/35492/
@@ -49,6 +49,10 @@ tickets:
   currency: JPY
   source: https://hakkai36.com/fee/
   note: 長者購票需出示身分證明；未滿小學生免費。票價可能調整，請以官方公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17151
+      deadline: "2027-03-14"
   plans:
     - name: 1 回券
       priceLines:

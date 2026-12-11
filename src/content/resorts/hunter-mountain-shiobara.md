@@ -36,7 +36,7 @@ contact:
   phone: 0287-32-4580
 season:
   label: 2025-2026
-  operatingPeriod: 2025/11/22-2026/04/23
+  operatingPeriod: 2025/11/22～2026/04/23
   hours: 平日：8:30〜16:00 假日：8:00〜16:00
   note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
   source: https://www.hunter.co.jp/winter/ticket/#liftTicket
@@ -52,9 +52,12 @@ tickets:
   source: https://www.hunter.co.jp/winter/ticket/#liftTicket
   note: 2025-2026 票價依特定日、假日與平日區分；未就學兒童免費，兒童為小學生，長者優惠需年滿 60 歲並出示證件。回數券可多人共用，單點券依纜車種類扣點。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17474
+      deadline: "2027-03-31"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0067tk.htm
       deadline: "2026-11-27"

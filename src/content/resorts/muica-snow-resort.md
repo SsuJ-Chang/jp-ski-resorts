@@ -35,7 +35,7 @@ contact:
   phone: 025-773-3311
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/24-2027/3/28
+  operatingPeriod: 2026/12/24～2027/3/28
   hours: 平日 8:30-16:00；假日 8:30-16:00
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
   source: https://www.muikamachi.com/ski/course.php
@@ -45,6 +45,12 @@ tickets:
   source: https://www.muikamachi.com/ski/lift.php
   note: 票價依 2026-2027 雪季官方價目表整理；未就學兒童由持票家長陪同時纜車免費，實際販售、營業狀況與適用條件請以官方公告為準。
   earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15546
+      deadline: "2026-12-23"
+    - name: 【完美行 WAmazing】【早鳥優惠】Smile Kids Park 雪地魔毯1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16995
+      deadline: "2027-03-28"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0039tk.htm
       deadline: "2026-12-23"
@@ -179,6 +185,9 @@ terrainSummary:
   intermediate: 中級雪道約 40%，Swallow、Seagull 與 Stork 等路線提供壓雪坡面、波浪地形與轉彎練習。
   advanced: 高級雪道約 25%，Dynamic、Condor 與 Eagle 位於頂部未壓雪場域，最大斜度達 33°。
   powder: 約 25% 為未壓雪區域，頂部 off-piste field 可享受粉雪；管理區域外山岳路線需申請並自行承擔額外風險。
+externalGuide:
+  title: Muica Snow Resort，從六日町出發，滑一趟八海山景
+  url: https://www.japowdb.com/zh-tw/resorts/muika-snow-resort/
 ---
 
 Muica Snow Resort 位於新潟縣南魚沼市，設有 12 條雪道與 4 座纜車，標高 348～748m，最大斜度 33°、最長滑行距離 2,812m。最大寬度 200m 的超寬主雪道可眺望八海山與南魚沼市街，初級與中級路線適合家庭及初學者練習；雪場頂部的未壓雪場域則提供 Dynamic、Condor、Eagle 等進階粉雪路線，並設有適合初學者入門的 ROOKIE 雪上公園。

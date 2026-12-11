@@ -36,11 +36,32 @@ contact:
   phone: 0241-73-2111
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/20-2026/03/22
+  operatingPeriod: 2025/12/20～2026/03/22
   note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33618/
 tickets:
   earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券（19~29歲）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16363
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車1日券（30~49歲）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16364
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車1日券（50歲以上）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16365
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車1日券（6~12歲/小學生）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16366
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車1日券（13~18歲/國高中生）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16367
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16368
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】單板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16369
+      deadline: "2027-03-22"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0333tk.htm
       deadline: "2026-12-18"

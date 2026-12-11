@@ -37,8 +37,8 @@ contact:
     googleMaps: https://maps.app.goo.gl/SvUmtA9S9yPSQFYX7
   phone: 0575-72-5105
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/11/21-2026/4/7，實際依積雪與官方公告調整
+  label: 2026-2027
+  operatingPeriod: 2026/11/21～2027/3/28，實際依積雪與官方公告調整
   hours: 全日 8:00-16:30
   nightSkiingHours: 夜滑 16:00-22:30；2 月每週六為全夜營業，6:00 至隔日 22:30
   source: https://ski.washigatake.jp/charge/#charge01
@@ -54,6 +54,27 @@ tickets:
   source: https://www.takasumountains.com/lift/
   note: 各券另收 IC 卡押金 ¥500；早朝、夜滑與全夜營業需購買對應票券，指定營業日以官方行事曆為準。
   earlyBird:
+    - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】【高山站出發・含來回接駁服務】纜車1日券・雙板或單板滑雪板租借・滑雪服・3件組合＜Ski Plan1＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15823
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【高山站出發・含來回接駁服務】纜車1日券＜Ski Plan2＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15824
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【名古屋站出發・含來回接駁服務】纜車1日券・雙板或單板滑雪板租借・滑雪服・3件組合＜Ski Plan1＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15832
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【名古屋站出發・含來回接駁服務】纜車1日券＜Ski Plan2＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15833
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【早上出發一日遊巴士方案】大阪地區來回・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15863
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【晚上出發一日遊巴士方案】大阪地區來回・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15864
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0224tk.htm
       deadline: "2026-12-31"

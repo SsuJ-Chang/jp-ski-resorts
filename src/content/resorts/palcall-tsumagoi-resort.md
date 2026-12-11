@@ -41,7 +41,7 @@ contact:
   phone: 0279-96-1177
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/15-2026/04/05
+  operatingPeriod: 2025/12/15～2026/04/05
   hours: 平日：8:00〜16:00 （週三：サンライズゴンドラ 6:00〜） 假日：6:30〜16:00(週末及國定假日・年末年始) 夜滑：無
   note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
   source: https://weathernews.jp/ski/spot/34213/
@@ -57,9 +57,12 @@ tickets:
   source: https://tsumagoiskiresort.life/lifttickets/
   note: 只整理 1 日券分頁內容；其他票種未收錄。
   earlyBird:
-    - name: 完美行
+    - name: 【完美行 WAmazing】【11月早鳥優惠】纜車1日券
       url: https://tw.wamazing.com/snow/items/15188
       deadline: "2026-09-30"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15191
+      deadline: "2027-03-31"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0147tk.htm
       deadline: "2026-11-30"

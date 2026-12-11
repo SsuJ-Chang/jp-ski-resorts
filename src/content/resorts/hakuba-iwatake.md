@@ -45,7 +45,7 @@ contact:
   phone: 0261-72-2474
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/19-2026/3/29
+  operatingPeriod: 2025/12/19～2026/3/29
   hours: 依每日纜車運行公告；官方票價頁未固定列出冬季纜車時段
   note: 官方票價頁目前仍標示 2025-2026 冬季營業期間為 2025/12/19-2026/3/29；課程與纜車狀態頁的時間會隨季節、雪況與天候調整，下一季票價尚未在該頁公布。
   source: https://iwatake-mountain-resort.com/winter/rates
@@ -61,12 +61,18 @@ tickets:
   source: https://iwatake-mountain-resort.com/winter/rates
   note: 官方頁目前列出 2025-2026 冬季票價；購買 IC 票另收 ¥1,000 保證金，歸還票卡後退款。兒童為小學生，熟齡為 60 歲以上、高齡熟齡為 70 歲以上，優惠票需出示證明。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
-    - name: 完美行
-      url: https://tw.wamazing.com/snow/items/15135
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15135
       deadline: "2026-12-13"
+    - name: 【完美行 WAmazing】【巴士來回 / 一日遊】JR長野站東口⇔HAKUBA VALLEY 白馬岩岳滑雪場來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17247
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 2日遊】JR長野站東口⇔HAKUBA VALLEY 白馬岩岳滑雪場來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17248
+      deadline: "2026-12-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0143tk.htm
       deadline: "2026-12-13"

@@ -35,7 +35,7 @@ contact:
   phone: 0278-58-7511
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/20-2026/3/22
+  operatingPeriod: 2025/12/20～2026/3/22
   hours: 8:00-17:00
   nightSkiingHours: 無
   note: 官方首頁顯示 2025-2026 雪季住宿方案與票券使用時間，實際營業日、開放雪道與纜車運行仍依天候與積雪調整。
@@ -51,6 +51,10 @@ tickets:
   currency: JPY
   source: https://www.ozetokura.co.jp/
   note: 票價依官方首頁料金表整理。成人分類為官方「一般」，兒童為小學生，長者為 60 歲以上且需出示證明；學齡前兒童由家長陪同時不需票券，單獨搭乘時需兒童票。各種折扣券以通常 1 日券為基準折扣，已折扣票券不可併用。
+  earlyBird:
+    - name: 【完美行 WAmazing】片品村共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
+      deadline: "2027-03-31"
   plans:
     - name: 1 日券
       priceLines:

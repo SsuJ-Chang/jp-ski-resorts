@@ -37,7 +37,7 @@ contact:
   phone: 0790-34-1900
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/27-2026/03/15
+  operatingPeriod: 2025/12/27～2026/03/15
   hours: 依票種及夜滑營業日而異，最早 8:00 開始，最晚營業至 21:00。
   note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
   source: https://mineyama-kogen-resort.com/price/#navspwallet
@@ -52,6 +52,43 @@ tickets:
   currency: JPY
   source: https://mineyama-kogen-resort.com/price/#navspwallet
   note: 兒童票適用小學 1 至 6 年級，長者票適用 55 歲以上；中學生至 54 歲適用成人票。IC 卡押金為 ¥500，歸還卡片時退還。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠/平日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15506
+      deadline: "2026-11-30"
+    - name: 【完美行 WAmazing】【早鳥優惠/週末及國定假日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15507
+      deadline: "2026-11-30"
+    - name: 【完美行 WAmazing】【早鳥優惠/平日】纜車6小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15508
+      deadline: "2026-11-30"
+    - name: 【完美行 WAmazing】【早鳥優惠/週末及國定假日】纜車6小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15509
+      deadline: "2026-11-30"
+    - name: 【完美行 WAmazing】【平日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15510
+      deadline: "2027-02-26"
+    - name: 【完美行 WAmazing】【週末及國定假日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15511
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】【平日】纜車6小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15512
+      deadline: "2027-02-26"
+    - name: 【完美行 WAmazing】【週末及國定假日】纜車6小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15513
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・3件組合・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15514
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】單板滑雪・滑雪服・3件組合・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15515
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・3件組合・纜車6小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15516
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】單板滑雪・滑雪服・3件組合・纜車6小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15517
+      deadline: "2027-02-28"
   plans:
     - name: 1 日券（可夜滑）
       priceLines:
@@ -85,19 +122,6 @@ tickets:
       priceLines:
         - 免費
       note: 小學未入學兒童搭乘纜車僅需支付 IC 卡押金 ¥500，歸還卡片時退還。
-  earlyBird:
-    - name: 完美行【早鳥優惠/平日】纜車1日券
-      url: https://tw.wamazing.com/snow/items/15506
-      deadline: "2026-11-30"
-    - name: 完美行【早鳥優惠/週末及國定假日】纜車1日券
-      url: https://tw.wamazing.com/snow/items/15507
-      deadline: "2026-11-30"
-    - name: 完美行【早鳥優惠/平日】纜車6小時券
-      url: https://tw.wamazing.com/snow/items/15508
-      deadline: "2026-11-30"
-    - name: 完美行【早鳥優惠/週末及國定假日】纜車6小時券
-      url: https://tw.wamazing.com/snow/items/15509
-      deadline: "2026-11-30"
 snowWeather:
   title: 峰山高原 WHITE PEAK 雪況天氣
   provider: Weathernews

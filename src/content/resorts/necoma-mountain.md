@@ -43,7 +43,7 @@ contact:
   phone: 0241-32-3001
 season:
   label: 2026-2027
-  operatingPeriod: 北區 2026/11/28-2027/5/9；南區 2026/12/12-2027/4/4
+  operatingPeriod: 北區 2026/11/28～2027/5/9；南區 2026/12/12～2027/4/4
   hours: 8:30-15:30
   nightSkiingHours: 16:30-20:00（特定日，南區 Alts Express）
   note: 南區為舊 Alts 磐梯，北區為舊貓魔；2027/3/27 起北區週一至週五 7:30 開始、週末及國定假日 5:55 開始，營業日期、區域與連結纜車會依積雪調整，請以官方公告為準。
@@ -60,6 +60,15 @@ tickets:
   source: https://www.nekoma.co.jp/price/
   note: 以下為官方公布的 2026-2027 一般票價；窗口票另收 IC 卡保證金 ¥500，退卡時返還。
   earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15701
+      deadline: "2026-12-13"
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15702
+      deadline: "2026-12-13"
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車5日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15703
+      deadline: "2026-12-13"
     - name: 官網
       url: https://www.nekoma.co.jp/price/
       deadline: "2026-12-13"

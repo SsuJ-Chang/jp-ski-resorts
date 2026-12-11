@@ -38,7 +38,7 @@ contact:
   phone: 0255-87-2503
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/19-2027/5/5
+  operatingPeriod: 2026/12/19～2027/5/5
   hours: 8:30-16:00（纜車依種類略有不同）
   note: 妙高高原 Skycable 8:30-15:45；3、5 號纜車自準備完成後至 15:45，其他主要纜車至 16:00。
   source: https://akr-ski.com/slope/
@@ -52,6 +52,19 @@ tickets:
   season: 2026-2027
   currency: JPY
   source: https://akr-ski.com/slope/
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15603
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車2日券（連續使用2天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15604
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車3日券（連續使用3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15605
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15606
+      deadline: "2027-03-22"
   plans:
     - name: 度假村 1 日券
       priceLines:

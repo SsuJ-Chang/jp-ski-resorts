@@ -32,7 +32,7 @@ contact:
   phone: 0779-78-2711
 season:
   label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/27-3/29
+  operatingPeriod: 2025-2026 雪季：12/27～3/29
   hours: 平日 8:00-16:30；週末與國定假日 7:00-16:30
   note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/35706/
@@ -42,6 +42,12 @@ tickets:
   source: https://weathernews.jp/ski/spot/35706/
   note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
   earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回】名古屋⇔福井和泉滑雪場來回乘車券・纜車1日券・租借雙板滑雪或單板滑雪套組・租借滑雪服・租借配件優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17241
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回】大阪難波⇔福井和泉滑雪場來回乘車券・纜車1日券・租借雙板滑雪或單板滑雪套組・租借滑雪服・租借配件優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17242
+      deadline: "2026-12-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0133tk.htm
       deadline: "2026-12-18"

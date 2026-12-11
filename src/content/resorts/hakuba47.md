@@ -26,13 +26,13 @@ tags:
 - snowboard_friendly
 - tree_run
 links:
-  official: https://www.hakuba47.co.jp/winter/
+  official: https://hakuba47.co.jp/ja/
   facebook: https://www.facebook.com/HKB47official
   instagram: https://www.instagram.com/hakuba47wintersportspark/
   xTwitter: https://twitter.com/Hakuba_47
   trailMapPage: https://www.hakuba47.co.jp/winter/area/info/
   ticket: https://www.hakuba47.co.jp/winter/ticket/lift_ticket/
-  access: https://www.hakuba47.co.jp/winter/access/
+  access: https://hakuba47.co.jp/ja/getting-here/
   weather: https://www.hakuba47.co.jp/winter/area/info/
   snowReport: https://www.hakuba47.co.jp/winter/en/condition/
   liftStatus: https://www.hakuba47.co.jp/winter/en/condition/
@@ -53,8 +53,8 @@ season:
 trailMaps:
 - label: Hakuba 47雪場圖
   language: 日本語
-  season: 2022-2023
-  url: https://www.hakubavalley.com/cms/wp-content/uploads/2026/01/25-26_47.pdf
+  season: 2026-2027
+  url: https://hakuba47.co.jp/ja/wp-content/uploads/sites/2/2026/10/Map_JA.pdf
   sourceLabel: Hakuba 47 Winter Sports Park
 tickets:
   season: 2026-2027
@@ -62,6 +62,18 @@ tickets:
   source: https://www.hakuba47.co.jp/winter/ticket/lift_ticket/
   note: 2026-2027 年度 Hakuba47 與白馬五龍共通纜車票價；窗口票價格含 ¥500 IC 卡保證金，歸還卡片時退還。青年票適用 13-22 歲，僅限窗口購買並須出示可確認年齡的身分證件。
   earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回 / 一日遊】JR長野站東口⇔HAKUBA VALLEY 白馬47 冬季運動公園來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券・無酒精飲料兌換券・餐飲9折優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17243
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 2日遊】JR長野站東口⇔HAKUBA VALLEY 白馬47 冬季運動公園來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券・無酒精飲料兌換券・餐飲9折優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17244
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 一日遊】JR長野站東口⇔HAKUBA VALLEY 白馬47 冬季運動公園來回乘車券・吊椅纜車＆箱型纜車1日券・租借雙板滑雪或單板滑雪套組＋滑雪服1日券・無酒精飲料兌換券・餐飲9折優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17245
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 2日遊】JR長野站東口⇔HAKUBA VALLEY 白馬47 冬季運動公園來回乘車券・吊椅纜車＆箱型纜車1日券・租借雙板滑雪或單板滑雪套組＋滑雪服1日券・無酒精飲料兌換券・餐飲9折優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17246
+      deadline: "2026-12-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0061tk.htm
       deadline: "2026-12-15"
@@ -130,10 +142,38 @@ snowWeather:
   title: Hakuba 47雪況天氣
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/34859/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  snowDepth: 160 cm
+  updatedAt: 2026/11/21
+  forecast:
+    - date: 11/21(土)
+      weather: 雪
+      low: -1°C
+      high: 2°C
+    - date: 11/22(日)
+      weather: 雪 / 陰
+      low: -5°C
+      high: 2°C
+    - date: 11/23(月)
+      weather: 晴 / 陰
+      low: -7°C
+      high: 6°C
+    - date: 11/24(火)
+      weather: 雪
+      low: -3°C
+      high: 5°C
+    - date: 11/25(水)
+      weather: 陰 / 雪
+      low: -5°C
+      high: 4°C
+    - date: 11/26(木)
+      weather: 晴 / 陰
+      low: -6°C
+      high: 9°C
+    - date: 11/27(金)
+      weather: 晴 / 陰
+      low: -3°C
+      high: 10°C
+  note: 積雪量為 11/21 查詢紀錄，來源未提供觀測時間；天氣預報資料標示於 11/11 更新，可能過時，請以最新資訊為準。
 courses:
   total: 8
   beginnerRatio: 30

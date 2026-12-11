@@ -39,7 +39,7 @@ contact:
   phone: 0241-32-2530
 season:
   label: 2026-2027
-  operatingPeriod: 2026/11/21-2027/4/11
+  operatingPeriod: 2026/11/21～2027/4/11
   hours: 8:30-16:00
   note: 2026-2027 雪季分為 Pre-season（11/21-12/11）、On-season（12/12-3/22）與 Spring season（3/23-4/11），纜車運行時間可能依天候、降雪與日落時間調整。
   source: https://grandecoresort.co.jp/snow/course/
@@ -54,6 +54,13 @@ tickets:
   currency: JPY
   source: https://grandecoresort.co.jp/snow/ticket/
   note: 2026-2027 雪季票價依季節、平假日與年齡區分；線上事前購買一般票可再折價 ¥500。
+  earlyBird:
+    - name: 【完美行 WAmazing】【週末及國定假日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15133
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【平日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15134
+      deadline: "2027-03-19"
   plans:
     - name: Pre-season 1 日券（11/21-12/11）
       priceLines:

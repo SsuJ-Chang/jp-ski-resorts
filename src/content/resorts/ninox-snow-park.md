@@ -37,7 +37,7 @@ contact:
   phone: 0254-29-3315
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/17-2027/3/22
+  operatingPeriod: 2026/12/17～2027/3/22
   hours: 9:00-17:00；夜滑日延長至 21:00 或 22:00
   nightSkiingHours: 週五、週六 16:00-22:00；週日、國定假日等 16:00-21:00
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
@@ -48,6 +48,12 @@ tickets:
   source: https://www.ninox.co.jp/lift/#price
   note: 票價為 2026-2027 雪季公開資訊整理，實際販售、年齡區分、夜滑日期與適用條件請以官方公告為準。
   earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15454
+      deadline: "2026-12-16"
+    - name: 【完美行 WAmazing】【早鳥優惠】夜間纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15455
+      deadline: "2026-12-16"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0970tk.htm
       deadline: "2026-12-18"

@@ -42,7 +42,7 @@ contact:
   phone: 0575-72-7000
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/6-2026/4/26，實際依積雪與官方公告調整
+  operatingPeriod: 2025/12/6～2026/4/26，實際依積雪與官方公告調整
   hours: 全日 8:00-16:30
   note: 官方 TAKASU MOUNTAINS 頁面列出 2025-2026 預定營業期間與基本資料。
   source: https://www.takasumountains.com/ski/
@@ -58,6 +58,18 @@ tickets:
   source: https://www.takasumountains.com/lift/
   note: TAKASU MOUNTAINS 6 雪場共通券摘要；全山共通券不含 Dynaland 與鷲岳夜滑，IC 卡押金另計 ¥500。
   earlyBird:
+    - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15925
+      deadline: "2027-03-14"
+    - name: 【完美行 WAmazing】【名古屋站出發・含來回接駁服務】纜車1日券・雙板或單板滑雪板租借・滑雪服・3件組合＜Ski Plan1＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15830
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【名古屋站出發・含來回接駁服務】纜車1日券＜Ski Plan2＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15831
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0212tk.htm
       deadline: "2026-12-31"

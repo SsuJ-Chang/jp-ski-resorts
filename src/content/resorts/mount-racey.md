@@ -38,7 +38,7 @@ contact:
   phone: 0123-57-7766
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/06-2026/03/29
+  operatingPeriod: 2025/12/06～2026/03/29
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：無夜滑營業
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/31608/
@@ -53,6 +53,19 @@ tickets:
   currency: JPY
   source: https://yubari-resort.co.jp/price/
   note: 票價為含稅價格，官方標示 2025-2026 雪季營業期間為 2025/12/06 至 2026/03/29。票券可於雪場現場購買，亦可使用現金、信用卡與 QR Code 支付。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17237
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】纜車4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17238
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】雙板滑雪全套・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17239
+      deadline: "2027-03-25"
+    - name: 【完美行 WAmazing】單板滑雪全套・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17240
+      deadline: "2027-03-25"
   plans:
     - name: 1 日券
       priceLines:

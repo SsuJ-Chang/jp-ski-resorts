@@ -38,7 +38,7 @@ contact:
   phone: 0278-75-2321
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/20-2026/03/30
+  operatingPeriod: 2025/12/20～2026/03/30
   hours: 8:30-16:45
   note: 官方票價頁標示無夜滑；營業期間沿用 2025-2026 公開資料，實際開放日與營業時間請以官方最新公告為準。
   source: https://fujiwaraski.com/charge/
@@ -54,6 +54,15 @@ tickets:
   source: https://fujiwaraski.com/charge/
   note: 官方票價頁標示兒童與 55 歲以上長者票價較親民；未就學兒童需家長同行，購買纜車券者可享 Hotel Sunbird 大浴場折扣。
   earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16278
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16280
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】單板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16281
+      deadline: "2027-03-28"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0335tk.htm
       deadline: "2026-12-18"

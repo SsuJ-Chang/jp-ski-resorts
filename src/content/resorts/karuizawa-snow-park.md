@@ -34,7 +34,7 @@ contact:
   phone: 0279-84-1227
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/12-2027/03/31
+  operatingPeriod: 2026/12/12～2027/03/31
   hours: 平日：9:00〜16:20 假日：8:30〜16:30
   note: 目前官方交通頁公布的免費接駁巴士運行期間為 2026/12/12 ~ 2027/3/31；雪場實際營業日與開放設施請以當季公告為準。
   source: https://karuizawa-snowpark.com/access/
@@ -50,6 +50,9 @@ tickets:
   source: https://karuizawa-snowpark.com/ticket-rental/
   note: 票價依平日、週末及特定日區分；成人為國中生至 59 歲，兒童為 4 歲至小學生，長者為 60 歲以上，3 歲以下免費。
   earlyBird:
+    - name: 【完美行 WAmazing】【特別優惠】纜車1日券（可使用兒童樂園）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17049
+      deadline: "2027-03-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0166tk.htm
       deadline: "2026-12-11"

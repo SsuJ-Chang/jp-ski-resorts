@@ -34,7 +34,7 @@ contact:
   phone: 0278-58-2211
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/05-2026/05/06
+  operatingPeriod: 2025/12/05～2026/05/06
   hours: 平日：（〜1/9)8:30〜16:00、(1/10〜4/5)8:30〜16:30、(4/6〜5/6)8:30〜16:00 假日：（〜1/9)8:30〜16:00、(1/10〜4/5)8:30〜16:30、(4/6〜5/6)8:30〜16:00
   note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
   source: https://www.marunuma.jp/winter/ticket/
@@ -49,6 +49,10 @@ tickets:
   currency: JPY
   source: https://www.marunuma.jp/winter/ticket/
   note: 2025-2026 票價依初滑、旺季與春季期間區分；Friendly Pass 僅限指定纜車，當日 5 小時券自首次通過閘門起連續計時。詳細規則與營業日期請以官方公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】片品村共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
+      deadline: "2027-03-31"
   plans:
     - name: 初滑 1 日券（12/5-12/19）
       priceLines:

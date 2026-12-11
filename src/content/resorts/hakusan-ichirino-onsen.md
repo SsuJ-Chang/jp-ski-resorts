@@ -55,6 +55,13 @@ tickets:
   currency: JPY
   source: https://www.sam-hakusan.com/white/ichirino/lift/
   note: 2025-2026 主要票種摘要；2026-2027 雪季請以官方更新為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15181
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15182
+      deadline: "2027-03-21"
   plans:
     - name: 1 日券
       priceLines:

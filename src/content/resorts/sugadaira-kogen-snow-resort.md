@@ -39,7 +39,7 @@ contact:
   phone: 0268-74-2003
 season:
   label: 2025-2026
-  operatingPeriod: 2025/11/22-2026/4/12
+  operatingPeriod: 2025/11/22～2026/4/12
   hours: 平日 8:30-16:30、假日 8:30-16:30
   nightSkiingHours: 18:00-21:00
   note: 營業期間與夜滑會依積雪、區域與日期調整，出發前請以官方公告為準。
@@ -56,8 +56,8 @@ tickets:
   source: https://sugadaira-snowresort.com/ticket/
   note: 另收 IC 卡保證金 ¥500，初次購票與部分區域購票規則以官方現場說明為準。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0108tk.htm

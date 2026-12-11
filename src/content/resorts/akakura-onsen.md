@@ -39,7 +39,7 @@ contact:
   phone: 0255-87-2125
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/13-2026/4/5
+  operatingPeriod: 2025/12/13～2026/4/5
   hours: 8:30-16:30
   nightSkiingHours: 16:30-21:00
   note: 夜滑與開放區域會依日期、積雪與天候調整，出發前請以官方公告為準。
@@ -56,9 +56,15 @@ tickets:
   source: https://akakura-ski.com/
   note: 主要票種依官方 2025-2026 票價表整理；兒童（學齡前）免費，票價與販售條件請以官方頁面為準。
   earlyBird:
-    - name: 完美行
+    - name: 【完美行 WAmazing】【11月早鳥優惠】纜車1日券
       url: https://tw.wamazing.com/snow/items/15457
       deadline: "2026-09-30"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15460
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車5小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15461
+      deadline: "2027-03-22"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0814tk.htm
       deadline: "2026-12-31"

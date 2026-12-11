@@ -36,7 +36,7 @@ contact:
   phone: 0145-25-2514
 season:
   label: 2025-2026
-  operatingPeriod: 2026/01/17-2026/02/23
+  operatingPeriod: 2026/01/17～2026/02/23
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/31801/
@@ -45,6 +45,10 @@ tickets:
   currency: JPY
   source: https://www.town.abira.lg.jp/midokoro/shisetsu/sport/149
   note: 兒童區分為幼兒、小學生與國中生；町內 3 歲以上至國中生可免費搭乘纜車。持身心障礙相關手冊者與陪同照護者可依居住地享免費或半價。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16286
+      deadline: "2027-03-14"
   plans:
     - name: 普通券（1 回）
       priceLines:

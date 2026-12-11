@@ -38,7 +38,7 @@ contact:
   phone: 0278-58-7777
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/13-2026/04/05
+  operatingPeriod: 2025/12/13～2026/04/05
   hours: 平日：8:30〜16:45 假日：8:30〜16:45 夜滑：16:30〜20:00(12/31、1/3、1/10、1/11、1/17、1/24、1/31、2/7、2/14、2/21、2/22、2/28）
   note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
   source: https://weathernews.jp/ski/spot/34207/
@@ -53,6 +53,10 @@ tickets:
   currency: JPY
   source: https://weathernews.jp/ski/spot/34207/
   note: 2025-2026 票價摘要；實際販售條件、日期與折扣請以官方公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】片品村共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
+      deadline: "2027-03-31"
   plans:
     - name: 1 日券
       priceLines:

@@ -32,7 +32,7 @@ contact:
   phone: 0264-27-6021
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/19-2027/3/22
+  operatingPeriod: 2026/12/19～2027/3/22
   hours: 第 1、4 纜車 8:30-16:30；第 2 纜車 8:40-16:20；第 3 纜車 9:00-16:00
   note: 第 4 纜車除 1/4、1/11、1/12、2/22、3/22 外，每週一停駛；營業時間可能因天候調整。
   source: https://kisofukushima-ski.com/service/
@@ -41,6 +41,13 @@ tickets:
   currency: JPY
   source: https://kisofukushima-ski.com/service/
   note: 票價為 2026-2027 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15046
+      deadline: "2026-11-30"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15047
+      deadline: "2027-02-28"
   plans:
     - name: 1 日券
       priceLines:
@@ -98,10 +105,6 @@ tickets:
       priceLines:
         - 小學生以上：¥500
       note: 購買 1 日券、下午券或季票者可免費入場。
-  earlyBird:
-    - name: 完美行
-      url: https://tw.wamazing.com/snow/items/15046
-      deadline: "2026-11-30"
 snowWeather:
   title: 木曾福島雪況預報
   provider: Weathernews

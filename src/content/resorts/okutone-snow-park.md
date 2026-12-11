@@ -34,7 +34,7 @@ contact:
   phone: 0278-72-8101
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/13-2026/03/29
+  operatingPeriod: 2025/12/13～2026/03/29
   hours: 平日：8:00〜17:00 假日：8:00〜17:00 夜滑：16:00〜22:00
   note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
   source: https://weathernews.jp/ski/spot/34225/
@@ -49,6 +49,10 @@ tickets:
   currency: JPY
   source: https://weathernews.jp/ski/spot/34225/
   note: 2025-2026 票價摘要；實際販售條件、日期與折扣請以官方公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】【預購】纜車1日券＋午餐套票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15300
+      deadline: "2027-03-31"
   plans:
     - name: 1 日券
       priceLines:

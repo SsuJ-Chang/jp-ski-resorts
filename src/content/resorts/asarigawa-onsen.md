@@ -37,7 +37,7 @@ contact:
   phone: 0134-54-0101
 season:
   label: 2025-2026
-  operatingPeriod: 2025/12/13-2026/04/05
+  operatingPeriod: 2025/12/13～2026/04/05
   hours: >-
     平日：開放〜12月19日止9:00〜16:00 12月20日〜3月1日: 9:00〜17:00 3月2日〜關閉 9:00〜16:00 / 假日：開放〜12月19日止9:00〜16:00 12月20日〜3月1日止9:00〜17:00 3/2〜關閉: ９:00〜16:00 / 夜滑：-
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
@@ -53,6 +53,22 @@ tickets:
   currency: JPY
   source: https://asari-ski.com/#lift
   note: 票價為含稅價格；官方另提供 Web 販售價。未就學兒童由家長陪同時免費，60 歲以上購票時需出示年齡證明。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15715
+      deadline: "2027-04-04"
+    - name: 【完美行 WAmazing】雙板或單板・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17261
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】雙板或單板・14點後纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17262
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】雙板或單板・滑雪服・護目鏡・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17263
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】雙板或單板・滑雪服・護目鏡・14點後纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17264
+      deadline: "2027-03-28"
   plans:
     - name: 1 日券
       priceLines:

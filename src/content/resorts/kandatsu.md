@@ -36,7 +36,7 @@ contact:
   phone: 025-788-0111
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/11-2027/4/11（預定）
+  operatingPeriod: 2026/12/11～2027/4/11（預定）
   hours: 預營業、春季與紀念週 8:00-16:00；主要雪季平日 8:00-16:00、週末及國定假日 7:00-16:00；正月 7:00-16:00
   nightSkiingHours: 2026/12/18-2027/3/27 的週五、週六與假日前 18:00-翌 2:00；12/30-1/2 連續夜滑
   note: 40 週年紀念週為 2027/1/12-1/15 與 3/23-3/26，營業時間 8:00-16:00。夜滑僅開放部分纜車與閘門。
@@ -51,6 +51,9 @@ tickets:
   currency: JPY
   source: https://www.kandatsu.com/price/
   earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16994
+      deadline: "2027-03-28"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0083tk.htm
       deadline: "2026-12-10"
@@ -285,4 +288,4 @@ externalGuide:
   title: 神立高原，從東京出發，滑到凌晨兩點
   url: https://www.japowdb.com/zh-tw/resorts/kandatsu/
 ---
-神立高原的 130ha 雪域坐落於越後湯澤的東北向山坡，以 100% 天然雪與穩定雪質為特色。16 條雪道在緊湊動線中集結寬廣緩坡、最長 3,500m 的初學者長滑、山脊巡航、蘑菇坡、非壓雪與樹林滑行；另設分級地形公園，從入門到上級都能安排完整的一天。
+神立高原的 130 公頃雪域坐落於越後湯澤的東北向山坡，以 100% 天然雪與穩定雪質為特色。16 條雪道在緊湊動線中集結寬廣緩坡、最長 3,500m 的初學者長滑、山脊巡航、蘑菇坡、非壓雪與樹林滑行；另設分級地形公園，從入門到上級都能安排完整的一天。

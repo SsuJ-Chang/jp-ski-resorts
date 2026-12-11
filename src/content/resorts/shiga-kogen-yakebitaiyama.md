@@ -55,12 +55,78 @@ tickets:
   source: https://www.princehotels.co.jp/ski/shiga/winter/lift/
   note: 小學生以下全日免費，須於售票處領取免費季節票。以下整理 2026-2027 官方窗口票價，均含稅；長者為 60 歲以上，中高校生需出示年齡證明，SEIBU PRINCE GLOBAL REWARDS 會員可享會員價。
   earlyBird:
-    - name: 完美行【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://tw.wamazing.com/snow/items/15083
+    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
-    - name: 完美行
-      url: https://tw.wamazing.com/snow/items/15257
-      deadline: "2026-12-06"
+    - name: 【完美行 WAmazing】燒額山區域滑雪季初期1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16222
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】燒額山區域滑雪季初期2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16223
+      deadline: "2026-12-17"
+    - name: 【完美行 WAmazing】燒額山區域滑雪季初期4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16224
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】燒額山區域纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16218
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】燒額山區域纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16219
+      deadline: "2027-03-30"
+    - name: 【完美行 WAmazing】燒額山區域纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16220
+      deadline: "2027-03-29"
+    - name: 【完美行 WAmazing】燒額山區域纜車4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16221
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15201
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15202
+      deadline: "2027-03-30"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15203
+      deadline: "2027-03-29"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通4日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15204
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通5日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15205
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通6日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15206
+      deadline: "2027-03-26"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通7日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15201
+      deadline: "2027-03-25"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通8日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15208
+      deadline: "2027-03-24"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通9日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15209
+      deadline: "2027-03-23"
+    - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通10日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15201
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【使用QR Code換票】成人兒童1日券套票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15716
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】【使用QR Code換票】成人兒童2日券套票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15717
+      deadline: "2027-03-30"
+    - name: 【完美行 WAmazing】【使用QR Code換票】成人兒童3日券套票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15718
+      deadline: "2027-03-29"
+    - name: 【完美行 WAmazing】【使用QR Code換票】成人與學生1日券套票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15719
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】【使用QR Code換票】成人與學生2日券套票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15720
+      deadline: "2027-03-30"
+    - name: 【完美行 WAmazing】【使用QR Code換票】成人與學生3日券套票
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15721
+      deadline: "2027-03-29"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0130tk.htm
       deadline: "2026-12-31"
