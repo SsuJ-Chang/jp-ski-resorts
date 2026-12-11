@@ -52,6 +52,19 @@ tickets:
   currency: JPY
   source: https://www.takasumountains.com/lift/
   note: 票價包含入場費；IC 卡押金另收 ¥500，退卡時退回。兒童票適用 4 歲至小學生。
+  earlyBird:
+    - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】雙板或單板滑雪・滑雪服・3件組合・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16865
+      deadline: "2027-03-01"
+    - name: 【完美行 WAmazing】【名古屋站出發・含來回接駁服務】纜車1日券・雙板或單板滑雪板租借・滑雪服・3件組合＜Ski Plan1＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15834
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【名古屋站出發・含來回接駁服務】纜車1日券＜Ski Plan2＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15835
+      deadline: "2026-12-18"
   plans:
     - name: 1 日券
       priceLines:

@@ -57,6 +57,16 @@ tickets:
   currency: JPY
   source: https://tanigawadake-joch.com/mt-t/
   note: 攜帶雙板或雪板搭乘 Ropeway 前往滑雪場內外，均須購買滑雪票；觀光與登山用途票券不適用本區票價。
+  earlyBird:
+    - name: 【完美行 WAmazing】1日券（1Day Pass）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15251
+      deadline: "2027-03-08"
+    - name: 【完美行 WAmazing】【春季優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15252
+      deadline: "2027-04-03"
+    - name: 【完美行 WAmazing】下午券（Afternoon Ticket）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15253
+      deadline: "2027-034-03"
   plans:
     - name: 1 日券
       priceLines:

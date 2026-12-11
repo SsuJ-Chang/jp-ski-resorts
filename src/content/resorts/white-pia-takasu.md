@@ -53,6 +53,19 @@ tickets:
   currency: JPY
   source: https://www.takasumountains.com/lift/
   note: 單獨券一般可使用 8:00-16:00；早朝滑行需在換票時加價 ¥2,000，自 6:00 起滑。每張 IC 卡另收 ¥500 保證金，退卡時退回。
+  earlyBird:
+    - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】優惠券・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15806
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】優惠券・餐券・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15807
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】【名古屋站出發・含來回接駁服務】纜車1日券＜Ski Plan2＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15836
+      deadline: "2026-12-18"
   plans:
     - name: White Pia 單獨 1 日券
       priceLines:

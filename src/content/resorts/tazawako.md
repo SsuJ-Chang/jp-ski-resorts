@@ -55,6 +55,25 @@ tickets:
   currency: JPY
   source: https://www.tazawako-ski.com/lif/
   note: 票價含稅。長者優惠適用 60 歲以上。學齡前兒童免費，但須由家長陪同搭乘，並與家長一起至售票處領票。單次券搭乘四人座纜車須使用 2 次份額。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券・餐券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16348
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】纜車2日券・餐券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16349
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】纜車3日券・餐券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16350
+      deadline: "2027-03-26"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16351
+      deadline: "2027-03-28"
+    - name: 【完美行 WAmazing】纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16352
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16353
+      deadline: "2027-03-26"
   plans:
     - name: 5 小時券
       priceLines:
