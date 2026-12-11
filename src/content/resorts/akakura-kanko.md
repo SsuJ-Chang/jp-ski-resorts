@@ -52,6 +52,19 @@ tickets:
   season: 2026-2027
   currency: JPY
   source: https://akr-ski.com/slope/
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15603
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車2日券（連續使用2天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15604
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車3日券（連續使用3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15605
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】纜車4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15606
+      deadline: "2027-03-22"
   plans:
     - name: 度假村 1 日券
       priceLines:

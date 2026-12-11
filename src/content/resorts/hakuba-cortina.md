@@ -55,6 +55,13 @@ tickets:
   currency: JPY
   source: https://www.hgp.co.jp/cortina/ski/charge/
   note: 2026-2027 票價為白馬 Cortina 與白馬乘鞍溫泉共通票；小人為 6-12 歲，長者為 60 歲以上且需出示證明，票價與營業內容可能依官方公告調整。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15125
+      deadline: "2026-12-11"
+    - name: 【完美行 WAmazing】共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15126
+      deadline: "2027-03-14"
   plans:
     - name: Cortina・白馬乘鞍共通 1 日券
       priceLines:
@@ -88,10 +95,6 @@ tickets:
         - 小人（6-12 歲）：¥26,450
         - 長者（60 歲以上）：¥52,670
       note: 2027/1/31 前未使用可申請取消，退款為通常季票價格的 80%。
-  earlyBird:
-    - name: 【完美行 WAmazing】【早鳥優惠】共通纜車1日券
-      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15125
-      deadline: "2026-12-11"
 snowWeather:
   title: 白馬Cortina雪況天氣
   provider: Weathernews

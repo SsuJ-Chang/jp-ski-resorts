@@ -62,6 +62,18 @@ tickets:
   source: https://www.hakuba47.co.jp/winter/ticket/lift_ticket/
   note: 2026-2027 年度 Hakuba47 與白馬五龍共通纜車票價；窗口票價格含 ¥500 IC 卡保證金，歸還卡片時退還。青年票適用 13-22 歲，僅限窗口購買並須出示可確認年齡的身分證件。
   earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回 / 一日遊】JR長野站東口⇔HAKUBA VALLEY 白馬47 冬季運動公園來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券・無酒精飲料兌換券・餐飲9折優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17243
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 2日遊】JR長野站東口⇔HAKUBA VALLEY 白馬47 冬季運動公園來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券・無酒精飲料兌換券・餐飲9折優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17244
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 一日遊】JR長野站東口⇔HAKUBA VALLEY 白馬47 冬季運動公園來回乘車券・吊椅纜車＆箱型纜車1日券・租借雙板滑雪或單板滑雪套組＋滑雪服1日券・無酒精飲料兌換券・餐飲9折優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17245
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 2日遊】JR長野站東口⇔HAKUBA VALLEY 白馬47 冬季運動公園來回乘車券・吊椅纜車＆箱型纜車1日券・租借雙板滑雪或單板滑雪套組＋滑雪服1日券・無酒精飲料兌換券・餐飲9折優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17246
+      deadline: "2026-12-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0061tk.htm
       deadline: "2026-12-15"

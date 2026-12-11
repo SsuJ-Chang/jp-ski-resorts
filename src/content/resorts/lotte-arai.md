@@ -61,6 +61,12 @@ tickets:
     - name: 【完美行 WAmazing】【早鳥優惠／升等型】纜車1日券＋單板滑雪租借套組
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15367
       deadline: "2026-11-30"
+    - name: 【完美行 WAmazing】【經濟型】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15368
+      deadline: "2027-05-09"
+    - name: 【完美行 WAmazing】【升等型】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15369
+      deadline: "2027-05-09"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r1020tk.htm
       deadline: "2026-11-30"
