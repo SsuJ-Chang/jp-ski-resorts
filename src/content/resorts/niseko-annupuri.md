@@ -65,6 +65,10 @@ tickets:
   currency: JPY
   source: https://annupuri.info/lift-tickets/
   note: 可選 Annupuri 單獨券、Annupuri + 二世谷渡假村共通券或 Niseko United 全山共通券；全山券可使用四座雪場。
+  earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回】札幌市區各飯店出發⇔新雪谷安努普利國際滑雪場的來回車票・新雪谷全山纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15859
+      deadline: "2026-12-21"
   plans:
     - name: Annupuri 1 日券（尖峰季）
       priceLines:

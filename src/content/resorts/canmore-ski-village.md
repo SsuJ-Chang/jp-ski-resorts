@@ -53,6 +53,39 @@ tickets:
     - name: 【完美行 WAmazing】【超早鳥優惠】纜車3小時券
       url: https://tw.wamazing.com/snow/items/15034
       deadline: "2026-09-30"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15623
+      deadline: "2027-03-20"
+    - name: 【完美行 WAmazing】纜車2小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15624
+      deadline: "2027-03-20"
+    - name: 【完美行 WAmazing】纜車3小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15625
+      deadline: "2027-03-20"
+    - name: 【完美行 WAmazing】雙板滑雪・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15626
+      deadline: "2027-03-17"
+    - name: 【完美行 WAmazing】雙板滑雪・纜車3小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15627
+      deadline: "2027-03-17"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15628
+      deadline: "2027-03-17"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・纜車3小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15629
+      deadline: "2027-03-17"
+    - name: 【完美行 WAmazing】單板滑雪・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15630
+      deadline: "2027-03-17"
+    - name: 【完美行 WAmazing】單板滑雪・纜車3小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15631
+      deadline: "2027-03-17"
+    - name: 【完美行 WAmazing】單板滑雪・滑雪服・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15632
+      deadline: "2027-03-17"
+    - name: 【完美行 WAmazing】單板滑雪・滑雪服・纜車3小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15633
+      deadline: "2027-03-17"
 snowWeather:
   title: Canmore Ski Village 積雪與天氣
   provider: Weathernews

@@ -52,6 +52,21 @@ tickets:
   source: https://yokoteyama2307.com/price/
   note: 橫手山・澀峠滑雪場區域票價，兒童為小學生，長者為60歲以上，中高校生為12至18歲。
   earlyBird:
+    - name: 【完美行 WAmazing】【使用QR Code換票】橫手山・澀峠滑雪場滑雪季初期1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17592
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【使用QR Code換票】橫手山・澀峠滑雪場滑雪季初期2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17593
+      deadline: "2026-12-17"
+    - name: 【完美行 WAmazing】【使用QR Code換票】橫手山・澀峠滑雪場纜車4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17588
+      deadline: "2027-05-16"
+    - name: 【完美行 WAmazing】【使用QR Code換票】橫手山・澀峠滑雪場纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17589
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】【使用QR Code換票】橫手山・澀峠滑雪場纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17590
+      deadline: "2027-03-30"
     - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15201
       deadline: "2027-03-31"
@@ -100,6 +115,12 @@ tickets:
     - name: 【完美行 WAmazing】【使用QR Code換票】成人與學生3日券套票
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15721
       deadline: "2027-03-29"
+    - name: 【完美行 WAmazing】【使用QR Code換票】橫手山・澀峠滑雪場春季滑雪1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17594
+      deadline: "2027-05-16"
+    - name: 【完美行 WAmazing】【使用QR Code換票】橫手山・澀峠滑雪場春季滑雪2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17595
+      deadline: "2027-05-16"
   plans:
     - name: 旺季區域券（12/20-3/31）
       priceLines:
