@@ -58,9 +58,27 @@ tickets:
     - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
       deadline: "2026-12-10"
-    - name: 【完美行 WAmazing】【早鳥優惠】燒額山區域纜車1日券
-      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15257
-      deadline: "2026-12-06"
+    - name: 【完美行 WAmazing】燒額山區域滑雪季初期1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16222
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】燒額山區域滑雪季初期2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16223
+      deadline: "2026-12-17"
+    - name: 【完美行 WAmazing】燒額山區域滑雪季初期4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16224
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】燒額山區域纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16218
+      deadline: "2027-03-31"
+    - name: 【完美行 WAmazing】燒額山區域纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16219
+      deadline: "2027-03-30"
+    - name: 【完美行 WAmazing】燒額山區域纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16220
+      deadline: "2027-03-29"
+    - name: 【完美行 WAmazing】燒額山區域纜車4小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16221
+      deadline: "2027-03-31"
     - name: 【完美行 WAmazing】【使用QR Code換票】志賀高原全山共通1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15201
       deadline: "2027-03-31"

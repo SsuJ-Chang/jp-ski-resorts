@@ -56,6 +56,13 @@ tickets:
   currency: JPY
   source: https://www.kiroro.co.jp/ja/lift_price/
   note: 以下為官方一般票價；另收 IC 卡保證金 ¥500，退卡時退還。兒童為 6～12 歲，青少年為 13～18 歲，長者為 65 歲以上；5 歲以下由監護人陪同免費，但仍需支付卡片保證金。
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券（旺季）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17437
+      deadline: "2027-04-11"
+    - name: 【完美行 WAmazing】纜車1日券（春季）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17439
+      deadline: "2027-05-05"
   plans:
     - name: 1 日券 / 旺季（12/12 ~ 4/11）
       priceLines:

@@ -60,6 +60,42 @@ tickets:
   source: https://www.takasumountains.com/lift/
   note: 以下為票價頁目前列示的票種與價格，已套用至 2026-2027 雪季資料；IC 卡另收 ¥500 押金，歸還時退還。夜滑需使用夜滑相關票券。
   earlyBird:
+    - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15925
+      deadline: "2027-03-14"
+    - name: 【完美行 WAmazing】雙板滑雪・滑雪服・配件3件組
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15926
+      deadline: "2027-03-14"
+    - name: 【完美行 WAmazing】單板滑雪・滑雪服・配件3件組
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15927
+      deadline: "2027-03-14"
+    - name: 【完美行 WAmazing】【巴士去程】7:50從名古屋站出發⇒抵達Dynaland滑雪場
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15808
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士回程】17:10從Dynaland滑雪場出發⇒抵達名古屋站
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15809
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士去程】9:00從高山站出發⇒抵達Dynaland滑雪場
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15820
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士回程】16:00從Dynaland滑雪場出發⇒抵達高山站
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15821
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【高山站出發・含來回接駁服務】纜車1日券・雙板或單板滑雪板租借・滑雪服・3件組合＜Ski Plan1＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15825
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【名古屋站出發・含來回接駁服務】纜車1日券＜Ski Plan2＞
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15829
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【早上出發一日遊巴士方案】大阪地區來回・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15861
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【晚上出發一日遊巴士方案】大阪地區來回・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15862
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0231tk.htm
       deadline: "2026-12-31"

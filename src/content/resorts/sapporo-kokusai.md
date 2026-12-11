@@ -52,6 +52,13 @@ tickets:
   currency: JPY
   source: https://www.sapporo-kokusai.jp/tw/price/
   note: 網頁購買價格低於現場價；纜車票另加 ¥500 IC 卡押金，4 小時券自通過閘門起連續 4 小時有效。
+  earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回】札幌市區各飯店出發⇔札幌國際滑雪場的來回車票・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15853
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回】札幌市區各飯店出發⇔札幌國際滑雪場的來回車票・午餐券套票（餐券＋纜車1日券）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15854
+      deadline: "2026-12-21"
   plans:
     - name: 1 日券（成人）
       priceLines:
