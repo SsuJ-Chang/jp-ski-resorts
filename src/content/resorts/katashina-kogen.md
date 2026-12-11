@@ -50,6 +50,10 @@ tickets:
   currency: JPY
   source: https://katashinakogen.co.jp/price/
   note: 休日票價適用於週六、週日、國定假日，以及 12/29 ~ 1/2；平日票再依 12 月至 2 月、3 月區分。
+  earlyBird:
+    - name: 【完美行 WAmazing】片品村共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
+      deadline: "2027-03-31"
   plans:
     - name: 1 日券
       priceLines:

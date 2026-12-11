@@ -49,6 +49,10 @@ tickets:
   currency: JPY
   source: https://www.marunuma.jp/winter/ticket/
   note: 2025-2026 票價依初滑、旺季與春季期間區分；Friendly Pass 僅限指定纜車，當日 5 小時券自首次通過閘門起連續計時。詳細規則與營業日期請以官方公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】片品村共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
+      deadline: "2027-03-31"
   plans:
     - name: 初滑 1 日券（12/5-12/19）
       priceLines:
