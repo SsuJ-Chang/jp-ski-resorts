@@ -38,6 +38,11 @@ season:
   operatingPeriod: 2025/12/20～2026/03/22
   note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33311/
+tickets:
+  earlyBird:
+    - name: 【完美行 WAmazing】共通纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16277
+      deadline: "2027-03-22"
 trailMaps:
 - label: 八幡平渡假村全景雪道圖
   language: 日本語

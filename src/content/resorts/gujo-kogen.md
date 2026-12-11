@@ -49,6 +49,13 @@ tickets:
   currency: JPY
   source: https://www.takasumountains.com/lift/
   note: TAKASU MOUNTAINS 6 雪場共通券可在郡上高原使用，但官方說明郡上高原不販售共通券；完整單獨券請以飯店現地公告為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
+      deadline: "2027-02-28"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15541
+      deadline: "2027-03-14"
   plans:
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 1 日券
       priceLines:

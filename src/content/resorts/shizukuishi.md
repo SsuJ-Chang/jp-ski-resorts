@@ -45,6 +45,10 @@ tickets:
   currency: JPY
   source: https://www.princehotels.co.jp/ski/shizukuishi/winter/lift/
   note: 官方票價頁目前列示的票價表仍標示前一版雪季期間；以下金額依官方現行頁面整理，2026-2027 新季票價請待官方頁面更新後確認。成人為高中生以上，長者為 60 歲以上且需出示證明，小學生以下免費但須於售票處領取免費票。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16866
+      deadline: "2026-12-18"
   plans:
     - name: 雫石纜車／索道一日券
       priceLines:
@@ -75,10 +79,6 @@ tickets:
         - 單程：¥1,500
         - 往返：¥2,000
       note: 小學生以下免費。
-  earlyBird:
-    - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
-      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
-      deadline: "2026-12-10"
 snowWeather:
   title: 雫石雪況天氣
   provider: Weathernews

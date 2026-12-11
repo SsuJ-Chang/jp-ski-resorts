@@ -42,6 +42,11 @@ season:
   hours: 平日：9:00〜17:00 / 假日：9:00〜17:00 / 夜滑：17:00〜22:00※週五、週六は〜23時00分
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/33410/
+tickets:
+  earlyBird:
+    - name: 【完美行 WAmazing】纜車8小時券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17153
+      deadline: "2027-03-22"
 snowWeather:
   title: Spring Valley 仙台泉 積雪與天氣
   provider: Weathernews
