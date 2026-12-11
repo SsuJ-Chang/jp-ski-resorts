@@ -50,6 +50,10 @@ tickets:
   currency: JPY
   source: https://www.princehotels.co.jp/ski/karuizawa/winter/lift/#lift-fee
   note: 小學生以下全日免費，須於售票處領取免費票券；以下整理 2026-2027 官方窗口票價與會員價，均含稅。下午券自 12:00 起使用，11:30 開始販售，票券販售於營業結束前 30 分鐘截止。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券×2張
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15565
+      deadline: "2026-12-18"
   plans:
     - name: 初滑期間（2026/10/31～12/18）
       priceLines:
@@ -82,13 +86,6 @@ tickets:
         - 成人一般：¥3,000 / 會員：¥2,500
         - 小學生：¥2,000 / 會員：¥1,500
         - 3 歲以下：免費
-  earlyBird:
-    - name: 【完美行 WAmazing】【初滑早鳥優惠】纜車1日券×2張
-      url: https://tw.wamazing.com/snow/items/15566
-      deadline: "2026-10-30"
-    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券×2張
-      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15565
-      deadline: "2026-12-18"
 snowWeather:
   title: 輕井澤王子大飯店雪況預報
   provider: Weathernews

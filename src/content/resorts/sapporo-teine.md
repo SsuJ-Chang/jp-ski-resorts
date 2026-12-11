@@ -58,6 +58,67 @@ tickets:
   currency: JPY
   source: https://sapporo-teine.com/snow/lift-time
   note: 成人為 19～64 歲，長者為 65 歲以上，國中生及高中生為 13～18 歲，兒童為 4～12 歲；3 歲以下纜車免費。以下列出線上預購 / 當日窗口價格。
+  earlyBird:
+    - name: 【完美行 WAmazing】【來回巴士】札幌新大谷飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16328
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌全日空皇冠假日飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16329
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】MYSTAYS札幌Aspen飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16330
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】【來回巴士】札幌京王廣場飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16331
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌王子大飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16332
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌東急卓越大飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16333
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】MYSTAYS札幌公園精品飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16334
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌萬楓飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16335
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌東急REI飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16336
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌阿貝斯特飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16337
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌萬楓飯店⇔札幌手稻滑雪場（Olympia滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16338
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】【來回巴士】札幌全日空皇冠假日飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16339
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】MYSTAYS札幌Aspen飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16340
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌京王廣場飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16341
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌王子大飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16342
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】【來回巴士】札幌東急卓越大飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16343
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】MYSTAYS札幌公園精品飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16344
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌萬楓飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16345
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌東急REI飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16346
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【來回巴士】札幌阿貝斯特飯店⇔札幌手稻滑雪場（高地滑雪中心前）・7小時纜車券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16347
+      deadline: "2026-12-21"
   plans:
     - name: 1 日券 / 初滑（開幕 ~ 12/18）
       priceLines:
