@@ -66,6 +66,10 @@ tickets:
   currency: JPY
   source: https://www.niseko-village.com/ja/white/lift-passes/
   note: 可選二世谷渡假村單區券或 Niseko United 全山共通券；全山券可使用四座雪場。
+  earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回】札幌市區各飯店出發⇔新雪谷村滑雪度假村的來回車票・新雪谷全山纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15860
+      deadline: "2026-12-21"
   plans:
     - name: 二世谷渡假村單區 1 日券
       priceLines:

@@ -62,6 +62,9 @@ tickets:
   source: https://hodaigi.jp/lift-price/
   note: 票價依官方 2025-2026 纜車券頁整理。長者為 55 歲以上且需出示證明，國高中生需出示學生證；未就學兒童免費，但需在售票窗口領取未就學兒券。
   earlyBird:
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15545
+      deadline: "2027-03-22"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0771tk.htm
       deadline: "2026-12-04"
