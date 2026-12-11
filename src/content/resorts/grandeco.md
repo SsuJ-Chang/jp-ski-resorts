@@ -54,6 +54,13 @@ tickets:
   currency: JPY
   source: https://grandecoresort.co.jp/snow/ticket/
   note: 2026-2027 雪季票價依季節、平假日與年齡區分；線上事前購買一般票可再折價 ¥500。
+  earlyBird:
+    - name: 【完美行 WAmazing】【週末及國定假日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15133
+      deadline: "2027-03-22"
+    - name: 【完美行 WAmazing】【平日】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15134
+      deadline: "2027-03-19"
   plans:
     - name: Pre-season 1 日券（11/21-12/11）
       priceLines:

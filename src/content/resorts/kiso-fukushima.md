@@ -41,6 +41,13 @@ tickets:
   currency: JPY
   source: https://kisofukushima-ski.com/service/
   note: 票價為 2026-2027 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  earlyBird:
+    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15046
+      deadline: "2026-11-30"
+    - name: 【完美行 WAmazing】纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15047
+      deadline: "2027-02-28"
   plans:
     - name: 1 日券
       priceLines:
@@ -98,10 +105,6 @@ tickets:
       priceLines:
         - 小學生以上：¥500
       note: 購買 1 日券、下午券或季票者可免費入場。
-  earlyBird:
-    - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
-      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15046
-      deadline: "2026-11-30"
 snowWeather:
   title: 木曾福島雪況預報
   provider: Weathernews
