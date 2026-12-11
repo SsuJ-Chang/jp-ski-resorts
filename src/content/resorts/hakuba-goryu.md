@@ -63,6 +63,18 @@ tickets:
   source: https://www.hakubagoryu.jp/ski/pricing/lift-tickets/
   note: 白馬五龍與 Hakuba47 共通纜車票價；所有列示價格均含 IC 卡 ¥500 保證金，歸還卡片時退還。青年票適用 13-22 歲，僅限窗口購買並須出示附照片身分證件。
   earlyBird:
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔HAKUBA VALLEY 白馬五龍滑雪場・2日纜車券（2天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17425
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・夜間出發】新宿⇔HAKUBA VALLEY 白馬五龍滑雪場・2日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17426
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔HAKUBA VALLEY 白馬五龍滑雪場・3日纜車券（3天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17427
+      deadline: "2026-12-18"
+    - name: 【完美行 WAmazing】【巴士來回・早上出發】新宿⇔HAKUBA VALLEY 白馬五龍滑雪場・3日纜車券（4天）
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17428
+      deadline: "2026-12-18"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0041tk.htm
       deadline: "2026-12-15"

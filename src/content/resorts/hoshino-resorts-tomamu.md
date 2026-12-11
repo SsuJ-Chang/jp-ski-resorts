@@ -57,6 +57,13 @@ tickets:
   currency: JPY
   source: https://www.snowtomamu.jp/winter/ski/ticket/
   note: 窗口成人為 12～59 歲，兒童為 7～11 歲，長者為 60 歲以上；6 歲以下免費，須攜同兒童至票務櫃台辦理。網路票成人適用 12 歲以上。
+  earlyBird:
+    - name: 【完美行 WAmazing】北海道Powder Belt共通5日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15011
+      deadline: "2027-03-21"
+    - name: 【完美行 WAmazing】【巴士來回】札幌新大谷飯店出發⇔星野TOMAMU度假村 滑雪場的來回車票・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15855
+      deadline: "2026-12-21"
   plans:
     - name: 1 日券
       priceLines:

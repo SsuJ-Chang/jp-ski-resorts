@@ -69,6 +69,18 @@ tickets:
   source: https://nozawaski.com/winter/lift_price/
   note: 官方 2026–2027 一般票價適用 2026/12/19–2027/3/28；票價均為含稅。兒童為國中生以下，未就學兒童在成人陪同下每位成人可免費帶 1 名；長者為 60 歲以上且須出示證明。IC 卡票券另需 ¥500 押金。
   earlyBird:
+    - name: 【完美行 WAmazing】纜車2日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15184
+      deadline: "2027-03-27"
+    - name: 【完美行 WAmazing】纜車3日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15185
+      deadline: "2027-03-26"
+    - name: 【完美行 WAmazing】纜車4日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15186
+      deadline: "2027-03-25"
+    - name: 【完美行 WAmazing】纜車5日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15187
+      deadline: "2027-03-24"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0028tk.htm
       deadline: "2026-12-31"

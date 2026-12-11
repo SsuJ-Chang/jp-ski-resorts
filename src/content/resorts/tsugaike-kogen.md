@@ -61,6 +61,18 @@ tickets:
   source: https://www.tsugaike.gr.jp/snow/price
   note: 2026-2027 官方票價包含窗口券、WEB 早割與取消保障選項；IC 票或季票另收保證金，未滿 6 歲兒童由成人陪同時可免費。2026-2027 雪季不提供夜滑券。
   earlyBird:
+    - name: 【完美行 WAmazing】餐券・纜車1日券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15670
+      deadline: "2027-05-05"
+    - name: 【完美行 WAmazing】【巴士來回 / 一日遊】JR長野站東口⇔HAKUBA VALLEY 栂池高原滑雪場來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17249
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回 / 2日遊】JR長野站東口⇔HAKUBA VALLEY 栂池高原滑雪場來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17250
+      deadline: "2026-12-21"
+    - name: 【完美行 WAmazing】【巴士來回／3日遊】JR長野站東口⇔HAKUBA VALLEY 栂池高原滑雪場來回乘車券・吊椅纜車＆箱型纜車1日券・租借優惠券
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17251
+      deadline: "2026-12-21"
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0144tk.htm
       deadline: "2026-11-30"
