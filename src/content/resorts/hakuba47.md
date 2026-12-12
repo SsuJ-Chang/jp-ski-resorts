@@ -142,38 +142,38 @@ snowWeather:
   title: Hakuba 47雪況天氣
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/34859/
-  snowDepth: 160 cm
-  updatedAt: 2026/11/21
+  snowDepth: 50 cm
+  updatedAt: 2026/12/12 12:09:29
   forecast:
-    - date: 11/21(土)
-      weather: 雪
-      low: -1°C
-      high: 2°C
-    - date: 11/22(日)
-      weather: 雪 / 陰
-      low: -5°C
-      high: 2°C
-    - date: 11/23(月)
-      weather: 晴 / 陰
-      low: -7°C
-      high: 6°C
-    - date: 11/24(火)
-      weather: 雪
-      low: -3°C
-      high: 5°C
-    - date: 11/25(水)
-      weather: 陰 / 雪
-      low: -5°C
-      high: 4°C
-    - date: 11/26(木)
-      weather: 晴 / 陰
-      low: -6°C
+    - date: 12/12(六)
+      weather: 陰短暫雪
+      low: 0°C
       high: 9°C
-    - date: 11/27(金)
-      weather: 晴 / 陰
+    - date: 12/13(日)
+      weather: 陰轉短暫雪
+      low: -2°C
+      high: 4°C
+    - date: 12/14(一)
+      weather: 雪
+      low: 1°C
+      high: 3°C
+    - date: 12/15(二)
+      weather: 陰
       low: -3°C
-      high: 10°C
-  note: 積雪量為 11/21 查詢紀錄，來源未提供觀測時間；天氣預報資料標示於 11/11 更新，可能過時，請以最新資訊為準。
+      high: 3°C
+    - date: 12/16(三)
+      weather: 陰時多雲
+      low: -3°C
+      high: 4°C
+    - date: 12/17(四)
+      weather: 陰短暫雪
+      low: -4°C
+      high: 6°C
+    - date: 12/18(五)
+      weather: 陰
+      low: 1°C
+      high: 8°C
+  note: 積雪採 Hakuba Valley 12/12 公布值。查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
 courses:
   total: 8
   beginnerRatio: 30

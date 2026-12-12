@@ -132,10 +132,38 @@ snowWeather:
   title: 藏王溫泉雪況天氣
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/33501/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  snowDepth: 10 cm
+  updatedAt: 2026/12/12 12:09:29
+  forecast:
+    - date: 12/12(六)
+      weather: 大雪偶轉陰
+      low: -2°C
+      high: 3°C
+    - date: 12/13(日)
+      weather: 陰
+      low: -3°C
+      high: 3°C
+    - date: 12/14(一)
+      weather: 雪轉陰
+      low: -3°C
+      high: 0°C
+    - date: 12/15(二)
+      weather: 晴時多雲
+      low: -5°C
+      high: 0°C
+    - date: 12/16(三)
+      weather: 陰時多雲
+      low: -6°C
+      high: 2°C
+    - date: 12/17(四)
+      weather: 陰短暫雪
+      low: -5°C
+      high: 2°C
+    - date: 12/18(五)
+      weather: 陰
+      low: -1°C
+      high: 5°C
+  note: 積雪採藏王溫泉官方 12/12 07:14（日本時間）公布值。查詢時雪道暫停開放。天氣為雪場山麓預報，資料為查詢時的快照。
 courses:
   total: 24
   beginnerRatio: 40

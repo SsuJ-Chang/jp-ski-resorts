@@ -147,10 +147,38 @@ snowWeather:
   title: 橫手山・澀峠雪況天氣
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/34804/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 官方即時狀態頁提供各區天氣、積雪、纜車與雪道開放狀態；此資料不作為即時同步。
+  snowDepth: 20 cm
+  updatedAt: 2026/12/12 12:09:29
+  forecast:
+    - date: 12/12(六)
+      weather: 晴偶有雪
+      low: -5°C
+      high: 3°C
+    - date: 12/13(日)
+      weather: 陰
+      low: -6°C
+      high: 1°C
+    - date: 12/14(一)
+      weather: 雪轉陰
+      low: -5°C
+      high: 0°C
+    - date: 12/15(二)
+      weather: 陰時多雲
+      low: -9°C
+      high: -2°C
+    - date: 12/16(三)
+      weather: 陰時多雲
+      low: -9°C
+      high: -1°C
+    - date: 12/17(四)
+      weather: 陰短暫雪
+      low: -9°C
+      high: 1°C
+    - date: 12/18(五)
+      weather: 陰時多雲
+      low: -5°C
+      high: 1°C
+  note: 積雪採志賀高原官方 12/12 公布值。查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
 courses:
   beginnerRatio: 50
   intermediateRatio: 35

@@ -92,10 +92,38 @@ snowWeather:
   title: Kiroro Snow World雪況天氣
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/31609/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  snowDepth: 190 cm
+  updatedAt: 2026/12/12 12:09:29
+  forecast:
+    - date: 12/12(六)
+      weather: 陰
+      low: -8°C
+      high: -4°C
+    - date: 12/13(日)
+      weather: 陰偶有雪
+      low: -8°C
+      high: -5°C
+    - date: 12/14(一)
+      weather: 陰轉雪
+      low: -9°C
+      high: -6°C
+    - date: 12/15(二)
+      weather: 陰
+      low: -8°C
+      high: -2°C
+    - date: 12/16(三)
+      weather: 晴時多雲
+      low: -6°C
+      high: 1°C
+    - date: 12/17(四)
+      weather: 陰
+      low: -7°C
+      high: 2°C
+    - date: 12/18(五)
+      weather: 陰短暫雪
+      low: -5°C
+      high: 0°C
+  note: 查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
 courses:
   total: 23
   beginnerRatio: 14

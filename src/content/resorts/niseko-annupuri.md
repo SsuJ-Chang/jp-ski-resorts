@@ -118,10 +118,38 @@ snowWeather:
   title: 二世谷 Annupuri 雪況天氣
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/31603/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況顯示沿用建站期間的靜態佔位資料；出發前請以雪場當季公告與最新天氣資訊為準。
+  snowDepth: 70 cm
+  updatedAt: 2026/12/12 12:09:29
+  forecast:
+    - date: 12/12(六)
+      weather: 間歇性下雪
+      low: -5°C
+      high: -2°C
+    - date: 12/13(日)
+      weather: 陰偶有雪
+      low: -6°C
+      high: -3°C
+    - date: 12/14(一)
+      weather: 陰偶有雪
+      low: -8°C
+      high: -4°C
+    - date: 12/15(二)
+      weather: 陰
+      low: -11°C
+      high: 0°C
+    - date: 12/16(三)
+      weather: 晴時多雲
+      low: -8°C
+      high: 3°C
+    - date: 12/17(四)
+      weather: 陰
+      low: -10°C
+      high: 4°C
+    - date: 12/18(五)
+      weather: 陰
+      low: -4°C
+      high: 2°C
+  note: 查詢時大部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
 courses:
   beginnerRatio: 23
   intermediateRatio: 46

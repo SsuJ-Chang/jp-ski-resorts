@@ -93,10 +93,38 @@ snowWeather:
   title: Mount Racey 積雪與天氣
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/31608/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  snowDepth: 30 cm
+  updatedAt: 2026/12/12 12:09:29
+  forecast:
+    - date: 12/12(六)
+      weather: 晴偶有雪
+      low: -6°C
+      high: -1°C
+    - date: 12/13(日)
+      weather: 陰偶有雪
+      low: -7°C
+      high: -4°C
+    - date: 12/14(一)
+      weather: 陰偶有雪
+      low: -10°C
+      high: -4°C
+    - date: 12/15(二)
+      weather: 晴時多雲
+      low: -12°C
+      high: -2°C
+    - date: 12/16(三)
+      weather: 晴時多雲
+      low: -9°C
+      high: 2°C
+    - date: 12/17(四)
+      weather: 陰短暫雪
+      low: -8°C
+      high: 4°C
+    - date: 12/18(五)
+      weather: 陰
+      low: -5°C
+      high: 2°C
+  note: 查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
 courses:
   total: 18
   beginnerRatio: 20
