@@ -81,7 +81,7 @@ tickets:
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17259
       deadline: "2027-03-21"
     - name: 【完美行 WAmazing】【湯澤高原滑雪場・GALA湯澤・石打丸山】三山共通纜車3日券
-      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17258
+      url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17260
       deadline: "2027-03-20"
     - name: 官網一日券（數量限制）
       url: https://gala.co.jp/winter/information/lifttickethayawarisale20261015/
