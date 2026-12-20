@@ -33,11 +33,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/2hDKtLCWbHwMGXG18
   phone: 0164-53-3002
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；新開放日待公告，預計營業至 2027/3/14
   hours: 平日：10:00〜17:00 / 假日：9:30〜17:00（日國定假日限定） / 夜滑：17:00〜21:00(1、2月の金・週六限定)
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31303/
+  source: https://www.town.mashike.hokkaido.jp/tourism/place/ski/index.html
 snowWeather:
   title: 增毛町暑寒別岳 積雪與天氣
   provider: Weathernews

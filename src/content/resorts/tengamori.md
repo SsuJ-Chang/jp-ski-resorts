@@ -34,11 +34,38 @@ contact:
     googleMaps: https://maps.app.goo.gl/4C9WYd1nhirszkKcA
   phone: 0182-45-9816
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/29～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/7
   hours: 平日：9:00〜16:30 / 假日：9:00〜16:30 / 夜滑：18:00〜21:00 ※週五、週六限定
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33221/
+  source: https://tengamori.com/ski/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.city.yokote.lg.jp/shisetsu/1001526/1002628.html
+  note: 兒童為小學生；長者票適用條件請洽雪場。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,700
+        - 兒童：¥1,800
+        - 長者：¥1,400
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥1,700
+        - 兒童：¥1,100
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥1,500
+        - 兒童：¥900
+    - name: 2 小時券
+      priceLines:
+        - 成人：¥1,200
+        - 兒童：¥700
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,700
+        - 兒童：¥1,100
 snowWeather:
   title: 天下森積雪與天氣
   provider: Weathernews

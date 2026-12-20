@@ -33,8 +33,8 @@ contact:
     googleMaps: https://maps.app.goo.gl/sLC6p8wfE6BFvmtTA
   phone: 0268-69-2232
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開幕，兩度延期至 12/26 預定～2027/3/28
   hours: 平日 8:30〜16:00；週末及國定假日 8:00〜16:30
   note: 各纜車的最終運轉時間不同，且營業日期與時間會依積雪、天候調整；出發前請以官方公告確認。
   source: https://blanche-ski.com/winter/today/
@@ -45,10 +45,10 @@ trailMaps:
   url: https://blanche-ski.com/winter/wp-content/uploads/2025/11/%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%9E%E3%83%83%E3%83%97_2025.pdf
   sourceLabel: Blanche Takayama Ski Resort
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://blanche-ski.com/winter/fee/
-  note: 所列為 2025-2026 雪季官方一般票價，均含稅。幼兒為學齡前兒童、小學生票適用小學生、成人為國中生以上；長者為 55 至 69 歲、Gold 為 70 歲以上，購買年齡優惠票須出示證明。每月第 3 個週日，小學生以下纜車票免費。
+  note: 所列為 2026-2027 雪季官方一般票價，均含稅。幼兒為學齡前兒童、小學生票適用小學生、成人為國中生以上；長者為 55 至 69 歲、Gold 為 70 歲以上，購買年齡優惠票須出示證明。每月第 3 個週日，小學生以下纜車票免費。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0077tk.htm
@@ -57,40 +57,40 @@ tickets:
     - name: 1 日券
       priceLines:
         - 幼兒：免費
-        - 小學生：¥3,000
-        - 成人：¥5,700
-        - 長者：¥4,600
-        - Gold：¥4,100
+        - 小學生：¥3,500
+        - 成人：¥6,000
+        - 長者：¥5,000
+        - Gold：¥4,500
     - name: 2 日券
       priceLines:
         - 幼兒：免費
-        - 小學生：¥5,200
-        - 成人：¥9,900
-        - 長者：¥7,800
-        - Gold：¥6,800
+        - 小學生：¥5,500
+        - 成人：¥10,500
+        - 長者：¥8,500
+        - Gold：¥7,500
     - name: 下午券（11:30 起至營業結束）
       priceLines:
         - 幼兒：免費
-        - 小學生：¥2,600
-        - 成人：¥5,100
-        - 長者：¥4,100
-        - Gold：¥3,600
+        - 小學生：¥3,000
+        - 成人：¥5,500
+        - 長者：¥4,500
+        - Gold：¥4,000
     - name: 1 回券
       priceLines:
         - 幼兒：免費
-        - 小學生、成人、長者、Gold：¥700
+        - 小學生、成人、長者、Gold：¥800
     - name: 家庭套票
       priceLines:
-        - A：成人 1 名＋小學生 1 名：¥8,000
-        - B：成人 2 名＋小學生 1 名：¥13,000
-        - C：成人 2 名＋小學生 2 名：¥15,500
-        - 每增加 1 名小學生：＋¥2,500
+        - A：成人 1 名＋小學生 1 名：¥8,500
+        - B：成人 2 名＋小學生 1 名：¥14,000
+        - C：成人 2 名＋小學生 2 名：¥17,000
+        - 每增加 1 名小學生：＋¥3,000
     - name: 雪季券
       priceLines:
-        - 成人：¥60,000
-        - 長者：¥55,000
-        - Gold：¥45,000
-        - 小學生：¥35,000
+        - 成人：¥65,000
+        - 長者：¥60,000
+        - Gold：¥50,000
+        - 小學生：¥40,000
 snowWeather:
   title: Blanche 高山雪況預報
   provider: Weathernews

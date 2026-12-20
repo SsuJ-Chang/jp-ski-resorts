@@ -34,10 +34,28 @@ contact:
     googleMaps: https://maps.app.goo.gl/hZVq96KcgggFWGcg9
   phone: 0224-24-8111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/03/15
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33411/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/18 開放，因積雪不足延期；結束日期待確認
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://www.nposki.com/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://nposki.com/lift/
+  note: 兒童為小、國中生；學生優惠適用高中、大學與專門學校學生。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,900
+        - 長者：¥3,600
+        - 學生：¥2,500
+        - 兒童：¥1,500
+    - name: 雪季券
+      priceLines:
+        - 成人：¥39,000
+        - 長者：¥35,000
+        - 學生：¥10,000
+        - 兒童：¥4,000
 snowWeather:
   title: 宮城藏王白石雪況天氣
   provider: Weathernews

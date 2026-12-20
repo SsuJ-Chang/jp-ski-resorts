@@ -38,11 +38,42 @@ contact:
     googleMaps: https://maps.app.goo.gl/hm2Xvf7SEMdmCeBi9
   phone: 0165-35-3410
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/18～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/19 開放至 2027 年 3 月下旬，實際依雪況調整
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31302/
+  source: https://www.horotachi-horokanai.com/
+tickets:
+  season: 未標示
+  currency: JPY
+  source: https://www.horotachi-horokanai.com/slopesandcourses
+  note: 官網票價表未標示適用雪季，2026-2027 票價仍待確認；未就學兒童由家長陪同時免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,500
+        - 國中生 / 高中生：¥2,600
+        - 小學生：¥2,100
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,400
+        - 國中生 / 高中生：¥1,800
+        - 小學生：¥1,400
+    - name: 11 回券
+      priceLines:
+        - 成人：¥3,000
+        - 國中生 / 高中生：¥2,250
+        - 小學生：¥1,800
+    - name: 1 回券
+      priceLines:
+        - 成人：¥300
+        - 國中生 / 高中生：¥250
+        - 小學生：¥200
+    - name: 雪季券
+      priceLines:
+        - 成人：¥30,000
+        - 國中生 / 高中生：¥23,000
+        - 小學生：¥20,000
 snowWeather:
   title: Horotachi 積雪與天氣
   provider: Weathernews

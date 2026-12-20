@@ -32,11 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/9VeJYAezST2VLN8Q9
   phone: 0288-62-2532
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/30～2026/03/19
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/25 開放，結束日期待公告
   hours: 平日：9:00〜16:00 假日：8:30〜16:00(時間延長の場合あり） 夜滑：無
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/34102/
+  note: 開放日安全祈願祭結束後預定免費搭乘纜車，是否開放仍依雪道狀況決定。
+  source: https://nikkoyumoto-ski.com/
 trailMaps:
 - label: 日光湯元溫泉 官方雪道資訊
   language: 日本語
@@ -44,7 +44,7 @@ trailMaps:
   url: https://nikkoyumoto-ski.com/guide.html
   sourceLabel: Nikko Yumoto Onsen Ski Area Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://nikkoyumoto-ski.com/info.html#fee
   note: 票券皆於日光湯元 Lodge 內販售；小人為小學生，未就學兒童免費，3 歲以下不可搭乘纜車。長者與 Silver 票需出示年齡證明。

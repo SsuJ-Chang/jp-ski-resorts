@@ -30,25 +30,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/H2orNs9JLBkYt8zm9
   phone: 0763-37-1575
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/20～3/1
+  label: 2026-2027
+  operatingPeriod: 2026/12/26～2027/2/28 預定
   hours: 8:30-16:30
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35502/
+  note: 實際開放日期依積雪與官方公告調整。
+  source: https://ski.yumeno-taira.com/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35502/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  source: https://ski.yumeno-taira.com/fee/
+  note: 兒童為小學生及國中生，未就學兒童免費；週三非國定假日成人 1 日券 1,800 日圓、半日券 1,300 日圓。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥2,930
-        - 兒童：¥2,090
+        - 成人：¥3,500
+        - 兒童：¥2,500
     - name: 半日券
       priceLines:
-        - 成人：¥1,880
-        - 兒童：¥1,360
+        - 成人：¥2,500
+        - 兒童：¥2,000
+    - name: 1 回券
+      priceLines:
+        - 成人：¥300
+        - 兒童：¥200
+    - name: 11 回券
+      priceLines:
+        - 成人：¥3,000
+        - 兒童：¥2,000
 snowWeather:
   title: 礪波夢之平雪況天氣
   provider: Weathernews

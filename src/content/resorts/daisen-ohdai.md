@@ -36,11 +36,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/nGWt8ivHfHApwgrb6
   phone: 0187-89-1788
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/29～2026/03/01
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/7；部分日期停駛，詳見官網
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：18:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33217/
+  source: https://ohdai.omagari-sc.com/annai.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://ohdai.omagari-sc.com/annai.html
+  note: 成人為國中生以上，兒童為小學生以下，長者為 60 歲以上。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,700
+        - 兒童 / 長者：¥2,600
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥3,200
+        - 兒童 / 長者：¥2,200
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥2,800
+        - 兒童 / 長者：¥2,000
+    - name: 11 回券
+      priceLines:
+        - 成人：¥3,600
+        - 兒童 / 長者：¥2,300
 snowWeather:
   title: 大台積雪與天氣
   provider: Weathernews

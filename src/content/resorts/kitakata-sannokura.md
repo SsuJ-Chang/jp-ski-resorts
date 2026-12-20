@@ -30,10 +30,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/jziEvXTvm2YWErkv9
   phone: 0241-36-2071
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/15
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33629/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因雪況延期；預計營業至 2027/3/14
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://sites.google.com/view/sannokura-area
 snowWeather:
   title: 三之倉雪況天氣
   provider: Weathernews

@@ -32,58 +32,62 @@ contact:
     googleMaps: https://maps.app.goo.gl/NV6dADgDQFPhVVm2A
   phone: 0267-55-6868
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/6～2026/4/10
+  label: 2026-2027
+  operatingPeriod: 2026/11/27 部分開放～2027 年 4 月中旬預定
   hours: 12/13-3/29 為 8:30-16:30，初滑與春滑期間為 9:00-15:00
-  note: 2025-2026 雪季已於 2026/4/10 結束；官方公告 2026-2027 雪季預定 2026 年 11 月中旬開放，確定日期與票價需待官方更新。
+  note: 11/27 起部分雪道開放；各區域營業狀況依積雪及官方公告調整。
   source: https://whitebirch.co.jp/shirakaba2in1/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://whitebirch.co.jp/ski-price2023-24/
-  note: 白樺高原國際與しらかば2in1 使用共通纜車券。購票需另付 IC 票保證金 ¥500，退還 IC 票時返還；Youth 為 13-22 歲，Middle 為 60-69 歲，兒童為 12 歲以下，Senior 為 70 歲以上。2026-2027 票價需待官方更新。
+  source: https://whitebirch.co.jp/winter-season/ski-price2023-24/
+  note: 白樺高原國際與 2in1 使用共通券，IC 卡保證金 ¥500；成人 23-59 歲、兒童 12 歲以下、Youth 13-22 歲、Middle 60-69 歲、Senior 70 歲以上。
   plans:
     - name: 假日 1 日券
       priceLines:
-        - 成人：¥5,800
-        - Youth / Middle：¥5,220
-        - 兒童 / 長者：¥3,480
-      note: 適用週六、週日、國定假日與年末年始期間。
-    - name: 平日 1 日券
+        - 成人：¥6,400
+        - 兒童：¥3,520
+        - Youth：¥5,570
+        - Middle：¥5,760
+        - Senior：¥4,800
+      note: 週末、國定假日及 12/29-1/3 適用。
+    - name: 平日 1 日券／4 小時券
       priceLines:
-        - 成人：¥5,220
-        - Youth / Middle：¥4,690
-        - 兒童 / 長者：¥3,130
-      note: 不含週六、週日、國定假日與 12/27-1/4 年末年始。
-    - name: 4 小時券
-      priceLines:
-        - 成人：¥5,220
-        - Youth / Middle：¥4,690
-        - 兒童 / 長者：¥3,130
-      note: 從第一次通過 gate 起算 4 小時內有效。
+        - 成人：¥5,760
+        - 兒童：¥3,160
+        - Youth：¥5,010
+        - Middle：¥5,180
+        - Senior：¥4,320
+      note: 4 小時券自首次通過閘門起算；平日票不含 12/29-1/3。
     - name: 午後 B 券
       priceLines:
-        - 成人：¥3,770
-        - Youth / Middle：¥3,390
-        - 兒童 / 長者：¥2,260
+        - 成人：¥4,160
+        - 兒童：¥2,280
+        - Youth：¥3,620
+        - Middle：¥3,740
+        - Senior：¥3,120
       note: 每日 14:00 起可使用。
     - name: 1 回券
       priceLines:
-        - 成人：¥1,000
-        - Youth / Middle：¥900
-        - 兒童 / 長者：¥600
-    - name: 季票
+        - 成人：¥1,100
+        - 兒童／Senior：¥660
+        - Youth／Middle：¥990
+    - name: 一般季票
       priceLines:
-        - 成人：¥72,500
-        - Youth / Middle：¥65,250
-        - 兒童 / 長者：¥43,500
-      note: 2025/12/13-2026/3/29 可使用。
+        - 成人：¥80,000
+        - 兒童：¥44,000
+        - Youth：¥69,600
+        - Middle：¥72,000
+        - Senior：¥60,000
+      note: 2026/12/12-2027/3/28 可使用。
     - name: Long Season 季票
       priceLines:
-        - 成人：¥96,000
-        - Youth / Middle：¥86,400
-        - 兒童 / 長者：¥57,600
-      note: 自 2in1 雪場開放日至當季營業結束可使用。
+        - 成人：¥106,000
+        - 兒童：¥58,300
+        - Youth：¥92,220
+        - Middle：¥95,400
+        - Senior：¥79,500
+      note: 自 2in1 開放日至當季營業結束可使用。
 snowWeather:
   title: SURF&SNOW 白樺 2in1 雪場概要
   provider: Weathernews

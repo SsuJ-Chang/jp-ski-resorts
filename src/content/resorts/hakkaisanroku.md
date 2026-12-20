@@ -33,11 +33,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/APApgcH7ZsFvyrMV9
   phone: 025-779-3103
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/25～2026/3/15
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/25～2027/3/14
   hours: 平日 9:00-16:30；假日 8:00-16:30
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/35492/
+  note: 積雪不足時開放日期可能延後；週一除國定假日外休場，實際營業請以官方公告為準。
+  source: https://hakkai36.com/
 trailMaps:
 - label: 八海山麓雪道圖
   language: 日本語
@@ -48,7 +48,7 @@ tickets:
   season: 2025-2026
   currency: JPY
   source: https://hakkai36.com/fee/
-  note: 長者購票需出示身分證明；未滿小學生免費。票價可能調整，請以官方公告為準。
+  note: 目前保留官網所列票價，但官網未標示適用雪季，2026-2027 票價尚待確認；長者購票需出示身分證明，未滿小學生免費。
   earlyBird:
     - name: 【完美行 WAmazing】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17151

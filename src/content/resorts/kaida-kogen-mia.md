@@ -32,16 +32,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/95hSkfKDWAXM4Z6bA
   phone: 0264-44-1111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 2026-2027 雪季整季停止營業
   hours: 平日 8:30〜16:30；假日 8:30〜16:30
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 官方已宣布本雪季不營業；未來恢復營業時間待公告。
   source: https://weathernews.jp/ski/spot/34854/
 tickets:
   season: 2025-2026
   currency: JPY
   source: https://weathernews.jp/ski/spot/34854/
-  note: 票價為 2025-2026 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  note: 本季整季停止營業，以下保留 2025-2026 舊票價供參考。
   plans:
     - name: 1 日券
       priceLines:

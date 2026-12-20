@@ -30,10 +30,31 @@ contact:
     googleMaps: https://maps.app.goo.gl/S8PC247KXVTQHsZCA
   phone: 0241-78-2220
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/03/22
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33601/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/22
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://takatsue.jp/information/8/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://takatsue.jp/lift-ticket/
+  note: 成人為國中生以上，兒童為 5 歲至小學生，長者為 60 歲以上；以下為現場票價。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥6,000
+        - 長者：¥5,000
+        - 兒童：¥4,300
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥5,500
+        - 長者：¥4,700
+        - 兒童：¥4,000
+    - name: 2 日券
+      priceLines:
+        - 成人：¥11,000
+        - 長者：¥9,000
+        - 兒童：¥7,500
 snowWeather:
   title: 會津高原高杖雪況天氣
   provider: Weathernews

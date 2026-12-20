@@ -32,16 +32,16 @@ contact:
     googleMaps: https://www.google.com/maps/search/?api=1&query=Hijiri%20Kogen%20Ski%20Area
   phone: 0263-67-2133
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/12～2026/2/27
+  label: 2026-2027
+  operatingPeriod: 2026 年 12 月下旬～2027 年 3 月中旬預定，依積雪調整
   hours: 平日、週末及國定假日 8:40〜16:30
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
   source: https://www.vill.omi.nagano.jp/kanko/guide/enjoy/kanko66.html
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.vill.omi.nagano.jp/kanko/guide/enjoy/kanko66.html
-  note: 官方頁面於 2026/1/12 更新；成人為高中生以上，兒童為國中生以下，長者為 60 歲以上。平日不包含 12/30 至 1/7、週末及國定假日。
+  note: 成人為高中生以上，兒童為國中生以下，長者為 60 歲以上。平日不包含 12/30 至 1/7、週末及國定假日；12 次券已取消。
   plans:
     - name: 1 日券
       priceLines:
@@ -51,12 +51,6 @@ tickets:
       priceLines:
         - 週末及國定假日：成人 ¥2,000、兒童 ¥1,500、長者 ¥1,500
         - 平日：成人 ¥1,500、兒童 ¥800、長者 ¥1,500
-    - name: 12 次券
-      priceLines:
-        - 成人：¥2,000
-        - 兒童：¥1,500
-        - 長者：¥2,000
-      note: 平日無折扣。
     - name: 單次券
       priceLines:
         - 成人：¥200

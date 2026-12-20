@@ -35,11 +35,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/H5PHcp44m4TujPxY7
   phone: 0779-87-6109
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/20～4/5
+  label: 2026-2027
+  operatingPeriod: 2026/12/19 部分雪道開放～2027/4/4 預定
   hours: 平日 8:30-16:30；假日 8:00-16:30
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35707/
+  note: 12/19 起先開放人工雪雪道，其他區域依積雪調整。
+  source: https://jamresort.jp/activity-white/lift-ticket/
 trailMaps:
 - label: Ski Jam 勝山 雪道圖
   language: 日文
@@ -47,10 +47,10 @@ trailMaps:
   url: https://jamresort.jp/wp-content/uploads/2026/06/jam_coursemap.pdf
   sourceLabel: JAM Resort Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://jamresort.jp/activity-white/lift-ticket/
-  note: 官網列有平日與特定日定價，特定日包含 12/29、12/30、1/2、1/3、1/10、1/11、2/21、2/22。購買任何纜車券另收 IC 卡押金 ¥500，還卡後退還；4 歲起需購票。
+  note: 特定日為 2027/1/2-3、1/9-10、2/13；初滑及春滑期間為 12/19-25、3/29-4/4。IC 卡押金 ¥500 可退還；未就學兒童免費但須領卡。
   earlyBird:
     - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
@@ -73,42 +73,19 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人（國中生以上）：平日 ¥6,000
+        - 成人（國中生以上）：初滑／春滑 ¥4,500、平日 ¥5,500、週末假日 ¥6,200
         - 成人（國中生以上）：特定日 ¥6,500
-        - 長者（60 歲以上）：平日 ¥5,000
-        - 長者（60 歲以上）：特定日 ¥5,500
-        - 兒童（小學生）：¥3,500
-        - 兒童（4 歲至學齡前）：¥2,000
-    - name: 2 日券
+        - 長者（60 歲以上）：初滑／春滑 ¥4,000、平日 ¥5,000、週末假日 ¥5,700、特定日 ¥6,000
+        - 兒童（小學生）：¥2,900
+        - 未就學兒童：免費
+    - name: 1 回券
       priceLines:
-        - 成人（國中生以上）：平日 ¥11,000
-        - 成人（國中生以上）：特定日 ¥11,500
-        - 長者（60 歲以上）：平日 ¥9,000
-        - 長者（60 歲以上）：特定日 ¥9,500
-        - 兒童（小學生）：¥6,000
-        - 兒童（4 歲至學齡前）：¥3,400
-      note: 含特定日的 2 日券，以及 12/29、1/2、1/10、2/21 販售的 2 日券，成人 ¥12,000、長者 ¥10,000。
-    - name: 上午券（13:00 前）
+        - 全年齡共通：¥1,000
+    - name: Variety 區域券
       priceLines:
-        - 成人（國中生以上）：平日 ¥5,500
-        - 成人（國中生以上）：特定日 ¥6,000
-        - 長者（60 歲以上）：平日 ¥4,600
-        - 長者（60 歲以上）：特定日 ¥5,000
-        - 兒童（小學生）：¥3,100
-        - 兒童（4 歲至學齡前）：¥1,700
-    - name: 下午券（12:00 起）
-      priceLines:
-        - 成人（國中生以上）：平日 ¥5,500
-        - 成人（國中生以上）：特定日 ¥6,000
-        - 長者（60 歲以上）：平日 ¥4,600
-        - 長者（60 歲以上）：特定日 ¥5,000
-        - 兒童（小學生）：¥3,100
-        - 兒童（4 歲至學齡前）：¥1,700
-    - name: 點數券
-      priceLines:
-        - 1 點：¥600
-        - 11 點：¥6,000
-      note: 四人纜車每搭乘一次扣 2 點，三人與雙人纜車每次扣 1 點；點數券限購買當季使用。
+        - 成人：¥5,200
+        - 兒童：¥2,800
+      note: 含指定區域纜車與兒童樂園入場。
 snowWeather:
   title: Ski Jam 勝山雪況天氣
   provider: Weathernews

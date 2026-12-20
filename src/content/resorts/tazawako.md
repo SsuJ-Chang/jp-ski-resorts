@@ -40,10 +40,10 @@ contact:
   phone: 0187-46-2011
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/19～2027/03/28
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延至預計 12/26；預計營業至 2027/3/28
   hours: 主要四人座纜車平日 9:00〜16:00，週末、國定假日及跨年期間 8:30〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://www.tazawako-ski.com/lif/
+  source: https://www.tazawako-ski.com/news/
 trailMaps:
 - label: 田澤湖雪道圖
   language: 日本語

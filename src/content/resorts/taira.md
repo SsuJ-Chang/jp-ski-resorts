@@ -28,21 +28,25 @@ contact:
     googleMaps: https://maps.app.goo.gl/ygfweXjPvcLxptpm8
   phone: 0763-66-2911
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/20～3/15
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 起視降雪開放，因積雪不足延期；開幕日待公告
   hours: 8:30-16:30
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35504/
+  note: 12/12 為安全祈願祭，實際開放日期依積雪決定。
+  source: https://gokayama-taira.com/ski/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35504/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  source: https://gokayama-taira.com/ski/charge
+  note: 一般票價本季維持不變；兒童為國中生以下，長者為 60 歲以上。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,000
-        - 小學生：¥2,500
+        - 成人：¥3,500
+        - 兒童／長者：¥3,000
+    - name: 半日券
+      priceLines:
+        - 成人：¥2,500
+        - 兒童／長者：¥2,000
 snowWeather:
   title: Taira雪況天氣
   provider: Weathernews

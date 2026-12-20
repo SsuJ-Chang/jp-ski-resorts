@@ -30,11 +30,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/ZZtu6sNfJxpuCwHK6
   phone: 0197-82-2410
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12 下旬～2026/03 上旬
+  label: 2026-2027
+  operatingPeriod: 本雪季休業；2026 年 8 月豪雨造成雪道地滑
   hours: 9:00-16:00
-  note: 營業期間與時間為公開雪場資料；積雪不足時可能調整開放日與營業範圍，請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33322/
+  note: 依西和賀町公告，2026-2027 雪季停止營業。
+  source: https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kyoikuiinkai_shogaigakushuuka/1/3/1/944.html
 snowWeather:
   title: 湯田雪況天氣
   provider: Weathernews

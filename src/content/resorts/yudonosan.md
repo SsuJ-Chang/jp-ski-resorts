@@ -34,11 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/v623cYU4kF4J3iu17
   phone: 0235-54-6450
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/06～2026/03/31
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/5 試營運，因積雪不足延期；預計營業至 2027/3/31
   hours: 8:45-16:00
   note: 營業時間會依日落時間及積雪狀況調整。
-  source: https://yudonosan.com/price/
+  source: https://yudonosan.com/information/
 tickets:
   season: 2025-2026
   currency: JPY

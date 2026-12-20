@@ -34,11 +34,25 @@ contact:
     googleMaps: https://maps.app.goo.gl/gV9JHD6gkMgoxmJY6
   phone: 0195-78-2577
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/22
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33311/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延至預計 12/26；預計營業至 2027/3/22
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://www.hachimantai.co.jp/information/42280/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.hachimantai.co.jp/winter/
+  note: 下倉與 Panorama 共通票；成人為高中生以上，兒童為小、國中生，長者為 60 歲以上。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥6,000
+        - 長者：¥4,700
+        - 兒童：¥3,400
+    - name: 5 小時券
+      priceLines:
+        - 成人：¥5,500
+        - 兒童：¥3,100
   earlyBird:
     - name: 【完美行 WAmazing】共通纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16277

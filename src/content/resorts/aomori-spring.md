@@ -34,11 +34,42 @@ contact:
     googleMaps: https://maps.app.goo.gl/uJsajKSdcaE3beoX8
   phone: 0173-72-1011
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/04/05
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；預計營業至 2027/4/4
   hours: 8:30-15:30
   note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33103/
+  source: https://aomorispring.com/ja/ski/lift-passes
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://aomorispring.com/ja/ski/lift-passes
+  note: 長者為 60 歲以上，兒童為小學生以下；每名成人可免費帶 1 名未就學兒童。另有東北及西北五地區居民優惠。
+  plans:
+    - name: 一般季 1 日券
+      priceLines:
+        - 成人：¥9,400
+        - 長者：¥7,800
+        - 兒童：¥5,500
+    - name: 旺季 1 日券
+      priceLines:
+        - 成人：¥10,800
+        - 長者：¥9,000
+        - 兒童：¥6,300
+    - name: 春季 1 日券
+      priceLines:
+        - 成人：¥7,000
+        - 長者：¥5,500
+        - 兒童：¥4,100
+    - name: 一般季 / 旺季午後券
+      priceLines:
+        - 成人：¥6,800
+        - 長者：¥5,500
+        - 兒童：¥4,100
+    - name: 春季午後券
+      priceLines:
+        - 成人：¥5,500
+        - 長者：¥4,300
+        - 兒童：¥3,200
 snowWeather:
   title: 青森 Spring 雪況天氣
   provider: Weathernews

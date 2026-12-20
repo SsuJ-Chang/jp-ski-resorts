@@ -32,16 +32,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/8GqAQEKj3PzwtoLT8
   phone: 025-558-2244
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/29～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/18～2027/3/22；開放延期，日期未定
   hours: 平日 8:30-16:30；假日 8:30-16:30
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 原定 12/18 開放因積雪不足延期，實際開放日待公告。
   source: https://weathernews.jp/ski/spot/35429/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://seasidevalley.com/price/
-  note: 兒童票適用 3 歲以上至國中生；長者票適用 60 歲以上，購票時需出示身分證明。身心障礙者票需出示身心障礙手冊或證明。
+  note: 官方表示 2026-2027 雪季使用費不變；兒童票適用 3 歲以上至國中生，長者票適用 60 歲以上，購票需出示證明。
   plans:
     - name: 單次券
       priceLines:

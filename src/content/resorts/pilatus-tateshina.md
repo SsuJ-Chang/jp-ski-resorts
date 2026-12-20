@@ -32,34 +32,34 @@ contact:
     googleMaps: https://maps.app.goo.gl/VSByomDsRuHfgCX77
   phone: 0266-67-2009
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/4/5
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開幕，兩度延期且新日期待公告；2027/4/4 結束預定
   hours: 9:00-16:00
   note: 營業期間、纜車與雪道開放時間會依日落、天候、積雪及場內維護調整，出發前請以官方公告確認。
   source: https://www.pilatus.jp/price/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.pilatus.jp/price/
   note: 成人為國中生以上，兒童為小學生，長者為 60 歲以上。1 日、2 日、上午、下午及季票可搭乘纜車與吊椅上行，但屬滑雪與雪板專用票，不能用於觀光或下行搭乘；未滿 6 歲兒童每位購票成人可免費攜帶 2 人。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥6,000
+        - 成人：¥6,500
         - 兒童：¥3,000
-        - 長者：¥4,500
+        - 長者：¥4,900
     - name: 2 日券
       priceLines:
-        - 成人：¥10,200
+        - 成人：¥11,000
         - 兒童：¥5,100
     - name: 上午券
       priceLines:
-        - 成人：¥4,400
+        - 成人：¥4,700
         - 兒童：¥2,200
       note: 營業開始至 13:00。
     - name: 下午券
       priceLines:
-        - 成人：¥4,400
+        - 成人：¥4,700
         - 兒童：¥2,200
       note: 12:00 至營業結束。
     - name: 吊椅 1 回券

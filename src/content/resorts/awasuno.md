@@ -30,21 +30,35 @@ contact:
     googleMaps: https://maps.app.goo.gl/t7iEJv7jKs8eTYni9
   phone: 076-460-3688
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/20～3/15
+  label: 2026-2027
+  operatingPeriod: 原訂 2026 年 12 月上旬開幕，延期且日期待公告；2027/3/28 結束預定
   hours: 8:30-16:00
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35509/
+  note: 3/15 起僅週末與國定假日營業；開放時間依積雪調整。
+  source: https://awasuno.com/winter/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35509/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  source: https://awasuno.com/winter/lift
+  note: 區域券含兒童樂園；年齡及販售條件請以官方公告為準。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,000
-        - 小學生：¥3,000
+        - 成人：¥4,800
+        - 兒童：¥3,300
+        - 長者／高中生：¥4,300
+      note: 至 2027/3/14。
+    - name: 半日券
+      priceLines:
+        - 成人：¥4,100
+        - 兒童：¥2,600
+        - 長者／高中生：¥3,600
+      note: 至 2027/3/14。
+    - name: 春季 1 日券
+      priceLines:
+        - 成人：¥3,800
+        - 兒童：¥2,300
+        - 長者／高中生：¥3,300
+      note: 2027/3/20 起。
 snowWeather:
   title: Awasuno雪況天氣
   provider: Weathernews

@@ -37,10 +37,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/EgMfCNTuwxASkpYt5
   phone: 0278-75-2321
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/30
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 8:30-16:45
-  note: 官方票價頁標示無夜滑；營業期間沿用 2025-2026 公開資料，實際開放日與營業時間請以官方最新公告為準。
+  note: 原定 12/19 開放因積雪不足延期，實際開放日待公告。
   source: https://fujiwaraski.com/charge/
 trailMaps:
 - label: 藤原官方雪道資訊
@@ -52,7 +52,7 @@ tickets:
   season: 2025-2026
   currency: JPY
   source: https://fujiwaraski.com/charge/
-  note: 官方票價頁標示兒童與 55 歲以上長者票價較親民；未就學兒童需家長同行，購買纜車券者可享 Hotel Sunbird 大浴場折扣。
+  note: 已確認本季 1 日券與前季同價；其餘票種仍保留前季資料，適用價格待官方確認。未就學兒童需家長同行。
   earlyBird:
     - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16278

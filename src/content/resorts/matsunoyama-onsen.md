@@ -35,40 +35,41 @@ contact:
     googleMaps: https://maps.app.goo.gl/R6yWc6tsi5sYwtba7
   phone: 025-596-3133
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/3/31
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
   hours: 平日 9:30-17:00；假日 9:00-17:00
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/35422/
+  note: 原定 12/19 開放因積雪不足延期，實際開放日待公告。
+  source: https://www.matsunoyama-ski.com/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.matsunoyama-ski.com/sp/price.html
   note: 票價與套票內容依官方頁面整理，實際販售、適用日期與營業狀況請以現場公告為準。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人（國中生以上）：¥3,000
-        - 兒童（小學生）：¥2,500
+        - 成人（高中生以上）：¥4,000
+        - 小中學生及長者（65 歲以上）：¥2,500
         - 學齡前兒童：免費
     - name: 4 小時券
       priceLines:
-        - 共通：¥2,000
+        - 成人：¥3,500
+        - 小中學生及長者：¥2,000
     - name: 單次券
       priceLines:
-        - 1 張：¥300
-      note: 購買 10 張可獲贈 2 張；第 1 纜車使用 1 張，第 2 纜車使用 2 張。
+        - 1 張：¥600
+        - 11 回券：¥4,000
     - name: 週間一日套票
       priceLines:
-        - 共通：¥3,500
-      note: 2026 年 1 月 5 日起的週一至週五適用，不含週末及國定假日；包含 4 小時券、午餐與鷹之湯入浴券。售票至 11:30，午餐供應至 14:00，鷹之湯週四公休。
+        - 共通：¥4,500
+      note: 2027 年 1 月 4 日起的平日適用；包含 1 日券、午餐券與溫泉入浴券，售票至 11:30。
     - name: 季票
       priceLines:
-        - 一般：¥20,000
-        - 十日町市內小學生、國中生：¥7,000
-        - 十日町市內高中生：¥11,000
+        - 一般：¥30,000
+        - 十日町市內小學生、國中生：¥10,000
+        - 十日町市內高中生：¥20,000
         - 市外小學生、國中生：¥15,000
-        - 市外高中生：¥20,000
+        - 市外高中生：¥30,000
 snowWeather:
   title: 松之山溫泉雪況預報
   provider: Weathernews

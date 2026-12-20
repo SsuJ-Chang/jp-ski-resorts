@@ -36,16 +36,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/bHupZforoywA1JG88
   phone: 01658-5-3031
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/1～2026/5/17
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/1～2027/5/5，實際依雪況調整
   hours: 平日：ロープウェイ8:00〜16:00(リフトは9:00〜15:20)＊期間変動あり 假日：ロープウェイ8:00〜16:00(リフトは9:00〜15:20)＊期間変動あり
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
-  source: https://weathernews.jp/ski/spot/31215/
+  note: 實際營運會受積雪、天候與官方公告影響。
+  source: https://www.rinyu.co.jp/kurodake/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/31215/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠、IC 卡或保證金請以官方最新公告為準。
+  source: https://www.rinyu.co.jp/kurodake/
+  note: 成人為國中生以上，兒童為小學生，未就學兒童免費；雪場 1 日券包含空中纜車來回各 1 次及雪場纜車不限次搭乘。
   plans:
     - name: 日間券（空中纜車、纜車共通）
       priceLines:
@@ -59,6 +59,11 @@ tickets:
       priceLines:
         - 成人：¥1,800
         - 兒童：¥900
+    - name: 雪場纜車 1 回券
+      priceLines:
+        - 成人：¥800
+        - 兒童：¥400
+      note: 空中纜車車票需另購。
 snowWeather:
   title: 大雪山黑岳雪況天氣
   provider: Weathernews

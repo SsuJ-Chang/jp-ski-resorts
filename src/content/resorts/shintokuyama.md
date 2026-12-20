@@ -33,11 +33,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/9NtwWKJTw5UufEN76
   phone: 0156-64-5546
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/上旬～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/7，實際依雪況調整
   hours: 平日：10:00〜16:00 / 假日：9:30〜16:00 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/31216/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.shintoku-town.jp/bunka-sports/sports/sports_shisetsu/shintokuyama/
+  note: 兒童為國中生以下；雪季券價格可能依開放時期調整。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,000
+        - 兒童：¥900
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥1,200
+        - 兒童：¥600
+    - name: 1 回券
+      priceLines:
+        - 成人：¥260
+        - 兒童：¥120
+    - name: 雪季券
+      priceLines:
+        - 成人：¥20,000
+        - 兒童：¥5,500
 snowWeather:
   title: 新得山 積雪與天氣
   provider: Weathernews

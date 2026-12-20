@@ -34,11 +34,35 @@ contact:
     googleMaps: https://maps.app.goo.gl/cTgjnrpe6TnBik946
   phone: 019-693-4000
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/03/31
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33309/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；預計營業至 2027/3/31
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://iwatekogen.jp/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://iwatekogen.jp/pdf/2027/iwate_pamphlet.pdf
+  note: 成人為高中生至 59 歲，優待票適用國中生及 60 歲以上；小學生以下免費，但仍須領票。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥5,800
+        - 國中生 / 長者：¥4,600
+        - 小學生以下：免費
+    - name: 1 日全時段券
+      priceLines:
+        - 成人：¥7,300
+        - 國中生 / 長者：¥5,800
+        - 小學生以下：免費
+    - name: 5 小時券
+      priceLines:
+        - 成人：¥5,300
+        - 國中生 / 長者：¥4,200
+        - 小學生以下：免費
+    - name: 夜滑券
+      priceLines:
+        - 成人 / 國中生 / 長者：¥3,500
+        - 小學生以下：免費
   earlyBird:
     - name: 【完美行 WAmazing】優惠券・餐券・纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15591

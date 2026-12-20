@@ -35,51 +35,61 @@ contact:
   phone: 0267-55-6000
 season:
   label: 2026-2027
-  operatingPeriod: 預定 2026 年 12 月中旬開放
+  operatingPeriod: 原訂 2026/12/12 開幕，因積雪不足延期；2027/3/28 結束預定
   hours: 待官方公告
-  note: 官方目前僅公告預定於 2026 年 12 月中旬開放；確切營業期間、時段與票價請待官方更新。
+  note: 新開幕日期待官方公告。
   source: https://whitebirch.co.jp/kokusai/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://whitebirch.co.jp/ski-price2023-24/
-  note: 白樺高原國際與白樺 2in1 共通纜車券，可於兩座雪場使用。購票另收 IC 票保證金 ¥500，退還 IC 票時返還；2026-2027 票價待官方公告。
+  source: https://whitebirch.co.jp/winter-season/ski-price2023-24/
+  note: 白樺高原國際與 2in1 使用共通券，IC 卡保證金 ¥500；成人 23-59 歲、兒童 12 歲以下、Youth 13-22 歲、Middle 60-69 歲、Senior 70 歲以上。
   plans:
     - name: 假日 1 日券
       priceLines:
-        - 成人：¥5,800
-        - 13-22 歲 / 60-69 歲：¥5,220
-        - 12 歲以下 / 70 歲以上：¥3,480
-      note: 適用週六、週日、國定假日與年末年始期間。
-    - name: 平日 1 日券
+        - 成人：¥6,400
+        - 兒童：¥3,520
+        - Youth：¥5,570
+        - Middle：¥5,760
+        - Senior：¥4,800
+      note: 週末、國定假日及 12/29-1/3 適用。
+    - name: 平日 1 日券／4 小時券
       priceLines:
-        - 成人：¥5,220
-        - 13-22 歲 / 60-69 歲：¥4,690
-        - 12 歲以下 / 70 歲以上：¥3,130
-      note: 不含週六、週日、國定假日與 12/27-1/4 年末年始。
-    - name: 4 小時券
-      priceLines:
-        - 成人：¥5,220
-        - 13-22 歲 / 60-69 歲：¥4,690
-        - 12 歲以下 / 70 歲以上：¥3,130
-      note: 從第一次通過 gate 起算 4 小時內有效。
+        - 成人：¥5,760
+        - 兒童：¥3,160
+        - Youth：¥5,010
+        - Middle：¥5,180
+        - Senior：¥4,320
+      note: 4 小時券自首次通過閘門起算；平日票不含 12/29-1/3。
     - name: 午後 B 券
       priceLines:
-        - 成人：¥3,770
-        - 13-22 歲 / 60-69 歲：¥3,390
-        - 12 歲以下 / 70 歲以上：¥2,260
+        - 成人：¥4,160
+        - 兒童：¥2,280
+        - Youth：¥3,620
+        - Middle：¥3,740
+        - Senior：¥3,120
       note: 每日 14:00 起可使用。
     - name: 1 回券
       priceLines:
-        - 成人：¥1,000
-        - 13-22 歲 / 60-69 歲：¥900
-        - 12 歲以下 / 70 歲以上：¥600
-    - name: 季票
+        - 成人：¥1,100
+        - 兒童／Senior：¥660
+        - Youth／Middle：¥990
+    - name: 一般季票
       priceLines:
-        - 成人：¥72,500
-        - 13-22 歲 / 60-69 歲：¥65,250
-        - 12 歲以下 / 70 歲以上：¥43,500
-      note: 2025/12/13-2026/3/29 可使用。
+        - 成人：¥80,000
+        - 兒童：¥44,000
+        - Youth：¥69,600
+        - Middle：¥72,000
+        - Senior：¥60,000
+      note: 2026/12/12-2027/3/28 可使用。
+    - name: Long Season 季票
+      priceLines:
+        - 成人：¥106,000
+        - 兒童：¥58,300
+        - Youth：¥92,220
+        - Middle：¥95,400
+        - Senior：¥79,500
+      note: 自 2in1 開放日至當季營業結束可使用。
 snowWeather:
   title: 白樺高原國際雪況預報
   provider: Weathernews

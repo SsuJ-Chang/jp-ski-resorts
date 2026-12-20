@@ -37,10 +37,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/NQL945UUPKuJ4i2i7
   phone: 025-784-4440
 season:
-  label: 2025-2026
-  operatingPeriod: 請以官方公告為準
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
   hours: 請以官方營業時間公告為準
-  note: 官網公告 2025-2026 雪季營業已結束，2026-2027 雪季資訊將另行公告。
+  note: 因積雪不足暫緩開放，開放日將由官方另行公告。
   source: https://www.ipponsugi.net/
 trailMaps:
 - label: 一本杉雪場圖
@@ -49,14 +49,16 @@ trailMaps:
   url: https://www.ipponsugi.net/
   sourceLabel: Ipponsugi Ski Resort
 tickets:
-  season: 2025-2026
+  season: 未標示
   currency: JPY
   source: https://www.ipponsugi.net/
-  note: 主要票種依官網公開資訊整理；完整規則、線上票價與期間限制請以官方頁面為準。
+  note: 官網現列雪地電扶梯票價，未明列適用雪季；票價含入場及雪盆租借，雪季與年齡區分請向官方確認。
   plans:
-    - name: 1 日券
+    - name: 雪地電扶梯當日券
       priceLines:
-        - 待依 2025-2026 官網票價頁補齊
+        - 成人（國中生以上）：¥2,500
+        - 小學生：¥2,000
+        - 幼兒（3 歲以上）：¥1,500
 snowWeather:
   title: 一本杉雪況天氣
   provider: Official / Weathernews

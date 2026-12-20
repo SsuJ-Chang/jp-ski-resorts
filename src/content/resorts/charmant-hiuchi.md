@@ -34,16 +34,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/5aMu2td7aizPEBfd7
   phone: 025-568-2244
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/4/30
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/18～2027/5/5；開放延期，日期未定
   hours: 平日 8:30-16:15；假日 8:30-16:15
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 原定 12/18 開放因積雪不足延期，實際開放日待官方公告。
   source: https://weathernews.jp/ski/spot/35486/
 tickets:
   season: 2025-2026
   currency: JPY
   source: https://charmant-hiuchi.jp/price/
-  note: 票價依官方公開資訊整理；票種、價格與營業時間可能依雪季及營運狀況調整，出發前請以官方公告與現場資訊為準。小人適用 3 歲至國中生，3 歲以下幼兒免費。
+  note: 1 日券已更新為 2026-2027 票價，其餘票種仍為 2025-2026 資料，尚待確認。小人適用 3 歲至國中生，未滿 3 歲免費。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0782tk.htm
@@ -51,9 +51,9 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,800
-        - 兒童：¥3,400
-        - 長者：¥3,800
+        - 成人：¥5,000
+        - 兒童：¥3,500
+        - 長者（60 歲以上）：¥4,000
     - name: 上午券
       priceLines:
         - 成人：¥3,900

@@ -35,11 +35,44 @@ contact:
     googleMaps: https://maps.app.goo.gl/tHs8pXPsz1UC1aA1A
   phone: 0162-22-4564
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/14～2026/03/15
+  label: 2026-2027
+  operatingPeriod: 預計 2026 年 12 月下旬至 2027 年 3 月中旬，實際開放日期待確認
   hours: 平日：10:00〜21:00（週一至週六） / 假日：10:00〜17:00(週日) / 夜滑：18:00〜21:00（週日除外）
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31106/
+  source: https://w-shinko.co.jp/komadori-ski/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://w-shinko.co.jp/komadori-ski/
+  note: 官網目前公布的票價未單獨標示雪季；未滿小學生的幼兒免費，搭乘纜車需由家長陪同。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 高中生以上：¥1,000
+        - 小學生 / 國中生：¥500
+      note: 使用至發券當日 17:00。
+    - name: 夜滑券
+      priceLines:
+        - 高中生以上：¥600
+        - 小學生 / 國中生：¥300
+    - name: 11 回券
+      priceLines:
+        - 高中生以上：¥1,000
+        - 小學生 / 國中生：¥500
+    - name: 1 回券
+      priceLines:
+        - 高中生以上：¥100
+        - 小學生 / 國中生：¥50
+    - name: 雪季券
+      priceLines:
+        - 成人：¥12,000
+        - 高中生：¥8,000
+        - 小學生 / 國中生：¥6,000
+    - name: 夜滑雪季券
+      priceLines:
+        - 成人：¥6,000
+        - 高中生：¥4,000
+        - 小學生 / 國中生：¥3,000
 snowWeather:
   title: 稚內市 Komadori 積雪與天氣
   provider: Weathernews

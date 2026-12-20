@@ -34,11 +34,46 @@ contact:
     googleMaps: https://maps.app.goo.gl/qiFoGCYM7sjQfT8n7
   phone: 0126-44-2322
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/02/27
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；開放與結束日期待公告
   hours: 平日：9:00〜21:00 / 假日：9:00〜21:00 / 夜滑：16:30〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31501/
+  source: https://haginoyama.com/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://haginoyama.com/
+  note: 票價依日本雪場資訊網站整理；官方舊票價頁尚未更新，出發前請再次確認。長者為 60 歲以上，時間券可用於夜滑。
+  plans:
+    - name: 8 小時券
+      priceLines:
+        - 成人 / 兒童：¥3,800
+        - 長者：¥3,600
+    - name: 6 小時券
+      priceLines:
+        - 成人 / 兒童：¥3,300
+        - 長者：¥3,100
+    - name: 4 小時券
+      priceLines:
+        - 成人 / 兒童：¥2,800
+        - 長者：¥2,600
+    - name: 夜滑券
+      priceLines:
+        - 成人 / 兒童：¥2,000
+    - name: 11 回券
+      priceLines:
+        - 成人：¥2,800
+        - 兒童：¥2,400
+        - 長者：¥2,600
+    - name: 1 回券
+      priceLines:
+        - 成人：¥280
+        - 兒童：¥240
+    - name: 雪季券
+      priceLines:
+        - 成人：¥38,000
+        - 兒童：¥33,000
+        - 長者：¥36,000
 snowWeather:
   title: 岩見澤萩之山市民 積雪與天氣
   provider: Weathernews

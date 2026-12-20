@@ -37,31 +37,31 @@ trailMaps:
   season: 2025-2026
   url: https://www.sp-koide.org/wp-content/uploads/2025/11/4f98a265cba94aa85e7f596a5d0a2518.pdf
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/3～2026/3/8
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/29～2027/3/7，依雪況調整
   hours: 平日 9:00-16:30；假日 9:00-17:00
   nightSkiingHours: 17:00-20:00（1-3 月每週六）
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
   source: https://weathernews.jp/ski/spot/35417/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35417/
-  note: 票價為 2025-2026 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  source: https://www.sp-koide.org/ski/lift_fees
+  note: 成人為高中生以上，兒童為國中生以下，長者為 55 歲以上；以下為現場票價。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,500
-        - 兒童：¥3,700
-        - 長者：¥3,900
+        - 成人：¥4,800
+        - 兒童：¥4,000
+        - 長者：¥4,200
     - name: 4 小時券
       priceLines:
-        - 成人：¥3,500
-        - 兒童：¥2,800
-        - 長者：¥3,200
+        - 成人：¥3,900
+        - 兒童：¥3,200
+        - 長者：¥3,600
     - name: 夜滑券
       priceLines:
-        - 共通：¥1,200
+        - 共通：¥1,500
 snowWeather:
   title: 小出雪況預報
   provider: Weathernews

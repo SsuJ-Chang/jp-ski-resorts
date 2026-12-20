@@ -30,13 +30,13 @@ contact:
     googleMaps: https://maps.app.goo.gl/9F3vTmnoLjjy9UDK8
   phone: 0577-53-2421
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/1
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/7 結束預定
   hours: 平日 8:30-16:00；假日 8:30-16:00
   note: 營業期間與時間可能依積雪、天候與纜車運行狀況調整。
-  source: https://weathernews.jp/ski/spot/35217/
+  source: https://www.city.takayama.lg.jp/shisetsu/1004139/1000043/1018844.html
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.city.takayama.lg.jp/shisetsu/1004139/1000043/1018844.html
   note: 官方票價依平日 / 休日與票種分類；高山市民及市內高中生以下優惠票需依規定出示身分證明或申請文件。

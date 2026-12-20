@@ -34,37 +34,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/6Cu2oGhFyMw7aedc8
   phone: 0578-82-0916
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/1
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開幕，延期至 12/25 預定～2027/3/14
   hours: 平日 8:30-16:30；假日 8:00-16:30
-  note: 無夜滑；營業期間與時間可能依積雪、天候與纜車運行狀況調整。
-  source: https://weathernews.jp/ski/spot/35201/
+  note: 12/25 預定開幕仍可能依降雪延後；無夜滑。
+  source: https://hida-nagareha.com/ski-area/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35201/
-  note: 主要票種摘要；季票、學生票與完整規則請以官方公告為準。
+  source: https://hida-nagareha.com/
+  note: 兒童為小學生以下，長者為 60 歲以上；12/29～1/3 適用假日票價。
   plans:
     - name: 平日 1 日券
       priceLines:
         - 成人：¥3,700
         - 兒童：¥2,500
-        - 長者：¥3,000
+        - 長者：¥3,200
     - name: 週末假日 1 日券
       priceLines:
         - 成人：¥4,700
         - 兒童：¥3,000
-        - 長者：¥3,800
-    - name: 平日上午・下午券
+        - 長者：¥4,200
+    - name: 平日下午券
       priceLines:
-        - 成人：¥2,700
-        - 兒童：¥2,000
-        - 長者：¥2,200
-    - name: 週末假日上午・下午券
+        - 成人／長者：¥3,200
+    - name: 週末假日下午券
       priceLines:
-        - 成人：¥4,000
-        - 兒童：¥2,500
-        - 長者：¥3,300
+        - 成人／長者：¥4,000
 snowWeather:
   title: 飛驒流葉雪況天氣
   provider: Weathernews

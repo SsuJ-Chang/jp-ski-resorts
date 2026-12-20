@@ -31,29 +31,21 @@ contact:
     googleMaps: https://maps.app.goo.gl/bP5ipgj4YJtJdgY28
   phone: 0255-82-2316
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/25～2026/4/12
+  label: 2026-2027
+  operatingPeriod: 預定 2026 年 12 月下旬開放，結束日期待公告
   hours: 平日 9:00-16:30；假日 9:00-16:30
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/35437/
+  source: https://www.sekionsen.jp/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35437/
-  note: 票價為 2025-2026 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  source: https://www.sekionsen.jp/
+  note: 官方公告本季不販售午後券及單次券，年齡適用條件請向雪場確認。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,500
-        - 兒童：¥3,500
-    - name: 下午券
-      priceLines:
-        - 成人：¥3,500
-        - 兒童：¥2,500
-    - name: 第1纜車1回券
-      priceLines:
-        - 成人：¥500
-        - 兒童：¥400
+        - 成人：¥5,000
+        - 兒童：¥4,000
 snowWeather:
   title: 妙高高原關溫泉雪況預報
   provider: Weathernews

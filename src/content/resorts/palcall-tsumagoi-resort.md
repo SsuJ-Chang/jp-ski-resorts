@@ -40,11 +40,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/6uFyVqFW3pcEZw2R8
   phone: 0279-96-1177
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/15～2026/04/05
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/5 開幕，滑雪主要區域延期；2027/4/4 結束預定
   hours: 平日：8:00〜16:00 （週三：サンライズゴンドラ 6:00〜） 假日：6:30〜16:00(週末及國定假日・年末年始) 夜滑：無
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/34213/
+  note: 飯店已營業，但纜車與吊椅所在主要滑雪區因積雪不足尚未開放；開幕日待公告。
+  source: https://palcallresort.com/home/
 trailMaps:
 - label: Palcall 嬬戀官方雪道資訊
   language: 日本語
@@ -52,9 +52,9 @@ trailMaps:
   url: https://tsumagoiskiresort.life/course-guide/
   sourceLabel: Palcall Tsumagoi Resort Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://tsumagoiskiresort.life/lifttickets/
+  source: https://palcallresort.com/lifttickets/
   note: 只整理 1 日券分頁內容；其他票種未收錄。
   earlyBird:
     - name: 【完美行 WAmazing】【11月早鳥優惠】纜車1日券
@@ -69,11 +69,10 @@ tickets:
   plans:
     - name: 1日券（全日）
       priceLines:
-        - 成人：¥6,500
-        - 兒童：¥3,000
-        - 網路優惠：成人 ¥5,500
-        - 兒童：¥2,500
-      note: 12/20(六) - 4/5(日) 8:00 - 16:00；IC 卡發行費已包含。若持有事前註冊的 IC 卡，通常價可再折 ¥500。可使用全雪場的纜車與吊椅；兒童（學齡前）在高中生以上監護人同行下最多 2 名免費，身心障礙手冊可享定價 5 折。各項折扣不可併用。
+        - 成人：¥6,800
+        - 兒童：¥3,500
+        - 雪季中官網優惠：成人 ¥6,000／兒童 ¥2,500
+      note: 兒童為小學生；學齡前兒童依同行監護人及纜車規定免費。
 snowWeather:
   title: Palcall 嬬戀雪況天氣
   provider: Weathernews

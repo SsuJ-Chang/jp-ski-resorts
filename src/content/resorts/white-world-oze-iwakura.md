@@ -37,10 +37,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/wyYfKg7JH1R11bnc8
   phone: 0278-58-7777
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/04/05
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/12～2027/4/4；開放延期，日期未定
   hours: 平日：8:30〜16:45 假日：8:30〜16:45 夜滑：16:30〜20:00(12/31、1/3、1/10、1/11、1/17、1/24、1/31、2/7、2/14、2/21、2/22、2/28）
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  note: 原定 12/12 開放因積雪不足延期；實際開放日請以官方公告為準。
   source: https://weathernews.jp/ski/spot/34207/
 trailMaps:
 - label: White World 尾瀨岩鞍官方雪道資訊
@@ -49,10 +49,10 @@ trailMaps:
   url: https://www.oze-iwakura.co.jp/ski/slopeguide/
   sourceLabel: White World Oze Iwakura Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/34207/
-  note: 2025-2026 票價摘要；實際販售條件、日期與折扣請以官方公告為準。
+  source: https://www.oze-iwakura.co.jp/ski/
+  note: 2026-2027 窗口票價依平日、週末假日與特定日區分；另收可退還的 IC 卡押金 ¥500。
   earlyBird:
     - name: 【完美行 WAmazing】片品村共通纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
@@ -60,18 +60,19 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥6,500
-        - 兒童：¥4,500
-        - 長者：¥6,000
+        - 平日：成人 ¥6,000、國高中生 ¥5,000、小學生 ¥4,000、長者 ¥5,500
+        - 週末假日：成人 ¥6,700、國高中生 ¥5,700、小學生 ¥4,700、長者 ¥6,200
+        - 特定日：成人 ¥7,200、國高中生 ¥6,200、小學生 ¥5,200、長者 ¥6,700
+      note: 75 歲以上優惠票分別為平日 ¥5,000、週末假日 ¥5,700、特定日 ¥6,200。
     - name: 1 回券
       priceLines:
         - 成人：¥700
         - 兒童：¥500
     - name: 5 小時券
       priceLines:
-        - 成人：¥5,800
-        - 兒童：¥3,800
-        - 長者：¥5,300
+        - 平日：成人 ¥5,600、國高中生 ¥4,600、小學生 ¥3,600、長者 ¥5,100
+        - 週末假日：成人 ¥6,100、國高中生 ¥5,100、小學生 ¥4,100、長者 ¥5,600
+        - 特定日：成人 ¥6,600、國高中生 ¥5,600、小學生 ¥4,600、長者 ¥6,100
     - name: 夜滑券
       priceLines:
         - 成人：¥2,500
@@ -79,13 +80,7 @@ tickets:
         - 長者：¥2,300
     - name: 20 小時券
       priceLines:
-        - 成人：¥21,000
-        - 兒童：¥13,000
-        - 長者：¥19,000
-    - name: 高中生纜車券
-      priceLines:
-        - 價格待補
-      note: 國高中生另有纜車券。
+        - 共通：¥24,500
 snowWeather:
   title: White World 尾瀨岩鞍雪況天氣
   provider: Weathernews

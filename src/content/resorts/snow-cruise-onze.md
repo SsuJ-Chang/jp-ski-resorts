@@ -38,11 +38,47 @@ contact:
     googleMaps: https://maps.app.goo.gl/PBzzJoXahSbqGAyB9
   phone: 0134-62-2228
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/03/29
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/18～2027/3/28
   hours: 平日：9:00〜23:00（時期により異なります。） / 假日：9:00〜23:00 / 夜滑：17:00〜23:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31616/
+  source: https://onze.jp/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://onze.jp/ticket/
+  note: 以下為一般雪季價格，2027/3/8 起部分票種約 9 折。成人為 19～54 歲，長者為 55 歲以上，兒童為小學生；未就學兒童由家長陪同時免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥5,600
+        - 長者 / 國中生 / 高中生：¥4,700
+        - 小學生：¥3,700
+    - name: 6 小時券
+      priceLines:
+        - 成人：¥5,000
+        - 長者 / 國中生 / 高中生：¥4,000
+        - 小學生：¥3,000
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥4,500
+        - 長者 / 國中生 / 高中生：¥3,800
+        - 小學生：¥2,800
+    - name: 21:00 後券
+      priceLines:
+        - 成人：¥3,000
+        - 長者 / 國中生 / 高中生：¥2,500
+        - 小學生：¥1,800
+    - name: 1 回券
+      priceLines:
+        - 成人：¥800
+        - 長者 / 國中生 / 高中生：¥700
+        - 小學生：¥500
+    - name: 雪季券
+      priceLines:
+        - 成人：¥54,000
+        - 長者 / 國中生 / 高中生：¥45,000
+        - 小學生：¥35,000
 snowWeather:
   title: Snow Cruise Onze 積雪與天氣
   provider: Weathernews

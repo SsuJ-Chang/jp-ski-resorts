@@ -35,11 +35,39 @@ contact:
     googleMaps: https://maps.app.goo.gl/WuN8kJ8XsJTYWisv6
   phone: 0123-89-2915
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/24～2026/03/10
+  label: 2026-2027
+  operatingPeriod: 目標 2026/12/24 開放至 2027/3/10，正式日期依雪況公告
   hours: 平日：9:00〜20:30 / 假日：9:00〜20:30 / 夜滑：15:30〜20:30
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31517/
+  source: https://ski-kitanaganuma.com/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://ski-kitanaganuma.com/ticket/
+  note: 雪場公告本季纜車票價與前一季相同；成人為國中生以上。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,200
+        - 小學生：¥1,100
+    - name: 回數券
+      priceLines:
+        - 成人：¥1,800
+        - 小學生：¥900
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,600
+        - 小學生：¥800
+    - name: 全日雪季券
+      priceLines:
+        - 成人：¥30,000
+        - 高中生：¥27,000
+        - 國中生：¥23,000
+        - 小學生：¥20,000
+    - name: 夜滑雪季券
+      priceLines:
+        - 成人 / 高中生 / 國中生：¥15,000
+        - 小學生：¥10,000
 snowWeather:
   title: 北長沼 積雪與天氣
   provider: Weathernews

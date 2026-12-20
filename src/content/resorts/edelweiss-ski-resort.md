@@ -35,10 +35,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/5dDasY8XmJaB3qzx8
   phone: 0288-78-0786
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/31
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/30；開放延期，日期未定
   hours: 平日：8:30〜16:10 假日：8:30〜16:10
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  note: 原定 12/19 開放因積雪狀況延期，實際開放日請以官方公告為準。
   source: https://edelsnow.com/information/coursemap.php
 trailMaps:
 - label: Edelweiss 官方雪道資訊
@@ -47,10 +47,10 @@ trailMaps:
   url: https://edelsnow.com/information/coursemap.php
   sourceLabel: Edelweiss Ski Resort Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://edelsnow.com/information/fee.php
-  note: 休日票價適用於週六、週日、國定假日，以及 2025/12/27 ~ 2026/1/5；半日券分為上午與下午時段。
+  note: 休日票價適用於週六、週日、國定假日，以及 2026/12/26～2027/1/3；半日券分為上午與下午時段。
   plans:
     - name: 假日1日券
       priceLines:

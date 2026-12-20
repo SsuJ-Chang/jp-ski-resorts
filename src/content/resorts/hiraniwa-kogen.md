@@ -30,11 +30,37 @@ contact:
     googleMaps: https://maps.app.goo.gl/mqEvfP8g937aYUqL9
   phone: 0194-72-2944
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/18
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/19～2027/3/31，實際開放依雪況確認
   hours: 9:00-16:00
   note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33321/
+  source: https://hiraniwa.com/resort/ski/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://hiraniwa.com/resort/ski/
+  note: 依本季雪場手冊整理；優惠票適用學生及 60 歲以上，未就學兒童由家長陪同免費。
+  plans:
+    - name: 平日 1 日券
+      priceLines:
+        - 成人：¥2,200
+        - 學生 / 60 歲以上：¥1,100
+    - name: 假日 1 日券
+      priceLines:
+        - 成人：¥2,750
+        - 學生 / 60 歲以上：¥1,980
+    - name: 上午券 / 下午券
+      priceLines:
+        - 成人：¥1,430
+        - 學生 / 60 歲以上：¥1,100
+    - name: 1 回券
+      priceLines:
+        - 成人：¥240
+        - 學生 / 60 歲以上：¥150
+    - name: 雪季券
+      priceLines:
+        - 成人：¥22,000
+        - 學生 / 60 歲以上：¥11,000
 snowWeather:
   title: 平庭高原雪況天氣
   provider: Weathernews

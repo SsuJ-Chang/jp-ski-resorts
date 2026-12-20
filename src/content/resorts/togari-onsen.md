@@ -39,11 +39,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/Dgk9QNXunjbXwbV4A
   phone: 0269-65-2359
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 8:30-16:30
   nightSkiingHours: 18:00-20:00
-  note: 夜滑預定於 2025/12/27、12/31、2026/1/1、1/3、1/10、1/24、2/7、2/21、3/7、3/21 舉辦，實際開放請以官方公告為準。
+  note: 原定 12/19 開放因積雪不足延期；夜滑僅於官方指定日期營業。
   source: https://togari.jp/winter/gelande/
 trailMaps:
 - label: 戶狩溫泉雪場地圖
@@ -52,7 +52,7 @@ trailMaps:
   url: https://togari.jp/winter/core_w/wp-content/uploads/2025/12/TOGARI_Field-Map-2025_JP.pdf
   sourceLabel: Togari Ski Resort Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://togari.jp/winter/price/
   note: 兒童為小學生，國中生適用成人票價；長者為 55 歲以上，未就學兒童免費。官方頁也列有指導員資格者、身障者與介助者、季票、夜滑與團體季票等票種。
@@ -78,39 +78,37 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥5,500
+        - 成人：¥5,800
         - 小學生：¥3,500
-        - 長者：¥5,000
+        - 長者：¥5,300
       note: 全營業期間販售。
     - name: 2 日券
       priceLines:
-        - 成人：¥9,500
-        - 小學生：¥5,500
-        - 長者：¥9,000
-      note: 販售期間 2025/12/20 ~ 2026/3/28。
+        - 成人：¥11,000
+        - 小學生：¥6,000
+        - 長者：¥10,000
     - name: 3 日券
       priceLines:
-        - 成人：¥12,000
-        - 小學生：¥7,000
-        - 長者：¥11,500
-      note: 販售期間 2025/12/20 ~ 2026/3/27。
+        - 成人：¥13,000
+        - 小學生：¥8,000
+        - 長者：¥12,000
     - name: 半日券
       priceLines:
-        - 成人：¥4,500
+        - 成人：¥4,800
         - 小學生：¥3,000
-        - 長者：¥4,000
+        - 長者：¥4,300
       note: 可用時段為 8:30-13:00 或 12:00-16:30。
     - name: 夜滑券
       priceLines:
-        - 成人：¥3,000
-        - 小學生：¥2,000
-        - 長者：¥3,000
+        - 成人：¥1,800
+        - 小學生：¥1,000
+        - 長者：¥1,800
       note: 適用官方指定夜滑營業日。
     - name: 季票
       priceLines:
-        - 成人：¥58,000
-        - 小學生：¥35,000
-        - 長者：¥48,000
+        - 成人：¥65,000
+        - 小學生：¥38,000
+        - 長者：¥55,000
 snowWeather:
   title: SURF&SNOW 戶狩溫泉雪道與地形報告
   provider: Weathernews

@@ -32,10 +32,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/hRB4qDUzWBVAMe7F9
   phone: 076-273-0331
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季已於 2026/3/22 結束；2026-2027 雪季請待官方公告
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/22 結束預定
   hours: 平日 8:30-16:30，週末與假日 8:00-16:30，依天候與雪況調整
-  note: 官方頁面目前顯示 2025-2026 雪季營業結束；下一季開放日請以官方公告為準。
+  note: 新開幕日待官方公告。
   source: https://www.sam-hakusan.com/white/seymour/course/
 trailMaps:
 - label: 白山 Seymour 雪道資訊
@@ -44,10 +44,10 @@ trailMaps:
   url: https://www.sam-hakusan.com/white/seymour/course/
   sourceLabel: SAM 白山 Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.sam-hakusan.com/white/seymour/lift/
-  note: 2025-2026 主要票種摘要；2026-2027 雪季請以官方更新為準。
+  note: 兒童為 4 歲以上至小學生，長者為 60 歲以上；實際販售條件請依官方公告。
   earlyBird:
     - name: 【完美行 WAmazing】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15260
@@ -74,6 +74,10 @@ tickets:
     - name: 1 回券
       priceLines:
         - ¥450
+    - name: 初學者 1 日券
+      priceLines:
+        - 成人／兒童：¥3,000
+      note: 僅限指定初學者纜車。
 snowWeather:
   title: 白山千丈溫泉 Seymour 雪況天氣
   provider: Weathernews

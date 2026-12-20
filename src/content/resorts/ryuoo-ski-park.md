@@ -33,17 +33,17 @@ contact:
     en: 11700 Yakanse, Shimotakai District Yamanonai, Nagano 381-0405
     googleMaps: https://maps.app.goo.gl/2Lg8XhpSEu72orzEA
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/06～2026/04/05
+  label: 2026-2027
+  operatingPeriod: 2026/12/5～預定 2027/4/4
   hours: 日間 8:15-17:00；夜滑 17:00-20:00（週六與指定營業日可至 21:00）
   nightSkiingHours: 17:00-20:00（週六與指定營業日可至 21:00）
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 12/5 開放後曾因雪況暫停，12/20 起預定恢復部分營業，實際開放範圍請依官方公告。
   source: https://ryuoo.com/winter/price_w/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://ryuoo.com/winter/price_w/
-  note: 成人為國中生以上、兒童為 4 歲以上、長者為 65 歲以上；IC 卡押金 ¥500 於退卡時退還。夜滑依指定日期營業。
+  note: 成人為國中生以上、兒童為 4 歲以上；IC 卡押金 ¥500 於退卡時退還。夜滑依指定日期營業。
   earlyBird:
     - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
@@ -54,40 +54,25 @@ tickets:
   plans:
     - name: 初滑／春滑 1 日券
       priceLines:
-        - 成人：¥4,500
-        - 兒童：¥2,300
-        - 長者：¥3,000
-      note: 適用開幕日至 12/19，以及 3/23 至雪季結束。
-    - name: 初滑／春滑 半日券
-      priceLines:
-        - 成人：¥3,700
-        - 兒童：¥1,500
-        - 長者：¥2,600
-      note: 適用開幕日至 12/19，以及 3/23 至雪季結束。
+        - 平日：成人 ¥4,700、兒童 ¥2,500
+        - 週末假日：成人 ¥4,900、兒童 ¥2,700
+      note: 適用開幕日至 12/18，以及 3/23 至雪季結束。
     - name: 正常期 1 日券
       priceLines:
-        - 成人：¥5,800
-        - 兒童：¥2,800
-        - 長者：¥4,100
-      note: 適用 12/20-3/22。
-    - name: 正常期 半日券
-      priceLines:
-        - 成人：¥4,600
-        - 兒童：¥2,000
-        - 長者：¥3,500
-      note: 適用 12/20-3/22。
+        - 平日：成人 ¥6,000、兒童 ¥3,000
+        - 週末假日：成人 ¥6,200、兒童 ¥3,200
+      note: 適用 2026/12/19～2027/3/22。
     - name: 夜滑券
       priceLines:
-        - 成人：¥2,400
-        - 兒童：¥1,400
-        - 長者：¥1,500
+        - 成人：¥2,600
+        - 兒童：¥1,600
       note: 適用指定夜滑營業日。
     - name: 10 小時券
       priceLines:
-        - 成人：¥12,500
+        - 共通：¥13,500
     - name: 20 小時券
       priceLines:
-        - 成人：¥23,500
+        - 共通：¥25,500
 snowWeather:
   title: 龍王 Ski Park雪況預報
   provider: Weathernews

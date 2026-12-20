@@ -35,16 +35,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/CYagvQeEiuDKFGmT6
   phone: 025-765-4611
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/31
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
   hours: 平日 8:30-17:00；假日 8:30-17:00
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/35466/
+  note: 原定 12/19 開放因積雪不足延期，實際開放日待官方公告。
+  source: https://new-greenpia.com/news/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://surfsnow.jp/guide/htm/r0084gc2.htm
-  note: 票價為 2025-2026 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  source: https://new-greenpia.com/ski_ryoukin/
+  note: 票價為 2026-2027 雪季一般票價；兒童為 3 歲以上，長者為 60 歲以上，開放初期及特定期間可能有優惠。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0084tk.htm
@@ -52,27 +52,25 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,500
+        - 成人：¥5,000
         - 兒童：¥3,000
         - 長者：¥3,000
     - name: 上午 / 下午券
       priceLines:
-        - 成人：¥4,000
+        - 成人：¥4,500
         - 兒童：¥2,500
         - 長者：¥2,500
     - name: 1 回券
       priceLines:
-        - 成人：¥800
-        - 兒童：¥800
-        - 長者：¥800
+        - 共通：¥1,000
     - name: 季票
       priceLines:
-        - 成人：¥30,000
+        - 成人：¥35,000
         - 兒童：¥20,000
         - 長者：¥20,000
     - name: 家庭券
       priceLines:
-        - 同居家族 6 人：¥45,000
+        - 同居家族最多 6 人：¥55,000
       note: 雪季期間適用。
 snowWeather:
   title: New Greenpia 津南雪況預報

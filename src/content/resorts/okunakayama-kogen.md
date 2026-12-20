@@ -36,11 +36,44 @@ contact:
     googleMaps: https://maps.app.goo.gl/5ug9iFgjKJ18amgVA
   phone: 0195-35-3131
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/03/29
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33317/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延至預計 12/25；預計營業至 2027/3/28
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://www.okunakayamakogen.jp/winter-season/lift-status/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.okunakayamakogen.jp/winter-season/2026-2027%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E3%80%80%E3%83%AA%E3%83%95%E3%83%88%E6%96%99%E9%87%91/
+  note: 12/28～1/3 適用假日票價；長者為 60 歲以上，未就學兒童由家長陪同免費。
+  plans:
+    - name: 平日 1 日券
+      priceLines:
+        - 成人：¥3,800
+        - 長者：¥3,600
+        - 高中生：¥2,800
+        - 國中生：¥2,200
+        - 兒童：¥1,800
+    - name: 假日 1 日券
+      priceLines:
+        - 成人：¥4,200
+        - 長者：¥4,000
+        - 高中生：¥3,200
+        - 國中生：¥2,200
+        - 兒童：¥1,800
+    - name: 平日 5 小時券
+      priceLines:
+        - 成人：¥3,500
+        - 長者：¥3,300
+        - 高中生：¥2,500
+        - 國中生：¥2,000
+        - 兒童：¥1,700
+    - name: 假日 5 小時券
+      priceLines:
+        - 成人：¥4,000
+        - 長者：¥3,800
+        - 高中生：¥3,000
+        - 國中生：¥2,000
+        - 兒童：¥1,700
   earlyBird:
     - name: 【完美行 WAmazing】【奧中山高原全套方案】餐券・溫泉入浴券・纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17148

@@ -35,11 +35,28 @@ contact:
     googleMaps: https://maps.app.goo.gl/18KAGkLc6DWbQ6DD9
   phone: 0157-56-3333
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/15
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/19 開放，結束日期待公告
   hours: 平日：9:00〜17:00 / 假日：9:00〜17:00 / 夜滑：17:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/31703/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: http://northernarcresort.co.jp/contents/golfski/ski.html
+  note: 成人為國中生以上，兒童為小學生；未就學兒童由成人陪同時免費。65 歲以上及出示身心障礙證明者有優惠。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥4,000
+        - 小學生：¥3,000
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥3,400
+        - 小學生：¥2,500
+    - name: 雪季券
+      priceLines:
+        - 成人：¥45,000
 snowWeather:
   title: Northern Arc Resort 積雪與天氣
   provider: Weathernews

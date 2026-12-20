@@ -31,13 +31,13 @@ contact:
     googleMaps: https://maps.app.goo.gl/ZkUSGxGWqJZkFZg37
   phone: 0257-41-2158
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/4～2026/3/15
+  label: 2026-2027
+  operatingPeriod: 預計 2026 年 12 月下旬以後開放，結束日期待公布
   hours: 平日 9:00-16:30；假日 9:00-16:30
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/35483/
+  source: https://www.garuru-kururu.jp/ski/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.garuru-kururu.jp/ski/
   note: 票價依官方頁面整理，成人與兒童票價相同；實際販售與營業狀況請以現場公告為準。

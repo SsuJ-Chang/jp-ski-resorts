@@ -36,8 +36,8 @@ contact:
     googleMaps: https://maps.app.goo.gl/LCvrz9sio9BVrur87
   phone: 0238-28-2511
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；結束日官網不同頁面分別列 2027/3/22 與 3/28，待確認
   hours: 8:30-16:45
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://www.yonezawa-ski.co.jp/price.html#link01
@@ -47,43 +47,43 @@ trailMaps:
   url: https://www.yonezawa-ski.co.jp/course.html#link01
   sourceLabel: Yonezawa Ski Area Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.yonezawa-ski.co.jp/price.html#link02
-  note: 2025-2026 雪季不提供夜間滑雪。未就學兒童在由家長陪同搭乘纜車的條件下免費；兒童票適用於國小一年級至國中三年級。
+  note: 本雪季不提供夜間滑雪。未就學兒童在由家長陪同搭乘纜車的條件下免費；兒童票適用於國小一年級至國中三年級。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥5,000
-        - 高中生／大學生／身心障礙者／60 歲以上：¥4,500
-        - 兒童：¥4,000
+        - 成人：¥4,500
+        - 高中生／大學生／身心障礙者／60 歲以上：¥4,200
+        - 兒童：¥3,500
       note: 使用至 16:45；購買優惠票種需出示學生證、身心障礙證明或年齡證明。
     - name: 半日券
       priceLines:
-        - 成人：¥4,800
-        - 高中生／大學生／身心障礙者／60 歲以上：¥4,300
-        - 兒童：¥3,800
+        - 成人：¥4,300
+        - 高中生／大學生／身心障礙者／60 歲以上：¥4,000
+        - 兒童：¥3,300
       note: 可選 8:30-14:00 或 11:00-16:45。
     - name: 1 回券
       priceLines:
         - 成人：¥700
         - 高中生／大學生／身心障礙者／60 歲以上：¥700
-        - 兒童：¥500
+        - 兒童：¥400
     - name: 回數券（8 回）
       priceLines:
         - 成人：¥4,500
         - 高中生／大學生／身心障礙者／60 歲以上：¥4,500
-        - 兒童：¥3,500
+        - 兒童：¥3,000
     - name: 2 日券
       priceLines:
-        - 成人：¥9,000
-        - 高中生／大學生／身心障礙者／60 歲以上：¥8,000
-        - 兒童：¥7,000
+        - 成人：¥8,500
+        - 高中生／大學生／身心障礙者／60 歲以上：¥7,900
+        - 兒童：¥6,500
     - name: 3 日券
       priceLines:
-        - 成人：¥13,500
-        - 高中生／大學生／身心障礙者／60 歲以上：¥12,000
-        - 兒童：¥10,500
+        - 成人：¥12,500
+        - 高中生／大學生／身心障礙者／60 歲以上：¥11,600
+        - 兒童：¥9,500
 snowWeather:
   title: 米澤 積雪與天氣
   provider: Weathernews

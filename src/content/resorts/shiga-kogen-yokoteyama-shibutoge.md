@@ -36,8 +36,8 @@ contact:
     googleMaps: https://maps.app.goo.gl/E3unk2Yzh1G4GppbA
   phone: 0269-34-2600
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/6～2026/5/6，實際依各區積雪與纜車公告調整
+  label: 2026-2027
+  operatingPeriod: 2026/11/21 部分雪道開放～2027/5/17 預定，依積雪與纜車公告調整
   hours: 8:30-16:30 左右，依官方即時狀態頁為準
   source: https://yokoteyama2307.com/price/
 trailMaps:
@@ -47,7 +47,7 @@ trailMaps:
   url: https://www.shigakogen-ski.or.jp/assets/pdf/shigakogen_map_eng.pdf
   sourceLabel: Shiga Kogen Mountain Resort
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://yokoteyama2307.com/price/
   note: 橫手山・澀峠滑雪場區域票價，兒童為小學生，長者為60歲以上，中高校生為12至18歲。
@@ -122,13 +122,13 @@ tickets:
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17595
       deadline: "2027-05-16"
   plans:
-    - name: 旺季區域券（12/20-3/31）
+    - name: 旺季區域券（12/19-3/31）
       priceLines:
         - 成人：4小時5,700日圓 / 1日7,000日圓 / 2日13,500日圓 / 3日20,000日圓
         - 長者：4小時5,100日圓 / 1日6,000日圓 / 2日11,500日圓 / 3日17,000日圓
         - 中高校生：4小時5,100日圓 / 1日5,800日圓 / 2日11,100日圓 / 3日16,400日圓
         - 兒童：4小時2,800日圓 / 1日3,700日圓 / 2日6,900日圓 / 3日10,100日圓
-    - name: 初滑り／春季區域券（開放至12/19、4/1至閉場）
+    - name: 初滑り／春季區域券（開放至12/18、4/1至閉場）
       priceLines:
         - 成人：1日6,000日圓 / 2日11,700日圓
         - 長者：1日5,500日圓 / 2日10,700日圓
@@ -139,8 +139,8 @@ tickets:
         - 成人3,000日圓 / 長者2,500日圓 / 中高校生2,500日圓 / 兒童2,000日圓
     - name: 橫手山・涉峠／熊之湯共通券（スカイベア券）
       priceLines:
-        - 成人：1日8,500日圓 / 2日16,600日圓 / 3日24,500日圓
-        - 長者：1日6,500日圓 / 2日12,500日圓 / 3日18,500日圓
+        - 成人：1日8,500日圓 / 2日16,500日圓 / 3日24,500日圓
+        - 長者：1日7,200日圓 / 2日13,200日圓 / 3日20,000日圓
         - 中高校生：1日6,300日圓 / 2日12,100日圓 / 3日17,900日圓
         - 兒童：1日4,000日圓 / 2日7,500日圓 / 3日11,000日圓
 snowWeather:

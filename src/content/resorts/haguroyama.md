@@ -34,11 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/eWMwJSDAA5cLA32e8
   phone: 0235-62-4270
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/30～2026/03/01
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因雪況延期；預計營業至 2027/3/7
   hours: 平日：9:00〜16:00 / 假日：8:30〜16:00 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33507/
+  source: https://www.qkamura.or.jp/haguro/ski/
 snowWeather:
   title: 羽黑山 積雪與天氣
   provider: Weathernews

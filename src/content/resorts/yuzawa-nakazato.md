@@ -42,10 +42,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/HgHBQ2aBpR592ih19
   phone: 025-787-3301
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 8:30-16:30
-  note: 營業期間、時間與開放範圍會受積雪與天候影響，請以官方公告為準。
+  note: 原定 12/19 開放因積雪不足延期，實際開放日待官方公告。
   source: https://www.yuzawa-nakazato.com/winter/fee/
 trailMaps:
 - label: 湯澤中里雪場圖
@@ -54,10 +54,10 @@ trailMaps:
   url: https://www.yuzawa-nakazato.com/winter/course/
   sourceLabel: Yuzawa Nakazato Snow Resort
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.yuzawa-nakazato.com/winter/fee/
-  note: 官網目前公開 2025-2026 雪季票價；未滿學齡兒童符合條件時可免費搭乘，身心障礙者可購買優惠票。
+  note: 未就學兒童符合保護者陪同等條件時可免費搭乘，身心障礙者可購買優惠票。
   earlyBird:
     - name: 【完美行 WAmazing】【早鳥優惠】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15471
@@ -92,17 +92,17 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人 ¥6,400
-        - 國中生、高中生 ¥5,200
-        - 小學生 ¥3,200
+        - 成人 ¥6,700
+        - 國中生、高中生 ¥5,500
+        - 小學生 ¥3,400
     - name: 5 小時券
       priceLines:
-        - 成人 ¥5,200
-        - 國中生、高中生 ¥4,200
-        - 小學生 ¥2,500
+        - 成人 ¥5,400
+        - 國中生、高中生 ¥4,400
+        - 小學生 ¥2,600
     - name: Angel 滑道雪地電扶梯券
       priceLines:
-        - ¥2,300
+        - ¥2,500
       note: 使用時間 10:00～16:00；持纜車券亦可使用。
     - name: 回數券
       priceLines:
@@ -110,7 +110,7 @@ tickets:
       note: 雪季期間有效，可依需要購買任意次數。
     - name: 身心障礙優惠 1 日券
       priceLines:
-        - 國中生以上 ¥4,000
+        - 國中生以上 ¥4,200
         - 小學生 ¥2,000
       note: 須出示身心障礙手冊；必要陪同者 1 名可享同額票價。
 snowWeather:

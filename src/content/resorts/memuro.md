@@ -32,11 +32,41 @@ contact:
     googleMaps: https://maps.app.goo.gl/zF9yHJ3noz49DwQa6
   phone: 0155-65-2121
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/04～2026/03/15
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/14；12/31、1/1 休業
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：營業しない
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/32001/
+  source: https://www.memuro.net/administration/soshiki/kankyoudoboku/shin-arashiyama/2025-1112-1623-114.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.memuro.net/administration/soshiki/kankyoudoboku/shin-arashiyama/2025-1112-1623-114.html
+  note: 兒童為小學生至在學高中生；IC 卡另收 ¥500 保證金，開放與結束當日纜車免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,100
+        - 兒童：¥1,900
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,100
+        - 兒童：¥1,400
+    - name: 25 小時券
+      priceLines:
+        - 成人：¥13,000
+        - 兒童 / 65 歲以上：¥8,500
+    - name: 1 回券
+      priceLines:
+        - 成人：¥250
+        - 兒童：¥200
+    - name: 12 回券
+      priceLines:
+        - 成人：¥2,300
+        - 兒童：¥1,600
+    - name: 雪季券
+      priceLines:
+        - 成人：¥26,000
+        - 兒童 / 65 歲以上：¥18,000
 snowWeather:
   title: Memuro 積雪與天氣
   provider: Weathernews

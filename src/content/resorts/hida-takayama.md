@@ -32,16 +32,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/T7W6VBAUH86Peths9
   phone: 0577-31-1020
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/31 結束預定
   hours: 平日 8:30-16:30；假日 8:30-16:30
   note: 營業期間與時間可能依積雪、天候與纜車運行狀況調整。
-  source: https://weathernews.jp/ski/spot/35216/
+  source: https://www.hidatakayama.or.jp/special/detail_223.html
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35216/
-  note: 主要票種摘要；回數券、季票與完整規則請以官方公告為準。
+  source: https://www.hidatakayama.or.jp/special/detail_223.html
+  note: 兒童為國中生以下、長者為 60 歲以上；平日不提供成人半日券，12/31 適用假日價。
   plans:
     - name: 週末假日 1 日券
       priceLines:
@@ -53,9 +53,13 @@ tickets:
         - 成人：¥1,040
         - 兒童：¥1,040
         - 長者：¥1,040
-    - name: 上午・下午券
+    - name: 週末假日上午・下午券
       priceLines:
         - 成人：¥1,040
+        - 兒童：¥520
+        - 長者：¥830
+    - name: 平日上午・下午券
+      priceLines:
         - 兒童：¥520
         - 長者：¥830
     - name: 13 回券

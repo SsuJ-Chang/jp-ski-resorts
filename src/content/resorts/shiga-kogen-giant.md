@@ -36,8 +36,8 @@ contact:
     googleMaps: https://maps.app.goo.gl/Wc4NSyaRyveHXiiv7
   phone: 0269-34-2524
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/6～2026/5/6，實際依各區積雪與纜車公告調整
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/31，實際開放日待確認
   hours: 8:30-16:40 左右，依官方即時狀態頁為準
   source: https://shigakogen.co.jp/winter/lift-price/
 trailMaps:
@@ -46,7 +46,7 @@ trailMaps:
   season: 2025-2026
   url: https://www.shigakogen-ski.or.jp/assets/pdf/shigakogen_map_eng.pdf
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://shigakogen.co.jp/winter/lift-price/
   earlyBird:
@@ -108,22 +108,22 @@ tickets:
       url: https://surfsnow.jp/guide/htm/r0280tk.htm
       deadline: "2026-12-31"
   plans:
-    - name: 中央エリア 1 日券（12/20-3/31）
+    - name: 中央エリア 1 日券（12/19-3/31）
       priceLines:
-        - 成人：¥7,000
-        - 兒童：¥3,500
-    - name: 中央エリア 1 日券（營業開始-12/19、4/1-營業結束）
-      priceLines:
-        - 成人：¥5,600
-        - 兒童：¥2,800
-    - name: 中央エリア 4 小時券（12/20-3/31）
+        - 成人：¥7,500
+        - 兒童：¥3,750
+    - name: 中央エリア 1 日券（營業開始-12/18、4/1-營業結束）
       priceLines:
         - 成人：¥6,000
         - 兒童：¥3,000
-    - name: Web 1 日券（12/20-3/31）
+    - name: 中央エリア 4 小時券（12/19-3/31）
       priceLines:
-        - 成人：¥6,500
-        - 兒童：¥3,250
+        - 成人：¥6,400
+        - 兒童：¥3,200
+    - name: Web 1 日券（12/19-3/31）
+      priceLines:
+        - 成人：¥6,800
+        - 兒童：¥3,400
       note: 中高生與長者適用成人票價；未就學兒童由付費成人陪同時，每位成人可免費攜帶 1 名。
 snowWeather:
   title: 志賀高原巨人雪況天氣

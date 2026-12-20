@@ -36,28 +36,26 @@ contact:
     googleMaps: https://maps.app.goo.gl/maJKr22GeZETZxGi9
   phone: 0134-33-7381
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/19～2027/3/22；3 月僅週末及國定假日營業
   hours: 平日：9:00〜16:00 假日：9:00〜16:00 夜滑：1/10~2/22 の週末及國定假日 （19：00迄）
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
-  source: https://weathernews.jp/ski/spot/31503/
+  note: 上列夜滑時間為上季資料；2026-2027 雪季不營業夜滑。實際營運依積雪與官方公告調整。
+  source: https://tenguyama.ckk.chuo-bus.co.jp/
   nightSkiingHours: 1/10~2/22 の週末及國定假日 （19：00迄）
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/31503/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠、IC 卡或保證金請以官方最新公告為準。
+  source: https://tenguyama.ckk.chuo-bus.co.jp/
+  note: 僅可使用雙人纜車；雪季券長者為 60 歲以上。
   plans:
     - name: 1 回券
       priceLines:
         - 成人：¥500
         - 兒童：¥300
-        - 長者：¥500
     - name: 1 日券
       priceLines:
         - 成人：¥3,500
         - 兒童：¥3,000
-        - 長者：¥3,500
     - name: 季票
       priceLines:
         - 成人：¥30,000

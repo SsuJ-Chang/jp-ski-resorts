@@ -35,11 +35,37 @@ contact:
     googleMaps: https://maps.app.goo.gl/3LfhuFduvGwmn5kL6
   phone: 011-592-3333
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/23～2026/03/29
+  label: 2026-2027
+  operatingPeriod: 2026/12/23～2027/3/31；雪道開放依雪況調整
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31619/
+  source: https://takinopark.com/news/takino-pressrelease20261029/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://takinopark.com/slope/lift/
+  note: 兒童為國中生以下；札幌市立小學寒假期間適用假日票價。
+  plans:
+    - name: 平日 1 日券
+      priceLines:
+        - 成人：¥1,380
+        - 兒童：¥1,010
+    - name: 假日 1 日券
+      priceLines:
+        - 成人：¥2,340
+        - 兒童：¥1,730
+    - name: 假日 4 小時券
+      priceLines:
+        - 成人：¥1,560
+        - 兒童：¥1,150
+    - name: 1 回券
+      priceLines:
+        - 成人：¥230
+        - 兒童：¥170
+    - name: 11 回券
+      priceLines:
+        - 成人：¥2,340
+        - 兒童：¥1,730
 snowWeather:
   title: 瀧野 Snow World 積雪與天氣
   provider: Weathernews

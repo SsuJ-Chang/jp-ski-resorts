@@ -33,11 +33,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/XuZw3v4EkWnyCdUWA
   phone: 026-253-3911
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/15
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/24～2027/3/22
   hours: 全日 8:30〜16:00
-  nightSkiingHours: 2025/12/26 至 2026/3/7 18:00〜22:00，週日、週一及指定日期休止，1/11、2/22 照常營業。
-  note: 夜滑休止日為 12/28 至 1/1、1/4 至 1/5、3/1 至 3/5；營業期、雪道與時間會依積雪、天候及場內維護調整，請以官方公告確認。
+  nightSkiingHours: 預定 2026/12/25 起 18:00〜22:00，結束日與休止日待公告。
+  note: 預定 12/25 開始夜滑；營業日期依積雪與官方公告調整。
   source: https://iizunaresort.com/reservation/
 trailMaps:
 - label: 飯綱滑雪度假村雪場圖
@@ -46,10 +46,10 @@ trailMaps:
   url: https://iizunaresort.com/gerende/#modal_map
   sourceLabel: Iizuna Resort
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://iizunaresort.com/reservation/
-  note: 所列為 2025-2026 雪季官方票價，週末及國定假日同價。成人為高中生至 59 歲，長者為 60 歲以上，兒童為 3 歲至國中生。
+  note: 所列為 2026-2027 雪季官方票價，週末及國定假日同價。成人為高中生至 59 歲，長者為 60 歲以上，兒童為 3 歲至國中生。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0006tk.htm
@@ -57,41 +57,41 @@ tickets:
   plans:
     - name: 日間 1 日券
       priceLines:
-        - 成人：¥4,200
-        - 長者：¥3,800
-        - 兒童：¥2,500
+        - 成人：¥4,800
+        - 長者：¥4,300
+        - 兒童：¥2,800
       note: 8:30 至 16:00。
     - name: 日間 4 小時券
       priceLines:
-        - 成人：¥3,800
-        - 長者：¥3,600
-        - 兒童：¥2,300
+        - 成人：¥4,300
+        - 長者：¥4,100
+        - 兒童：¥2,500
     - name: 日間 3 小時券
       priceLines:
-        - 成人：¥3,400
-        - 長者：¥3,200
-        - 兒童：¥2,200
+        - 成人：¥3,900
+        - 長者：¥3,700
+        - 兒童：¥2,400
     - name: 夜滑 4 小時券
       priceLines:
-        - 成人、長者：¥3,600
-        - 兒童：¥2,000
+        - 成人、長者：¥4,100
+        - 兒童：¥2,200
       note: 18:00 至 22:00。
     - name: 夜滑 3 小時券
       priceLines:
-        - 成人、長者：¥3,400
-        - 兒童：¥2,000
+        - 成人、長者：¥3,900
+        - 兒童：¥2,200
     - name: 夜滑 2 小時券
       priceLines:
-        - 成人、長者：¥3,200
-        - 兒童：¥2,000
+        - 成人、長者：¥3,700
+        - 兒童：¥2,200
     - name: 7 回券
       priceLines:
-        - 成人、長者：¥3,000
-        - 兒童：¥2,000
+        - 成人、長者：¥3,500
+        - 兒童：¥2,200
     - name: 1 回券
       priceLines:
-        - 成人、長者：¥500
-        - 兒童：¥300
+        - 成人、長者：¥600
+        - 兒童：¥400
     - name: Kids Park 券
       priceLines:
         - 第 1 次：¥1,500

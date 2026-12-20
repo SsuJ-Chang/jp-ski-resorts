@@ -35,11 +35,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/dFAkCB8568xqHPpV6
   phone: 0224-37-3111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/18 開放，因積雪不足延期；結束日期待確認
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:30 ※日落時間により変更有 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33412/
+  source: https://zao-7kashuku.jp/ski/
 snowWeather:
   title: 宮城藏王七宿 積雪與天氣
   provider: Weathernews

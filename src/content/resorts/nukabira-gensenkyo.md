@@ -36,16 +36,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/xuGWnXZDeM7R8d8L9
   phone: 01564-4-2201
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/30～2026/3/21
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因雪道整備延期；開放與結束日期待公告
   hours: 平日：9:00〜15:00 假日：9:00〜15:00 夜滑：無
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
-  source: https://weathernews.jp/ski/spot/32002/
+  note: 實際營運會受積雪、天候與官方公告影響。
+  source: https://ichida54.wixsite.com/nukabiraskijyo
 tickets:
   season: 2025-2026
   currency: JPY
   source: https://weathernews.jp/ski/spot/32002/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠、IC 卡或保證金請以官方最新公告為準。
+  note: 以下為 2025-2026 雪季票價，2026-2027 雪季價格待確認；本季早割套票所列 1 日券面額與下方舊價不同。
   plans:
     - name: 1 日券（OPEN-CLOSE）
       priceLines:

@@ -31,11 +31,37 @@ contact:
     googleMaps: https://maps.app.goo.gl/kgJ2kPJ2qSsN2tqF6
   phone: 0152-28-2225
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/上旬～2026/03/上旬
+  label: 2026-2027
+  operatingPeriod: 預計 2027/1/3 開放至 2027 年 3 月上旬
   hours: 平日：9:30〜16:00 / 假日：9:30〜16:00 / 夜滑：18:00〜21:00(月週末及國定假日以外)
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/31701/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.town.shari.hokkaido.jp/soshikikarasagasu/shokokankoka/shisetsuannai/406.html
+  note: 1 日券由觀光協會的本季資訊確認；其他票種參考町公所 2026 年 1 月資料，本季是否適用待確認。兒童票適用小學生，未就學兒童需由家長陪同且免費；雪季券金額不同來源有差異，待確認。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,200
+        - 小學生：¥1,900
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,200
+        - 小學生：¥1,400
+    - name: 2 小時券
+      priceLines:
+        - 成人：¥1,400
+        - 小學生：¥800
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,500
+        - 小學生：¥900
+    - name: 1 回券
+      priceLines:
+        - 成人：¥220
+        - 小學生：¥140
 snowWeather:
   title: Unabetsu積雪與天氣
   provider: Weathernews

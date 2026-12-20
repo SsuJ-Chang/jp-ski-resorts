@@ -33,38 +33,44 @@ contact:
     googleMaps: https://maps.app.goo.gl/Cod7YdRy41xA4EgX7
   phone: 025-597-3330
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 平日 10:00-16:45；假日 9:00-16:45
   nightSkiingHours: 18:00-20:45（預定自 2026/1/5 起）
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 原定 12/19 開放因雪量不足延期，12/21 起營業狀況將依降雪另行公告。
   source: https://ski.matsudai.jp/%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%BB%E8%A8%AD%E5%82%99/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://ski.matsudai.jp/%E5%88%A9%E7%94%A8%E6%96%99%E9%87%91/
-  note: 票價依官方公開資訊整理；團體票適用 10 人以上，季票請至雪場事務所辦理。
+  note: 高中生以上未滿 65 歲適用成人票；小中學生與 65 歲以上長者適用優惠票。團體季票適用 10 人以上。
   plans:
     - name: 單次券
       priceLines:
-        - 共通：¥150
+        - 共通：¥300
     - name: 回數券（11 次）
       priceLines:
-        - 共通：¥1,500
+        - 共通：¥2,500
     - name: 1 日券
       priceLines:
-        - 共通：¥2,500
+        - 成人：¥3,000
+        - 小中學生及長者：¥2,500
     - name: 半日券（上午 / 下午）
       priceLines:
-        - 共通：¥1,800
+        - 成人：¥2,500
+        - 小中學生及長者：¥1,800
     - name: 夜滑券
       priceLines:
+        - 共通：¥1,500
+    - name: 續滑夜滑券
+      priceLines:
         - 共通：¥1,000
+      note: 限當日已購買半日券或 1 日券者。
     - name: 季票
       priceLines:
-        - 成人：¥20,000
-        - 高中生以下：¥15,000
-      note: 3 人以上家庭或 10 人以上團體可享優惠票價，成人 ¥15,000、高中生以下 ¥10,000。
+        - 成人：¥25,000
+        - 小中學生及長者：¥15,000
+      note: 3 人以上家庭或 10 人以上團體可享優惠票價，成人 ¥20,000、小中學生及長者 ¥10,000。
 snowWeather:
   title: 松代家庭滑雪場雪況預報
   provider: Weathernews

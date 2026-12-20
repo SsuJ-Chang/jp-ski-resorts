@@ -34,11 +34,43 @@ contact:
     googleMaps: https://maps.app.goo.gl/pWRcdCiex4a3GvNo9
   phone: 01656-5-3305
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 預計 2026 年 12 月上旬至 2027 年 3 月下旬，詳細日期待官方公告
   hours: 平日：9:30〜16:30(但し水金は13:00〜16:30) / 假日：9:30〜17:00 / 夜滑：17:30〜20:00(水週五、週六限定)
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31304/
+  source: https://www.vill.otoineppu.hokkaido.jp/kakuka/sangyoushinkou/syoukougyou/skizyou.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.vill.otoineppu.hokkaido.jp/kakuka/sangyoushinkou/syoukougyou/skizyou.html
+  note: 兒童票適用小學生及國中生，幼兒免費。團體券限平日 10 人以上且需事先申請。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,500
+        - 兒童：¥2,000
+    - name: 上午券 / 下午券
+      priceLines:
+        - 成人：各 ¥1,300
+        - 兒童：各 ¥700
+      note: 上午券 9:30～13:00；下午券 13:00～16:30。
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥700
+        - 兒童：¥500
+    - name: 11 回券
+      priceLines:
+        - 成人：¥1,600
+        - 兒童：¥1,300
+    - name: 1 回券
+      priceLines:
+        - 成人：¥160
+        - 兒童：¥130
+    - name: 雪季券
+      priceLines:
+        - 成人：¥17,000
+        - 國中生：¥12,200
+        - 小學生：¥10,300
 snowWeather:
   title: 音威富士 積雪與天氣
   provider: Weathernews

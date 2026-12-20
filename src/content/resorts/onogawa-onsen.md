@@ -35,11 +35,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/WPQBa8C4Ps1wVi419
   phone: 0238-32-2121
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/24～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/7；週末、假日及年末年始營業
   hours: 平日：予約対応 / 假日：9:00〜16:30(週六、週日、國定假日) 12月・1月は16:00止 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33517/
+  source: https://npo-onogawa.org/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://npo-onogawa.org/fee/
+  note: 兒童為小、國中生；票價為官網 2026 年 12 月資料。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,500
+        - 兒童：¥2,000
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,500
+        - 兒童：¥1,500
+    - name: 11 回券
+      priceLines:
+        - 成人：¥3,500
+        - 兒童：¥2,000
+    - name: 雪季券
+      priceLines:
+        - 成人：¥20,000
+        - 兒童：¥10,000
 snowWeather:
   title: 小野川溫泉 積雪與天氣
   provider: Weathernews

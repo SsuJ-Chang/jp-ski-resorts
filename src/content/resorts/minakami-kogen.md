@@ -45,10 +45,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/fpC8C5GLVTKeytP9A
   phone: 0278-75-2222
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/4/5
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/18～2027/4/4；開放延期，日期未定
   hours: 平日 8:30-16:30，週六、連休初日與中日 8:00-17:00，週日、假日與連休最終日 8:00-16:30
-  note: 官方票價頁列 2025/12/19-2026/4/5 預定營業，一般 1 日券期間為 2025/12/27-2026/3/29，開場與 final week 有不同票價。
+  note: 原定 12/18 開放因積雪不足延期，12/22 前休場，12/23 以後將另行公告。
   source: https://www.minakami-ski.jp/price/
 trailMaps:
 - label: 水上高原官方雪場・雪道頁
@@ -57,10 +57,10 @@ trailMaps:
   url: https://www.minakami-ski.jp/gerande/
   sourceLabel: Minakami Kogen Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.minakami-ski.jp/price/
-  note: 依官方 2025-2026 票價頁整理，未列於主要票種的住宿者優惠、套票與活動票請以官方為準。
+  note: 依官方 2026-2027 票價頁整理，一般票價適用 12/26～3/28，開場及季末週另有優惠。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0126tk.htm

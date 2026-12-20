@@ -32,8 +32,8 @@ contact:
     googleMaps: https://maps.app.goo.gl/dTKUTM82BuwFBG2J6
   phone: 0268-86-2213
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；新日期待公告
   hours: 平日 8:30〜16:00；假日 8:30〜16:00
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
   source: https://www.ueda-rpc.or.jp/facility/banshogaharaski.html
@@ -47,7 +47,7 @@ tickets:
   season: 2025-2026
   currency: JPY
   source: https://www.ueda-rpc.or.jp/facility/banshogaharaski.html
-  note: 官網最新公開的 2025-2026 雪季票價。僅收現金；一般成人以外票種須出示身分證明。未就學兒童免費，但不可單獨搭乘纜車；每月第 3 個週日為「兒童滑雪日」，小學生纜車票免費。
+  note: 官網票價表未註明適用雪季，以下價格待確認是否適用 2026-2027。僅收現金；一般成人以外票種須出示身分證明，未就學兒童不可單獨搭乘纜車。
   plans:
     - name: 1 日券
       priceLines:

@@ -36,11 +36,39 @@ contact:
     googleMaps: https://maps.app.goo.gl/pLCZ4sfdTJCkkR2F7
   phone: 0167-52-2143
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/26 開放，因緊急設備檢查延期；新開放日待公告，預計營業至 2027 年 3 月中旬
   hours: 平日：9:00〜21:00（週五、週六、祝祭日含む） / 假日：9:00〜16:00（週日） / 夜滑：16:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31511/
+  source: https://www.town.minamifurano.hokkaido.jp/all-facility/minamifuranoski/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.town.minamifurano.hokkaido.jp/all-facility/minamifuranoski/
+  note: 成人為高中生以上，兒童為小學生及國中生；雪季券另有町民優惠。
+  plans:
+    - name: 8 小時券
+      priceLines:
+        - 成人：¥2,500
+        - 兒童：¥1,500
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥1,500
+        - 兒童：¥1,000
+    - name: 11 回券
+      priceLines:
+        - 成人：¥2,000
+        - 兒童：¥1,000
+    - name: 1 回券
+      priceLines:
+        - 成人：¥200
+        - 兒童：¥100
+    - name: 雪季券
+      priceLines:
+        - 町外 成人：¥15,000
+        - 町外 兒童：¥7,500
+        - 町民 成人：¥10,000
+        - 町民 55 歲以上：¥5,000
 snowWeather:
   title: 國設南富良野 積雪與天氣
   provider: Weathernews

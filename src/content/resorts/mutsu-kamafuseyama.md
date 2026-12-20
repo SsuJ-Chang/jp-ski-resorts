@@ -31,12 +31,37 @@ contact:
     googleMaps: https://maps.app.goo.gl/XgRxsspakMLRc3rU7
   phone: 0175-24-1881
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/03/15
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足尚未營業；預計營業至 2027/3/20
   hours: 9:00-21:00
   nightSkiingHours: 16:00-21:00
   note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33108/
+  source: https://kamafuse-ski.mutsu-taikyo.jp/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://kamafuse-ski.mutsu-taikyo.jp/
+  note: 長者為 60 歲以上，國中生以下免費；現場僅接受現金。
+  plans:
+    - name: 8 小時券
+      priceLines:
+        - 成人：¥2,800
+        - 長者：¥2,000
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥1,700
+        - 長者：¥1,100
+    - name: 2 小時券
+      priceLines:
+        - 成人：¥1,100
+        - 長者：¥900
+    - name: 1 回券
+      priceLines:
+        - 成人 / 長者：¥200
+    - name: 雪季券
+      priceLines:
+        - 成人：¥28,600
+        - 長者：¥19,800
 snowWeather:
   title: 釜臥山雪況天氣
   provider: Weathernews

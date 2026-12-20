@@ -34,11 +34,42 @@ contact:
     googleMaps: https://maps.app.goo.gl/ebzZKZEz2VHtz88M6
   phone: 0165-32-4385
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/14～2026/03/20
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；開放日待公告，預計營業至 2027/3/21
   hours: 平日：12 月至 2 月為10:00〜20:00、3 月為13:00〜20:00 / 假日：週日限定10:00〜日落前 / 夜滑：12 月至 1 月為週一至週六、2 月起為週二至週六
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31223/
+  source: https://www.town.wassamu.hokkaido.jp/school-board/facility/ski-resort/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.town.wassamu.hokkaido.jp/school-board/facility/ski-resort/
+  note: 官網公告 2026-2027 雪季起部分票價調整；購買雪季券需攜帶照片。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,400
+        - 兒童：¥1,400
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥1,500
+        - 兒童：¥800
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥800
+        - 兒童：¥600
+    - name: 11 回券
+      priceLines:
+        - 成人：¥1,600
+        - 兒童：¥1,000
+    - name: 1 回券
+      priceLines:
+        - 成人：¥160
+        - 兒童：¥100
+    - name: 雪季券
+      priceLines:
+        - 成人：¥24,000
+        - 高中生：¥14,500
+        - 國中生以下：¥6,000
 snowWeather:
   title: 和寒東山 積雪與天氣
   provider: Weathernews

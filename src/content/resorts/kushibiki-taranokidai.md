@@ -34,11 +34,34 @@ contact:
     googleMaps: https://maps.app.goo.gl/BF2nMJmB5HhteXpE9
   phone: 0235-57-4488
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/01～2026/03/01
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/19～2027/2/28，依雪況調整
   hours: 平日：17:00〜21:00 / 假日：9:00〜21:00 / 夜滑：17:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33516/
+  source: https://www.city.tsuruoka.lg.jp/shisei/shiyakusyo/infomation/kushibiki/kanko/taranokidaiski.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.city.tsuruoka.lg.jp/shisei/shiyakusyo/infomation/kushibiki/kanko/taranokidaiski.html
+  note: 兒童為國中生以下，長者為 60 歲以上；本季票價已調整。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,300
+        - 高中生 / 兒童：¥2,000
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,300
+        - 高中生 / 兒童：¥1,200
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥2,300
+        - 高中生 / 兒童：¥1,000
+        - 長者：¥1,400
+    - name: 11 回券
+      priceLines:
+        - 成人 / 高中生：¥2,500
+        - 兒童：¥1,300
 snowWeather:
   title: 櫛引 Taranokidai 積雪與天氣
   provider: Weathernews

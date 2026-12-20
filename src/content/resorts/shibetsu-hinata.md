@@ -34,11 +34,52 @@ contact:
     googleMaps: https://maps.app.goo.gl/wawGV1FY6j9Yr9j5A
   phone: 0165-26-2577
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/11/下旬～2026/03/下旬
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/18～2027/3/22，實際營業依積雪調整
   hours: 平日：10:00〜20:30 ※3月13:00〜20:30 / 假日：10:00〜20:30 ※翌日が平日の場合10:00〜17:00 / 夜滑：16:30〜20:30
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31212/
+  source: https://www.city.shibetsu.lg.jp/gasshukunosatosaito/sisetusyoukai/toreningushisetsu/3677.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.city.shibetsu.lg.jp/soshikikarasagasu/gasshukunosato_supotsusuishinka/shiminsupotsukakari/1351.html
+  note: 成人票適用高中生以上，兒童票適用國中生以下；士別市民成人票另有優惠。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,400
+        - 士別市民成人：¥2,200
+        - 兒童：¥900
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥2,000
+        - 士別市民成人：¥1,800
+        - 兒童：¥800
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,200
+        - 士別市民成人：¥1,100
+        - 兒童：¥500
+    - name: 11 回券
+      priceLines:
+        - 成人：¥1,600
+        - 士別市民成人：¥1,400
+        - 兒童：¥700
+    - name: 1 回券
+      priceLines:
+        - 成人：¥160
+        - 士別市民成人：¥140
+        - 兒童：¥70
+    - name: 雪季券
+      priceLines:
+        - 成人：¥24,000
+        - 士別市民成人：¥22,000
+        - 兒童：¥9,000
+    - name: 夜滑雪季券
+      priceLines:
+        - 成人：¥12,000
+        - 士別市民成人：¥10,500
+        - 兒童：¥4,500
 snowWeather:
   title: 士別市日向 積雪與天氣
   provider: Weathernews

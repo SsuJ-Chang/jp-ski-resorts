@@ -32,15 +32,15 @@ contact:
     googleMaps: https://maps.app.goo.gl/VZTmLgTs9vYi3Hkt6
   phone: 0551-48-4111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/4/5
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開幕，兩度延期至 12/24 預定～2027/4/4
   hours: 中心館 8:00-17:00；纜車 8:30-16:30
   note: 營業期間與時間可能依積雪、天候與整備狀況調整，出發前請確認官方公告。
   source: https://www.sunmeadows.co.jp/winter/ticket/lift/#02
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://www.sunmeadows.co.jp/winter/ticket/lift/#02
+  source: https://www.sunmeadows.co.jp/winter/ticket/
   note: 纜車運行時間為 8:30-16:30；預售票依平日、週末假日與特定日期分級，開幕與春季優惠另有適用期間。
   earlyBird:
     - name: SURF&SNOW
@@ -53,7 +53,7 @@ tickets:
         - 兒童：¥5,500
         - 長者：¥6,000
         - 學齡前兒童：¥3,000
-      note: 售票處價格；12/13-14 開幕期間與 2026/3/30 起春季期間為成人 ¥5,000、兒童 ¥4,000、長者 ¥4,500。
+      note: 售票處價格；2027/3/29 起春季期間成人 ¥5,000、兒童 ¥4,000、長者 ¥4,500。原訂開幕優惠日已因延期變動，請確認公告。
     - name: 預售 1 日券（平日）
       priceLines:
         - 成人：¥5,500
@@ -64,11 +64,6 @@ tickets:
         - 成人：¥6,000
         - 兒童：¥5,000
         - 長者：¥5,500
-    - name: 預售 1 日券（特定日期）
-      priceLines:
-        - 成人：¥6,900
-        - 兒童：¥5,500
-        - 長者：¥6,000
     - name: 上午券
       priceLines:
         - 成人：¥6,000

@@ -32,16 +32,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/yTsLjNhYMZuPDY1D8
   phone: 0577-65-2903
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/6～2026/3/15
+  label: 2026-2027
+  operatingPeriod: 2026/12/29～2027 年 3 月中旬預定
   hours: 平日 8:30-16:00；假日 8:30-16:00
-  note: 無夜滑；營業期間與時間可能依天然雪、天候與纜車運行狀況調整。
-  source: https://weathernews.jp/ski/spot/35239/
+  note: 2027/1/5 起至 2 月底週二、週三休業；3 月平日休業。實際依積雪公告調整。
+  source: https://hidakawai.com/gelande/
 tickets:
   season: 2025-2026
   currency: JPY
   source: https://weathernews.jp/ski/spot/35239/
-  note: 主要票種摘要；季票、回數券與完整規則請以官方公告為準。
+  note: 以下為 2025-2026 票價；雪場本季轉為市民雪場，2026-2027 價格待官方確認。
   plans:
     - name: 假日 1 日券
       priceLines:
@@ -56,8 +56,8 @@ tickets:
     - name: 假日半日券
       priceLines:
         - 成人：¥3,000
-        - 兒童：¥2,500
-        - 長者：¥1,500
+        - 兒童：¥1,500
+        - 長者：¥2,500
     - name: 11 回券
       priceLines:
         - 成人：¥3,000

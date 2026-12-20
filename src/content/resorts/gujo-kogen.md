@@ -45,7 +45,7 @@ trailMaps:
   url: https://www.takasumountains.com/ski/
   sourceLabel: TAKASU MOUNTAINS
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.takasumountains.com/lift/
   note: TAKASU MOUNTAINS 6 雪場共通券可在郡上高原使用，但官方說明郡上高原不販售共通券；完整單獨券請以飯店現地公告為準。
@@ -59,23 +59,23 @@ tickets:
   plans:
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 1 日券
       priceLines:
-        - 成人 / ¥6,500
+        - 成人 / ¥6,900
         - 兒童（小學生以下） / ¥3,800
-        - 銀髮族（60 歲以上） / ¥5,500
+        - 銀髮族（60 歲以上） / ¥5,900
         - 中高生（13～18 歲） / ¥4,500
       note: 可在郡上ヴァカンス村使用，但本雪場不販售；可於高鷲滑雪公園、Dynaland、鷲岳、White Pia 高鷲與蛭野高原購買。僅限通過閘門當日有效，需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用。
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 2 日券
       priceLines:
-        - 成人 / ¥11,800
+        - 成人 / ¥12,600
         - 兒童（小學生以下） / ¥6,900
-        - 銀髮族（60 歲以上） / ¥10,500
+        - 銀髮族（60 歲以上） / ¥11,300
         - 中高生（13～18 歲） / ¥8,500
       note: 可跨日使用，適用 6 個高鷲地區雪場；本雪場可使用但不販售。需另付 IC 卡押金 ¥500，退卡時可退款，夜滑不適用。
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 3 日券
       priceLines:
-        - 成人 / ¥17,100
+        - 成人 / ¥18,300
         - 兒童（小學生以下） / ¥10,000
-        - 銀髮族（60 歲以上） / ¥15,500
+        - 銀髮族（60 歲以上） / ¥16,700
         - 中高生（13～18 歲） / ¥12,800
       note: 可跨日使用，適用 6 個高鷲地區雪場；本雪場可使用但不販售。需另付 IC 卡押金 ¥500，退卡時可退款，夜滑不適用。
 snowWeather:

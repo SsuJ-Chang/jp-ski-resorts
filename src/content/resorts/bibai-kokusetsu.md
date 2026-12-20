@@ -33,11 +33,45 @@ contact:
     googleMaps: https://maps.app.goo.gl/4W2xA21XgMzcREqv8
   phone: 0126-68-8216
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/03/15
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計 12/25 預先開放，結束日期待公告
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：16:00〜21:00(週二・週四)
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31515/
+  source: https://www.city.bibai.hokkaido.jp/soshiki/13/33422.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.city.bibai.hokkaido.jp/soshiki/13/32958.html
+  note: 一般票成人為國中生以上，兒童為小學生，未就學兒童免費；60 歲以上、身心障礙者及平日國中生以上女性適用團體價格。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,700
+        - 小學生：¥1,600
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,000
+        - 小學生：¥1,200
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,200
+        - 小學生：¥800
+    - name: 11 回券
+      priceLines:
+        - 成人：¥2,200
+        - 小學生：¥1,300
+    - name: 1 回券
+      priceLines:
+        - 成人：¥220
+        - 小學生：¥120
+    - name: 雪季券
+      priceLines:
+        - 成人：¥26,000
+        - 長者 / 女性：¥24,000
+        - 大學生 / 專門學校生：¥17,000
+        - 高中生：¥15,000
+        - 國中生：¥13,000
+        - 小學生：¥11,000
 snowWeather:
   title: 美唄國設 積雪與天氣
   provider: Weathernews

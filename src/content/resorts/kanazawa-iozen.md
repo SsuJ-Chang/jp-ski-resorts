@@ -34,10 +34,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/mJhMR1s6zgvRjbBb7
   phone: 076-229-1947
 season:
-  label: 2025-2026
-  operatingPeriod: 12 月下旬至 3 月上旬，依積雪狀況調整
+  label: 2026-2027
+  operatingPeriod: 2026/12/25～2027/3/7 預定，依積雪狀況調整
   hours: 8:30-16:30，天候不佳時可能縮短
-  note: 官方公告令和 7 年度營業已結束；且因大雨受災與設備不良，Dynamic、Challenge、林道雪道與部分雪盆區自令和 7 年度起暫停開放，Family 雪坡正常營業。
+  note: 因大雨受災與設備不良，Dynamic、Challenge、林道雪道與部分雪盆區暫停開放，本季預定僅開放 Family 雪坡。
   source: https://www.kanazawa-sports.jp/use/search/546
 trailMaps:
 - label: 金澤市營醫王山雪道與設施資訊
@@ -46,10 +46,10 @@ trailMaps:
   url: https://www.kanazawa-sports.jp/use/search/546
   sourceLabel: かなざわスポーツねっと
 tickets:
-  season: 2025-2026
+  season: 官方公布票價（雪季未標示）
   currency: JPY
   source: https://www.kanazawa-sports.jp/use/search/546
-  note: 官方設施頁列出的主要纜車券；營業年度如有調整請以官方公告為準。
+  note: 官方設施頁未標示票價適用雪季；營業年度如有調整請以官方公告為準。
   plans:
     - name: 1 日券
       priceLines:

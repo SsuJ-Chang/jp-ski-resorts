@@ -30,12 +30,34 @@ contact:
     googleMaps: https://maps.app.goo.gl/6vpsLXNdC8zgQFeL6
   phone: 017-755-2756
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/21～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/14；營業日依官方公告
   hours: 9:00-16:30
   nightSkiingHours: 週二、四 13:00 或 17:00-20:30
   note: 營業期間與時間為公開雪場資料；夜滑時段與開始時間可能依日期不同，請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33115/
+  source: https://www.town.hiranai.aomori.jp/soshiki/suisan/gyoumu_annai/kanko_jouhou/yogoshiyama_forest_park/yogoshiyama_ski.html
+tickets:
+  season: 未標示
+  currency: JPY
+  source: https://www.town.hiranai.aomori.jp/soshiki/suisan/gyoumu_annai/kanko_jouhou/yogoshiyama_forest_park/yogoshiyama_ski.html
+  note: 町公所票價表未明確標示適用雪季；成人為國中生以上，兒童為小學生以下。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,250
+        - 兒童：¥1,480
+    - name: 半日券 / 夜滑券
+      priceLines:
+        - 成人：¥1,320
+        - 兒童：¥770
+    - name: 6 回券
+      priceLines:
+        - 成人：¥770
+        - 兒童：¥500
+    - name: 1 回券
+      priceLines:
+        - 成人：¥150
+        - 兒童：¥100
 snowWeather:
   title: 夜越山雪況天氣
   provider: Weathernews

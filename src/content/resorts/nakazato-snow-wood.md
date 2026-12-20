@@ -37,10 +37,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/XqREhKECdq9FETsh8
   phone: 025-787-3511
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/3/31（預定）
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
   hours: 8:30～17:00
-  note: 2025/12/27 預定於 9:30 開始營業，首日僅開放下方 1 條纜車；12/28 起預定恢復一般營運。無夜間滑雪。
+  note: 原定 12/19 開放因積雪不足延期，實際開放日待公告。
   source: https://www.angel-g.co.jp/snowinformation/ski_guide/
 trailMaps:
   - label: 雪場指南
@@ -49,14 +49,19 @@ trailMaps:
     url: https://www.angel-g.co.jp/snowinformation/ski_guide/
     sourceLabel: Angel Grandia 越後中里
 tickets:
-  season: 2025-2026
+  season: 未標示
   currency: JPY
   source: https://www.nakazato-snowwood.com/
-  note: 主要票種依官網公開資訊整理；完整規則、線上票價與期間限制請以官方頁面為準。
+  note: 雪場官網無法讀取，以下為公開價格且未能確認適用雪季；購票前請向雪場確認。
   plans:
     - name: 1 日券
       priceLines:
-        - 待依 2025-2026 官網票價頁補齊
+        - 成人：¥3,500
+        - 兒童：¥3,000
+    - name: 單次券
+      priceLines:
+        - 成人：¥400
+        - 兒童：¥300
 snowWeather:
   title: 中里Snow Wood雪況天氣
   provider: Official / Weathernews

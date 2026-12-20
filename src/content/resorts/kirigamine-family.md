@@ -29,16 +29,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/nT3R7LieZdTiWNuh6
   phone: 0266-53-1664
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/24～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 2026/12/24～2027/3/22 預定
   hours: 平日 8:30〜16:30；假日 8:30〜16:30
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 1/13 起週三、週四休業；2 月至 3 月週二至週四休業，國定假日除外。
   source: https://weathernews.jp/ski/spot/34817/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://weathernews.jp/ski/spot/34817/
-  note: 票價為 2025-2026 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  note: 票價依諏訪市現行纜車使用條例；兒童為國中生以下、長者為 55 歲以上。
   plans:
     - name: 1 日券
       priceLines:

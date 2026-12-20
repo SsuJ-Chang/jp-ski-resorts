@@ -31,25 +31,27 @@ contact:
     googleMaps: https://maps.app.goo.gl/gvCMFxUMTqBRVgM16
   phone: 0578-89-2424
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/21～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/20 開幕，因積雪不足延期；2027 年 3 月下旬結束預定
   hours: 平日 8:00-16:20；假日 8:00-16:20
   note: 無夜滑；營業期間與時間可能依積雪與天候調整。
-  source: https://weathernews.jp/ski/spot/35214/
+  source: https://www.hirayunomori.com/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35214/
+  source: https://www.hirayunomori.com/price/
   note: 主要票種摘要；溫泉利用、兒童票與完整規則請以官方公告為準。
   plans:
     - name: 平日 1 日券
       priceLines:
         - 成人：¥3,300
         - 長者：¥3,300
+        - 兒童：¥2,200
     - name: 假日 1 日券
       priceLines:
         - 成人：¥3,900
         - 長者：¥3,900
+        - 兒童：¥2,200
     - name: 平日半日券
       priceLines:
         - 成人：¥2,200

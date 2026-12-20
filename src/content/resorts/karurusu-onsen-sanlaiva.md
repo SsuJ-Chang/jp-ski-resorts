@@ -37,22 +37,23 @@ contact:
     googleMaps: https://maps.app.goo.gl/f7KVQ9JhcuS5D8236
   phone: 0143-84-2872
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/3/20
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/12～2027/3/22，依雪況調整
   hours: 平日：9:00〜16:00 假日：9:00〜16:00
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
-  source: https://weathernews.jp/ski/spot/32103/
+  note: 實際營運會受積雪、天候與官方公告影響。
+  source: https://sanlaiva.com/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/32103/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠、IC 卡或保證金請以官方最新公告為準。
+  source: https://sanlaiva.com/price
+  note: 成人為 19 歲以上，兒童為 4 至 18 歲；3 歲以下免費，IC 卡另收 ¥500 保證金。
   plans:
     - name: 1 日券
       priceLines:
         - 成人：¥3,800
         - 兒童：¥1,500
-        - 長者：¥2,800
+        - 65 歲以上：¥2,800
+        - 75 歲以上：¥2,200
     - name: 4 小時券
       priceLines:
         - 成人：¥2,800

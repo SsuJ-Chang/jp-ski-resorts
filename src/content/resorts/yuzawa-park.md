@@ -39,10 +39,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/6b7KVUkKkoocfmd46
   phone: 025-787-4111
 season:
-  label: 2025-2026
-  operatingPeriod: 請以官方公告為準
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
   hours: 請以官方營業時間公告為準
-  note: 營業期間、時間與開放範圍會受積雪與天候影響，請以官方公告為準。
+  note: 原定 12/19 開放因積雪不足延期，實際開放日請以官方公告為準。
   source: https://www.park-resort.com/ski/price/
 trailMaps:
 - label: 湯澤公園雪場圖
@@ -51,7 +51,7 @@ trailMaps:
   url: https://www.park-resort.com/renew/wp-content/uploads/2024/10/map.jpeg
   sourceLabel: Yuzawa Park Ski Resort
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.park-resort.com/ski/price/
   note: 票價依官方價格頁整理，服務日與營業日期以當季公告為準；一般票價的適用資格請於購票時依現場規定確認。
@@ -89,19 +89,19 @@ tickets:
     - name: 冬季假期兒童服務日
       priceLines:
         - 小學生 1 日券：¥1,500
-      note: 12 月 20 日至 12 月 26 日。
+      note: 2026 年 12 月 19 日至 12 月 25 日。
     - name: 長者服務日
       priceLines:
         - 55 歲以上 1 日券：¥2,500
-      note: 1 月 8 日至 3 月 26 日的每週四。
+      note: 2027 年 1 月 7 日至 3 月 25 日的每週四。
     - name: 女性服務日
       priceLines:
         - 女性 1 日券：¥2,500
-      note: 1 月 9 日至 3 月 27 日的每週五。
+      note: 2027 年 1 月 8 日至 3 月 26 日的每週五。
     - name: 春假兒童服務日
       priceLines:
         - 小學生 1 日券：¥1,500
-      note: 3 月 22 日至 3 月 29 日。
+      note: 2027 年 3 月 23 日至 3 月 31 日。
     - name: 湯澤 Park 季票
       priceLines:
         - 一般：¥30,000

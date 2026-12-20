@@ -35,33 +35,48 @@ contact:
     googleMaps: https://maps.app.goo.gl/CPkFxV9VAynRvnjq9
   phone: 011-641-0071
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/12～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 2026/12/11 開始營業，預計至 2027/3/31，實際依雪況調整
   hours: 平日：9:00〜21:00 假日：9:00〜22:00 每週週六 夜滑：16:00〜21:00
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
-  source: https://weathernews.jp/ski/spot/31405/
+  note: 實際營運會受積雪、天候與官方公告影響。
+  source: https://www.bankei.co.jp/ski/
   nightSkiingHours: 16:00〜21:00
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/31405/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠、IC 卡或保證金請以官方最新公告為準。
+  source: https://www.bankei.co.jp/liftprice/
+  note: 道民優惠需出示身分證明；兒童為國中生以下，長者為 65 歲以上。
   earlyBird:
     - name: 【完美行 WAmazing】纜車4小時券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16354
       deadline: "2027-03-31"
   plans:
-    - name: 2 小時券
-      priceLines:
-        - 成人：¥5,000
     - name: 4 小時券
       priceLines:
-        - 成人：¥6,000
-        - 兒童：¥4,400
+        - 成人：¥6,600 / 道民 ¥5,400
+        - 長者：¥4,600 / 道民 ¥3,700
+        - 兒童：¥4,800 / 道民 ¥3,800
     - name: 1 日券
       priceLines:
-        - 成人：¥7,000
-        - 兒童：¥5,000
+        - 成人：¥7,500 / 道民 ¥6,300
+        - 兒童：¥6,000 / 道民 ¥4,800
+    - name: 夜滑券
+      priceLines:
+        - 一般：¥2,500 / 道民 ¥2,000
+    - name: 12 回券
+      priceLines:
+        - 成人：¥5,700 / 道民 ¥5,300
+        - 兒童：¥5,500 / 道民 ¥4,500
+    - name: 1 回券
+      priceLines:
+        - 成人 / 長者：¥500
+        - 兒童：¥450
+    - name: 20 小時券
+      priceLines:
+        - 一般：¥32,000 / 道民 ¥26,000
+    - name: 30 小時券
+      priceLines:
+        - 一般：¥45,000 / 道民 ¥36,000
 snowWeather:
   title: 札幌盤溪雪況天氣
   provider: Weathernews

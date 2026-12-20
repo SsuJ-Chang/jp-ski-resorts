@@ -35,10 +35,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/aoiHu2xvXrtfusNc7
   phone: 026-255-3171
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/24～2027/3/22
   hours: 8:00〜17:00
-  note: 官網目前公開的票價資訊為 2025-2026 雪季；下一雪季的營業日期與票價尚待官方公告。營業期間與時間會依積雪、天候與場內維護調整。
+  note: 營業期間可能依積雪與天候調整，出發前請以官方公告確認。
   source: https://kurohime-kogen.co.jp/winter/fee-guide/
 trailMaps:
   - label: 黑姬高原雪地公園區域與雪道圖
@@ -47,10 +47,10 @@ trailMaps:
     url: https://kurohime-kogen.co.jp/winter/area-guide/
     sourceLabel: 黑姬高原雪地公園官方網站
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://kurohime-kogen.co.jp/winter/fee-guide/
-  note: 官網目前公開為 2025-2026 雪季票價。一般為國中生至 59 歲、長者為 60 歲以上、Junior 與犬隻為 3 歲至小學生及犬隻；Regular 指週末、國定假日與年末年初，weekday 指雪季平日。
+  note: 一般為國中生至 59 歲、長者為 60 歲以上、Junior 為 3 歲至小學生；Regular 指週末、國定假日與年末年初，weekday 指雪季平日。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0051tk.htm
@@ -58,31 +58,31 @@ tickets:
   plans:
     - name: 全區 3 小時券
       priceLines:
-        - 一般：Regular ¥4,900、weekday ¥4,100
-        - 長者：Regular ¥4,500、weekday ¥3,800
-        - Junior、犬隻：Regular ¥2,400、weekday ¥2,100
+        - 一般：Regular ¥5,400、weekday ¥4,900
+        - 長者：Regular ¥4,800、weekday ¥4,300
+        - Junior、犬隻：Regular ¥2,900、weekday ¥2,600
     - name: 全區 1 日券
       priceLines:
-        - 一般：Regular ¥6,200、weekday ¥5,500
-        - 長者：Regular ¥5,500、weekday ¥5,000
-        - Junior、犬隻：Regular ¥3,300、weekday ¥3,000
+        - 一般：Regular ¥6,400、weekday ¥5,900
+        - 長者：Regular ¥5,800、weekday ¥5,300
+        - Junior、犬隻：Regular ¥3,500、weekday ¥3,200
       note: 可使用黑姬家庭公園。
     - name: 全區 2 日券
       priceLines:
         - 一般：¥11,800
-        - 長者：¥10,500
-        - Junior、犬隻：¥6,100
+        - 長者：¥10,600
+        - Junior、犬隻：¥6,400
       note: 限連續兩日使用。
     - name: 全區 3 日券
       priceLines:
-        - 一般：¥17,400
-        - 長者：¥15,500
-        - Junior、犬隻：¥8,900
+        - 一般：¥17,700
+        - 長者：¥15,900
+        - Junior、犬隻：¥9,600
       note: 限連續三日使用。
     - name: 黑姬家庭公園券
       priceLines:
-        - 3 小時券：Regular ¥2,300、weekday ¥500
-        - 1 日券：Regular ¥3,000、weekday ¥1,000
+        - 3 小時券：Regular ¥2,500、weekday ¥500
+        - 1 日券：Regular ¥3,200、weekday ¥1,000
       note: 3 歲以上同一票價。
 snowWeather:
   title: 黑姬高原雪地公園雪況預報

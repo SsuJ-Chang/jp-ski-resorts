@@ -32,11 +32,39 @@ contact:
     googleMaps: https://maps.app.goo.gl/opwyyYQEeKVkMWQYA
   phone: 0153-85-2172
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/05～2026/03/01
+  label: 2026-2027
+  operatingPeriod: 預計 2027/1/1～2027/2/28，實際開放日依雪況調整
   hours: 平日：9:00〜16:00（2月は水・週四・週末及國定假日營業） / 假日：9:00〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/32104/
+tickets:
+  season: 未標示
+  currency: JPY
+  source: https://www.shibetsutown.jp/administration/?content=261
+  note: 標津町網站票價頁更新於 2026 年 3 月，2026-2027 適用價格仍待確認。兒童為國中生以下，長者為 65 歲以上。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,800
+        - 兒童：¥1,800
+        - 長者：¥2,200
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥1,500
+        - 兒童：¥1,000
+    - name: 11 回券
+      priceLines:
+        - 成人：¥1,760
+        - 兒童：¥1,100
+    - name: 1 回券
+      priceLines:
+        - 成人：¥170
+        - 兒童：¥110
+    - name: 雪季券
+      priceLines:
+        - 成人：¥13,800
+        - 兒童：¥6,800
+        - 長者：¥12,100
 snowWeather:
   title: 標津町營金山 積雪與天氣
   provider: Weathernews

@@ -32,37 +32,32 @@ contact:
     googleMaps: https://maps.app.goo.gl/PGjvp1Pz5HRx2QUP7
   phone: 0577-79-2244
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開幕，延期至 12/25 目標～2027/3/28 預定
   hours: 平日 8:30-16:30；假日 8:00-16:30
   note: 營業期間與時間可能依積雪、天候與纜車運行狀況調整。
-  source: https://weathernews.jp/ski/spot/35207/
+  source: https://hounoki-daira.com/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35207/
-  note: 主要票種摘要；特定日與完整規則請以官方公告為準。
+  source: https://hounoki-daira.com/price/
+  note: 兒童票本季適用至國中生；特定日為週末、國定假日與 12/29～1/1。
   plans:
     - name: 平日 1 日券
       priceLines:
-        - 成人：¥3,700
+        - 成人：¥4,000
         - 兒童：¥2,500
-        - 長者：¥3,000
+        - 長者：¥3,500
     - name: 特定日 1 日券
       priceLines:
-        - 成人：¥4,900
+        - 成人：¥5,000
         - 兒童：¥3,000
-        - 長者：¥4,100
-    - name: 特定日上午券
-      priceLines:
-        - 成人：¥4,300
-        - 兒童：¥2,500
-        - 長者：¥3,600
+        - 長者：¥4,500
     - name: 特定日下午券
       priceLines:
-        - 成人：¥4,300
+        - 成人：¥4,500
         - 兒童：¥2,500
-        - 長者：¥3,600
+        - 長者：¥4,000
 snowWeather:
   title: 飛驒 Hounokidaira雪況天氣
   provider: Weathernews

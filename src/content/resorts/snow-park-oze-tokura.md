@@ -34,11 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/UmxKFtGUuKFav7f2A
   phone: 0278-58-7511
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/24～2027/4/4
   hours: 8:00-17:00
   nightSkiingHours: 無
-  note: 官方首頁顯示 2025-2026 雪季住宿方案與票券使用時間，實際營業日、開放雪道與纜車運行仍依天候與積雪調整。
+  note: 原訂 12/21 開放延期，目前以 12/24 部分開放為目標，實際情況依積雪調整。
   source: https://www.ozetokura.co.jp/
 trailMaps:
 - label: Snow Park 尾瀨戶倉官方雪場・雪道頁
@@ -47,10 +47,10 @@ trailMaps:
   url: https://www.ozetokura.co.jp/pages/cource
   sourceLabel: Snow Park Oze Tokura Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.ozetokura.co.jp/
-  note: 票價依官方首頁料金表整理。成人分類為官方「一般」，兒童為小學生，長者為 60 歲以上且需出示證明；學齡前兒童由家長陪同時不需票券，單獨搭乘時需兒童票。各種折扣券以通常 1 日券為基準折扣，已折扣票券不可併用。
+  note: 官方預定部分開放時 1 日券 ¥3,000、不含餐券，第 3 纜車啟用後調整；以下另列通常票價。兒童為小學生，長者為 60 歲以上。
   earlyBird:
     - name: 【完美行 WAmazing】片品村共通纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
@@ -58,35 +58,36 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 平日：成人 ¥4,300、兒童 ¥3,500、長者 ¥3,800
-        - 週末及國定假日 / 年末年始：成人 ¥4,900、兒童 ¥3,500、長者 ¥4,300
+        - 平日：成人 ¥4,700、兒童 ¥3,900、長者 ¥4,200
+        - 週末及國定假日 / 年末年始：成人 ¥5,400、兒童 ¥3,900、長者 ¥4,700
     - name: 1 日券 / 回訪優惠
       priceLines:
-        - 平日：成人 ¥3,800、兒童 ¥3,000
-        - 週末及國定假日 / 年末年始：成人 ¥4,300、兒童 ¥3,000
+        - 平日：成人 ¥4,200、兒童 ¥3,300
+        - 週末及國定假日 / 年末年始：成人 ¥4,700、兒童 ¥3,300
       note: 需用本雪季前次 1 日券交換，1 張票限 1 人，舊雪季票券不可使用。
     - name: 上午券 / 下午券
       priceLines:
-        - 平日：成人 ¥3,500、兒童 ¥2,700
-        - 週末及國定假日 / 年末年始：成人 ¥4,200、兒童 ¥2,800
+        - 平日：成人 ¥3,900、兒童 ¥3,000
+        - 週末及國定假日 / 年末年始：成人 ¥4,600、兒童 ¥3,100
       note: 上午券使用至 12:00，下午券 12:00 起使用；不可與各種折扣券併用。
     - name: メンズデー
       priceLines:
-        - 成人：¥3,000
-        - 兒童：¥3,000
-      note: 2026/1/7 起每週三適用，2026/2/11 除外，含 ¥1,100 餐券，不能用於各種大會。
+        - 成人：¥3,600
+        - 兒童：¥3,600
+      note: 第 3 纜車啟用後每週三適用，含 ¥1,200 餐券，不能用於各種大會。
     - name: Happy Friday
       priceLines:
-        - 成人：¥3,000
-        - 兒童：¥3,000
-      note: 2026/1/23 起每週五適用，2026/3/20 除外，含 ¥1,100 餐券，不能用於各種大會。
+        - 成人：¥3,600
+        - 兒童：¥3,600
+      note: 第 3 纜車啟用後每週五適用，含 ¥1,200 餐券，不能用於各種大會。
     - name: 1 回券
       priceLines:
-        - 成人：¥700
-        - 兒童：¥500
+        - 成人：¥800
+        - 兒童：¥600
     - name: 1 日券 / 身心障礙者優惠
       priceLines:
-        - 成人：¥2,500
+        - 成人：¥2,800
+        - 小學生：免費
       note: 需出示證明，僅限本人使用，不可與各種折扣券併用。
 snowWeather:
   title: Snow Park 尾瀨戶倉雪況天氣

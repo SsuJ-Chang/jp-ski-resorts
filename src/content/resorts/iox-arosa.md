@@ -31,22 +31,28 @@ contact:
     googleMaps: https://maps.app.goo.gl/SkGsfKs7cRTMvked9
   phone: 0763-55-1326
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/19～3/8
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/18 開幕，因積雪不足延期；2027/3/7 結束預定
   hours: 8:00-16:30；週六 8:00-21:00
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35510/
+  note: 新開幕日待官方公告。
+  source: https://iox-arosa.jp/
   nightSkiingHours: 週六 16:30-21:00
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35510/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  source: https://iox-arosa.jp/price
+  note: 特定日為 12/29～1/3 及 1、2 月週末與國定假日；兒童為小學生及國中生，長者為 60 歲以上。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥5,000
-        - 小學生：¥3,000
+        - 成人：一般日 ¥5,000／特定日 ¥5,500
+        - 兒童：¥2,500
+        - 長者：一般日 ¥4,000／特定日 ¥4,500
+    - name: 4 小時券
+      priceLines:
+        - 成人：一般日 ¥4,000／特定日 ¥4,500
+        - 兒童：¥2,000
+        - 長者：一般日 ¥3,500／特定日 ¥4,000
 snowWeather:
   title: IOX-AROSA雪況天氣
   provider: Weathernews

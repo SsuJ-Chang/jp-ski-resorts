@@ -32,10 +32,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/cBnekbviBTJt7W2J8
   phone: 0266-69-3245
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/3/8
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/18 開幕，延至 12/25 預定～2027/3/7
   hours: 平日、週末及國定假日 9:00〜16:00
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 12/25 能否開幕將依雪況判斷；1/11 後週一至週四休業，國定假日除外。
   source: https://www.tateshina-tokyu.com/ski/ski-slope/
 trailMaps:
 - label: 蓼科東急雪場圖
@@ -44,7 +44,7 @@ trailMaps:
   url: https://www.tateshina-tokyu.com/ski/coursemap/
   sourceLabel: Tateshina Tokyu Ski Area
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.tateshina-tokyu.com/ski/ski-slope/
   note: 官方票價表。成人為國中生以上，兒童為小學生，幼兒為 4 歲至學齡前，長者為年滿 60 歲；半日券可選上午 9:00 至 13:00 或下午 12:00 至 16:00。
@@ -58,41 +58,41 @@ tickets:
   plans:
     - name: 纜車、雪地電扶梯 1 日券
       priceLines:
-        - 成人：¥4,200
-        - 兒童：¥3,500
-        - 幼兒：¥1,500
-        - 長者：¥3,500
+        - 成人：¥4,600
+        - 兒童：¥3,800
+        - 幼兒：¥1,700
+        - 長者：¥3,800
     - name: 纜車、雪地電扶梯 半日券
       priceLines:
-        - 成人：¥3,500
-        - 兒童：¥3,100
-        - 幼兒：¥1,200
-        - 長者：¥3,100
+        - 成人：¥3,900
+        - 兒童：¥3,400
+        - 幼兒：¥1,400
+        - 長者：¥3,400
     - name: 纜車、雪地電扶梯 2 日券
       priceLines:
-        - 成人：¥6,800
-        - 兒童：¥6,000
-        - 幼兒：¥2,700
-        - 長者：¥6,000
+        - 成人：¥7,500
+        - 兒童：¥6,500
+        - 幼兒：¥3,000
+        - 長者：¥6,500
     - name: 纜車、雪地電扶梯回數券（5 次）
       priceLines:
-        - 全年齡共用：¥2,000
+        - 全年齡共用：¥2,300
     - name: 雪地電扶梯 1 日券
       priceLines:
-        - 成人：¥3,600
-        - 兒童、長者：¥3,000
+        - 成人：¥3,900
+        - 兒童、長者：¥3,300
         - 幼兒：適用纜車、雪地電扶梯 1 日券票價
       note: 不可搭乘纜車。
     - name: 雪地電扶梯 半日券
       priceLines:
-        - 成人：¥3,000
-        - 兒童、長者：¥2,500
+        - 成人：¥3,400
+        - 兒童、長者：¥2,800
         - 幼兒：適用纜車、雪地電扶梯半日券票價
       note: 不可搭乘纜車。
     - name: 雪地電扶梯 2 日券
       priceLines:
-        - 成人：¥5,500
-        - 兒童、長者：¥5,100
+        - 成人：¥6,900
+        - 兒童、長者：¥5,900
         - 幼兒：適用纜車、雪地電扶梯 2 日券票價
       note: 不可搭乘纜車。
 snowWeather:

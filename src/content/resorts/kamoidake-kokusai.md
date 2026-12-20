@@ -35,11 +35,39 @@ contact:
     googleMaps: https://maps.app.goo.gl/yeXpvCtsBtvanCYv6
   phone: 0125-74-5900
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/30
+  label: 2026-2027
+  operatingPeriod: 2026/12/20 預先開放，正式開放預定 12/25；結束日期待公告
   hours: 平日：9:00〜15:30 / 假日：9:00〜15:30 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31505/
+  source: https://www.kamoidake.co.jp/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.kamoidake.co.jp/
+  note: 成人為 18～64 歲，長者為 65 歲以上；未就學兒童票價請向雪場確認。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥4,000
+        - 長者：¥3,500
+        - 國中生 / 高中生：¥3,000
+        - 小學生：¥2,000
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥3,000
+        - 長者 / 國中生 / 高中生：¥2,500
+        - 小學生：¥1,500
+    - name: 1 回券
+      priceLines:
+        - 成人 / 長者：¥500
+        - 國中生 / 高中生：¥400
+        - 小學生：¥300
+    - name: 雪季券
+      priceLines:
+        - 成人：¥50,000
+        - 長者：¥45,000
+        - 國中生 / 高中生：¥35,000
+        - 小學生：¥20,000
 snowWeather:
   title: Kamoidake 國際 積雪與天氣
   provider: Weathernews

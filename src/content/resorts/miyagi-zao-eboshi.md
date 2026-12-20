@@ -33,11 +33,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/49ABvnv1KdfM9ag27
   phone: 0224-34-4001
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/12～2026/03/29
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33404/
+  label: 2026-2027
+  operatingPeriod: 2026/12/19 起預計開放石子雪道，預計營業至 2027/3/28
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://eboshi.co.jp/event/4599/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://eboshi.co.jp/winter/lift/
+  note: 長者為 65 歲以上，兒童為小、國中生；雪道部分開放期間另有特別票價。
+  plans:
+    - name: 平日 1 日券
+      priceLines:
+        - 成人：¥5,900
+        - 大學生 / 專門學校 / 高中生：¥4,900
+        - 長者：¥5,200
+        - 兒童：¥2,900
+    - name: 假日 1 日券
+      priceLines:
+        - 成人：¥6,200
+        - 大學生 / 專門學校 / 高中生：¥5,200
+        - 長者：¥5,500
+        - 兒童：¥2,900
+    - name: 部分開放期間 1 日券
+      priceLines:
+        - 成人 / 學生 / 長者：¥3,900
+        - 兒童：¥2,000
+      note: 12/19、12/20 兒童另有 ¥1,500 優惠，其他雪道開放後恢復一般票價。
   earlyBird:
     - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083

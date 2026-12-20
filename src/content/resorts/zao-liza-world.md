@@ -33,12 +33,29 @@ contact:
     googleMaps: https://maps.app.goo.gl/JgSSXnAAhMBQUbED9
   phone: 023-679-2311
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/03/29
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/11 開放，因積雪不足延期；預計營業至 2027/3/28
   hours: 平日：8:30〜16:00 / 假日：8:30〜16:30(1/11〜3/23） / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33504/
+  source: https://www.zaoliza.co.jp/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.zaoliza.co.jp/wntr/lift/
+  note: 長者為 60 歲以上；未就學兒童由家長陪同免費。U22 票含 ¥1,000 餐券。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥5,000
+        - 長者：¥4,800
+        - 22 歲以下：¥3,500
+    - name: 雪季券
+      priceLines:
+        - 成人：¥38,000
+        - 長者：¥33,000
+        - 大學生：¥25,000
+        - 國高中生：¥20,000
+        - 小學生以下：¥13,000
   earlyBird:
     - name: 【完美行 WAmazing】【WA】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15534

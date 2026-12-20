@@ -29,11 +29,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/GuwtRWWRm3GKxTav6
   phone: 0195-73-2650
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/03～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/20 開放，依積雪調整；結束日期待確認
   hours: 9:00-16:00
   note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33303/
+  source: https://www.city.hachimantai.lg.jp/uploaded/attachment/29103.pdf
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.city.hachimantai.lg.jp/soshiki/shisho-a/2021.html
+  note: 兒童為小、國中生；50 歲以上適用兒童價，未就學兒童由家長陪同免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,720
+        - 兒童 / 50 歲以上：¥2,090
+    - name: 半日券
+      priceLines:
+        - 成人：¥1,570
+        - 兒童 / 50 歲以上：¥1,150
+    - name: 10 回券
+      priceLines:
+        - 成人：¥1,670
+        - 兒童 / 50 歲以上：¥1,250
+    - name: 雪季券
+      priceLines:
+        - 成人：¥20,950
+        - 兒童 / 50 歲以上：¥10,470
 snowWeather:
   title: 八幡平市田山雪況天氣
   provider: Weathernews

@@ -25,54 +25,37 @@ contact:
     googleMaps: https://maps.app.goo.gl/btLNbMbRb91S1vGh9
   phone: 0269-82-4150
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/30 開放，結束日期待確認
   hours: 平日 8:30〜16:30；假日 同上；夜間 無
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 原訂 12/20 開放，最新公告改為 12/30；實際營業依積雪與官方公告調整。
   source: https://weathernews.jp/ski/spot/44805/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://iiyama-makinoiri.snowpark.jp/snow/information/
-  note: 小學生由監護人陪同可折抵 ¥1,000，學齡前兒童免費；票價與適用條件請以官方公告與現場資訊為準。
+  source: https://kijima.snowpark.jp/snow/information/
+  note: 成人為國中生以上，長者為 65 歲以上；家長於窗口購買 1 日券時，同家庭小學生憑親子關係證明免費，團隊練習及比賽除外。
   plans:
-    - name: 1 日券（假日）
+    - name: 1 日券
       priceLines:
         - 成人：¥5,000
         - 長者：¥4,500
-        - 小學生：¥3,000
-    - name: 下午券（假日）
+        - 小學生：¥2,500
+      note: 非日本居住的外國籍旅客適用 1 日券 ¥10,000，並不販售 4 小時券；日本居住者需出示住址證明。
+    - name: 4 小時券
       priceLines:
-        - 成人：¥3,000
-        - 長者：¥2,500
-        - 小學生：¥1,500
-      note: 使用時間為 12:30 ~ 16:30。
-    - name: 1 回券（假日）
-      priceLines:
-        - 成人：¥500
-        - 長者：¥500
-        - 小學生：¥500
-    - name: 1 日券（平日）
-      priceLines:
-        - 成人：¥4,500
-        - 長者：¥3,900
-        - 小學生：¥3,000
-    - name: 下午券（平日）
-      priceLines:
-        - 成人：¥2,500
-        - 長者：¥2,200
-        - 小學生：¥1,400
-      note: 使用時間為 12:30 ~ 16:30。
-    - name: 1 回券（平日）
+        - 成人、長者：¥3,800
+        - 小學生：¥1,900
+    - name: 1 回券
       priceLines:
         - 成人：¥500
         - 長者：¥500
         - 小學生：¥500
     - name: 季票
       priceLines:
-        - 成人：¥50,000；10/31 前早鳥價 ¥46,500
-        - 長者：¥43,000；10/31 前早鳥價 ¥40,500
-        - 小學生：¥20,000；10/31 前早鳥價 ¥18,500
+        - 成人：¥50,000
+        - 長者：¥45,000
+        - 小學生：¥25,000
       note: 使用旗門練習場者另須購買旗門季票（¥10,000）。
 snowWeather:
   title: The Kijima Snow Park雪況預報

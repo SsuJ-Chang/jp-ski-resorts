@@ -34,26 +34,26 @@ contact:
     googleMaps: https://maps.app.goo.gl/RmguKvyRDZMCEFii6
   phone: 025-782-1191
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/3/24
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/26～2027 年 3 月下旬
   hours: 平日 8:30-16:30；假日 8:30-16:30
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
   source: https://weathernews.jp/ski/spot/35461/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://chateau-shiozawa.jp/lift-rental-price/
-  note: 票價依 2025-2026 雪季官方價目表整理；實際販售、適用條件與營業狀況請以官方公告為準。長者為 60 歲以上，未就學兒童日歸使用免費但需出示身分證明。
+  note: 票價依 2026-2027 雪季官方價目表整理；長者為 60 歲以上，未就學兒童日歸使用免費但需出示身分證明。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,500
-        - 小學生：¥3,000
+        - 成人：¥4,800
+        - 小學生：¥2,500
         - 長者（60 歲以上）：¥3,000
     - name: 2 日券
       priceLines:
-        - 成人：¥7,000
-        - 小學生：¥4,000
+        - 成人：¥6,500
+        - 小學生：¥3,500
     - name: 上午券
       priceLines:
         - 成人：¥3,500
@@ -63,13 +63,13 @@ tickets:
       priceLines:
         - 成人：¥3,000
         - 小學生：¥2,000
-      note: 使用時間為 12:00 至 17:00。
+      note: 使用時間為 12:00 至 16:30。
     - name: 親子套票
       priceLines:
-        - 成人與小學生親子 2 人：¥6,000
+        - 成人與小學生以下親子 2 人：¥6,500
     - name: 單次券
       priceLines:
-        - 成人、兒童：¥600
+        - 成人、兒童：¥700
 snowWeather:
   title: Chateau 鹽澤雪況預報
   provider: Weathernews

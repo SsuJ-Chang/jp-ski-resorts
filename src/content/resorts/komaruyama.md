@@ -37,11 +37,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/hnwm2HJmxXnvg6v49
   phone: 0269-33-6621
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12 中旬～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 預定 2026 年 12 月下旬～2027/3/28
   hours: 8:00〜17:00
   nightSkiingHours: 17:00〜20:00（19:45 最終搭乘）
-  note: 營業期間參考 tenki.jp；纜車營業時間與夜滑可能依日期、天候與場內狀況調整，出發前請以官方公告確認。
+  note: 開放日尚未確定，營業期間與夜滑可能依積雪、天候調整，出發前請以官方公告確認。
   source: https://tenki.jp/season/ski/3/23/15185/
 trailMaps:
 - label: 小丸山雪道地圖
@@ -53,7 +53,7 @@ tickets:
   season: 2025-2026
   currency: JPY
   source: https://www.komaruyama.jp/komaruyama/#page-rental
-  note: 票價依官方「リフト料金」整理；兒童為 6 歲〜小學生，Senior 為 60 歲以上且需出示證明。纜車券於北志賀 Grand Hotel 纜車券售票處販售。
+  note: 官網目前列出下列票價但未標示雪季，2026-2027 適用與否尚待確認；兒童為 6 歲至小學生，長者為 60 歲以上。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0851tk.htm

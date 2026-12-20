@@ -38,11 +38,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/ZLBbHjcQ21WGhhJq8
   phone: 0255-87-2125
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/4/5
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/12～2027/3/31；開放延期，日期未定
   hours: 8:30-16:30
   nightSkiingHours: 16:30-21:00
-  note: 夜滑與開放區域會依日期、積雪與天候調整，出發前請以官方公告為準。
+  note: 原定 12/12 開放與 12/19 試營運均因積雪不足延期；實際開放日待公告。
   source: https://akakura-ski.com/
 trailMaps:
 - label: 赤倉溫泉雪道圖
@@ -51,10 +51,10 @@ trailMaps:
   url: https://akakura-ski.com/img/2026/top/gelande_map_L.jpg
   sourceLabel: Akakura Onsen Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://akakura-ski.com/
-  note: 主要票種依官方 2025-2026 票價表整理；兒童（學齡前）免費，票價與販售條件請以官方頁面為準。
+  note: 主要票種依官方 2026-2027 票價表整理；未就學兒童免費，長者為 60 歲以上。
   earlyBird:
     - name: 【完美行 WAmazing】【11月早鳥優惠】纜車1日券
       url: https://tw.wamazing.com/snow/items/15457

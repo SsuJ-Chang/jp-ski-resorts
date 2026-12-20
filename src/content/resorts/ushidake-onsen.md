@@ -30,23 +30,28 @@ contact:
     googleMaps: https://maps.app.goo.gl/ztdoz1suD3atQrje7
   phone: 076-457-2044
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/20～3/15
+  label: 2026-2027
+  operatingPeriod: 2026/12/26～2027/3/7 預定
   hours: 8:30-16:30
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35501/
+  note: 積雪不足，預定開幕日能否營業仍待官方公告。
+  source: https://ushidake.com/ski/eigyou/
   nightSkiingHours: 16:30-21:00
 tickets:
-  season: 2025-2026
+  season: 官方公布票價（雪季未標示）
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35501/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  source: https://ushidake.com/ski/liftprice/
+  note: 官方價目表未標示適用雪季，出發前請確認；兒童為小學生及國中生，長者為 60 歲以上。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥3,660
-        - 兒童：¥2,620
-        - 長者：¥3,140
+        - 成人：¥4,000
+        - 兒童：¥2,400
+        - 長者：¥3,500
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥3,000
+        - 兒童：¥2,000
+        - 長者：¥2,500
 snowWeather:
   title: 牛岳溫泉雪況天氣
   provider: Weathernews

@@ -37,11 +37,39 @@ contact:
     googleMaps: https://maps.app.goo.gl/wrjKc3igWxmgT2fJ7
   phone: 01636-2-1876
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/04～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 預計 2026 年 12 月下旬至 2027 年 3 月下旬，詳細日期待確認
   hours: 平日：9:30〜16:00 / 假日：9:30〜16:00 / 夜滑：17:00〜20:30(週二・週四・週六)
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/31102/
+tickets:
+  season: 未標示
+  currency: JPY
+  source: https://www.emsc.npo-emsc.net/facility/mikasayama
+  note: 官網現有票價未註明適用雪季，2026-2027 票價仍待確認；幼兒免費且搭乘纜車須由家長陪同。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人 / 高中生：¥1,630
+        - 小學生 / 國中生：¥810
+    - name: 夜滑券
+      priceLines:
+        - 成人 / 高中生：¥750
+        - 小學生 / 國中生：¥530
+    - name: 11 回券
+      priceLines:
+        - 成人 / 高中生：¥1,100
+        - 小學生 / 國中生：¥530
+    - name: 1 回券
+      priceLines:
+        - 成人 / 高中生：¥110
+        - 小學生 / 國中生：¥70
+    - name: 日間雪季券
+      priceLines:
+        - 成人：¥11,000
+        - 高中生：¥9,900
+        - 國中生：¥7,700
+        - 小學生：¥5,500
 snowWeather:
   title: 枝幸町三笠山 積雪與天氣
   provider: Weathernews

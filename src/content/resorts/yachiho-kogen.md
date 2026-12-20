@@ -33,13 +33,13 @@ contact:
     googleMaps: https://maps.app.goo.gl/Gd3tdBWh4L11Cbbz6
   phone: 0267-88-3866
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/11/30～2026/4/5
+  label: 2026-2027
+  operatingPeriod: 2026/11/27 部分開放～2027/4/4 預定；4 月可視雪況延長週末營業
   hours: 平日 8:45〜16:15；週末及國定假日 8:30〜16:30
-  note: 營業期間、營業時間與開放雪道可能依積雪、天候與活動調整，出發前請以官方公告確認。
+  note: 開幕後曾因雪況暫停，官方 12/19 公告 12/20 再開；雪道與纜車依現況調整。
   source: https://surfsnow.jp/guide/htm/r0840s.htm
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://yachiho-kogen.com/ski/charge.html
   note: 票價依官方頁整理；成人為 18〜49 歲，高中生 / Middle 為高中生與 50 歲以上，兒童為國中生以下，幼兒為學齡前兒童。年末年始 12/29〜1/3 適用週末及國定假日料金。
@@ -79,9 +79,9 @@ tickets:
         - 兒童追加 1 名：¥2,000
     - name: 季票
       priceLines:
-        - 成人：¥48,000
-        - 高中生 / Middle：¥43,000
-        - 兒童：¥38,000
+        - 成人：¥50,000
+        - 高中生 / Middle：¥45,000
+        - 兒童：¥35,000
       note: 特早割期間可各年齡區分折 ¥10,000，早割期間可各年齡區分折 ¥5,000；詳情請以官方申請書與公告為準。
 snowWeather:
   title: 八千穗高原雪況預報

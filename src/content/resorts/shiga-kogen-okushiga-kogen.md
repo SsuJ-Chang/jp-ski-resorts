@@ -38,10 +38,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/HTDdvtnoDHrZhRLE6
   phone: 0269-34-2225
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/5/3
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/12～2027/5/5；開放延期，日期未定
   hours: 平日 8:30-16:00；週末與國定假日 8:00-16:00
-  note: 積雪量、天候與營運安排可能調整，請以官方公告為準。
+  note: 原定 12/12 開放因降雪與安全狀況延期，開放日待公告。
   source: https://okushigakogenresort.com/winter/ski/
 trailMaps:
 - label: 奧志賀高原雪場圖
@@ -50,7 +50,7 @@ trailMaps:
   url: https://okushigakogenresort.com/assets/document/okushiga_map_comp.pdf
   sourceLabel: Okushiga Kogen Resort
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://okushigakogenresort.com/winter/ski/
   note: 奧志賀高原區域限定主要票種摘要；另有早朝券、單次券與 gondola 票，完整規則請以官方頁面為準。
@@ -109,44 +109,44 @@ tickets:
   plans:
     - name: 初滑、春季 1 日券
       priceLines:
-        - 成人：¥6,000
-        - 國高中生：¥5,100
-        - 長者：¥5,500
-        - 兒童：¥3,000
-      note: 適用 2025/12/13-12/19、2026/4/1-5/3。
+        - 成人：¥6,200
+        - 國高中生：¥4,900
+        - 長者：¥5,700
+        - 兒童：¥2,900
+      note: 適用開放至 12/18、2027/4/1～5/5。
     - name: 初滑、春季 4 小時券
       priceLines:
-        - 成人：¥5,200
+        - 成人：¥5,400
         - 國高中生：¥4,500
-        - 長者：¥4,800
+        - 長者：¥5,000
         - 兒童：¥2,600
-      note: 適用 2025/12/13-12/19、2026/4/1-5/3。
+      note: 適用開放至 12/18、2027/4/1～5/5。
     - name: 旺季 1 日券
       priceLines:
-        - 成人：¥6,700
+        - 成人：¥7,000
         - 國高中生：¥5,400
-        - 長者：¥5,800
+        - 長者：¥6,100
         - 兒童：¥3,300
-      note: 適用 2025/12/20-2026/3/31。
+      note: 適用 2026/12/19～2027/3/31。
     - name: 旺季 4 小時券
       priceLines:
-        - 成人：¥5,800
+        - 成人：¥6,100
         - 國高中生：¥4,700
-        - 長者：¥5,000
+        - 長者：¥5,300
         - 兒童：¥2,900
-      note: 適用 2025/12/20-2026/3/31。
+      note: 適用 2026/12/19～2027/3/31。
     - name: 早朝券（6:30-8:00）
       priceLines:
-        - 成人／國高中生／長者：¥2,500
+        - 成人／國高中生／長者：¥2,800
         - 兒童：¥1,200
-      note: 僅適用 2026/4/1-5/3 的週末與國定假日。
+      note: 僅適用 2027/4/3 起的週末與國定假日。
     - name: 單次券／點數券
       priceLines:
         - 第 1 纜車：成人 ¥600／兒童 ¥300（3 點）
         - 第 2 纜車：成人 ¥1,200／兒童 ¥600（6 點）
         - 第 3、4 纜車：成人 ¥400／兒童 ¥200（2 點）
-        - Gondola 單程：成人 ¥2,000／兒童 ¥1,000（9 點）
-        - Gondola 往返：成人 ¥3,600／兒童 ¥1,800（18 點）
+        - Gondola 單程：成人 ¥1,800／兒童 ¥900（9 點）
+        - Gondola 往返：成人 ¥2,500／兒童 ¥1,400（18 點）
     - name: Mt.3 Pass 三雪場共通季票（燒額山／奧志賀／斑尾全山）
       priceLines:
         - 早割（2026/10/1～11/30）：成人 ¥85,000

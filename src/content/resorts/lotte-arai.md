@@ -36,18 +36,18 @@ contact:
     googleMaps: https://maps.app.goo.gl/iNta2t4Sk8QRWhFJ8
   phone: 0255-75-1100
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/14～2026/5/12
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/12～2027/5/9；開放延期，日期未定
   hours: 8:30-16:00
   nightSkiingHours: 16:30-20:00
-  note: 公開資料顯示有夜滑時段；實際營業日期、區域與夜滑開放日請以官方公告為準。
+  note: 原定 12/12 開放因積雪不足延期，實際開放日待公告。
   source: https://www.lottehotel.com/arai-resort/en/snow/ski-lift/economy-class
 trailMaps: []
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.lottehotel.com/arai-resort/en/snow/ski-lift/economy-class
-  note: 票價依 LOTTE ARAI RESORT 官方經濟艙票價頁整理；旺季頁面標示 2025/12/13–2026/3/22。19–49 歲為成人、50 歲以上為長者、7–18 歲為兒童，6 歲以下可於售票中心領取免費票；票種與營運期間可能依公告調整。
+  note: 票價依官方經濟型旺季票價整理；19–49 歲為成人、50 歲以上為長者、7–18 歲為兒童，6 歲以下可於售票中心領取免費票。
   earlyBird:
     - name: 【完美行 WAmazing】【早鳥優惠／經濟型】纜車1日券・雙板滑雪租借套組
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15364
@@ -73,26 +73,26 @@ tickets:
   plans:
     - name: 山麓區域券
       priceLines:
-        - 成人（19–49 歲）：¥4,500
-        - 長者（50 歲以上）：¥4,000
-        - 兒童（7–18 歲）：¥3,500
+        - 成人（19–49 歲）：¥5,500
+        - 長者（50 歲以上）：¥5,000
+        - 兒童（7–18 歲）：¥4,500
       note: 僅適用山麓第 1、2 纜車。
     - name: 1 日券
       priceLines:
-        - 成人（19–49 歲）：¥7,500
-        - 長者（50 歲以上）：¥7,000
-        - 兒童（7–18 歲）：¥5,000
+        - 成人（19–49 歲）：¥7,777
+        - 長者（50 歲以上）：¥7,300
+        - 兒童（7–18 歲）：¥5,555
     - name: 下午券
       priceLines:
-        - 成人（19–49 歲）：¥6,300
-        - 長者（50 歲以上）：¥5,800
-        - 兒童（7–18 歲）：¥4,500
+        - 成人（19–49 歲）：¥6,800
+        - 長者（50 歲以上）：¥6,300
+        - 兒童（7–18 歲）：¥5,000
       note: 11:00 起可使用。
     - name: 2 日券
       priceLines:
-        - 成人（19–49 歲）：¥14,500
-        - 長者（50 歲以上）：¥13,500
-        - 兒童（7–18 歲）：¥9,500
+        - 成人（19–49 歲）：¥15,000
+        - 長者（50 歲以上）：¥14,000
+        - 兒童（7–18 歲）：¥10,000
 snowWeather:
   title: 樂天新井雪況天氣
   provider: Weathernews

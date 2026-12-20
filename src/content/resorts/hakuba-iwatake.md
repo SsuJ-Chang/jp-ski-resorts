@@ -44,10 +44,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/fM7LETmWj14n9Mz59
   phone: 0261-72-2474
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 2026/12/18～預定 2027/3/28；滑雪開放日待公告
   hours: 依每日纜車運行公告；官方票價頁未固定列出冬季纜車時段
-  note: 官方票價頁目前仍標示 2025-2026 冬季營業期間為 2025/12/19-2026/3/29；課程與纜車狀態頁的時間會隨季節、雪況與天候調整，下一季票價尚未在該頁公布。
+  note: 12/18 起先開放觀光，雪道因積雪不足暫無法滑行；滑雪開放日依官方公告。
   source: https://iwatake-mountain-resort.com/winter/rates
 trailMaps:
 - label: 白馬岩岳雪場圖
@@ -56,10 +56,10 @@ trailMaps:
   url: https://www.hakubavalley.com/cms/wp-content/uploads/2026/01/25-26_IWATAKE_JA.pdf
   sourceLabel: Hakuba Iwatake Snow Field
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://iwatake-mountain-resort.com/winter/rates
-  note: 官方頁目前列出 2025-2026 冬季票價；購買 IC 票另收 ¥1,000 保證金，歸還票卡後退款。兒童為小學生，熟齡為 60 歲以上、高齡熟齡為 70 歲以上，優惠票需出示證明。
+  note: 購買 IC 票另收 ¥1,000 保證金，符合條件時退卡退款。兒童為小學生，長者為 60 歲以上，優惠票需出示證明。
   earlyBird:
     - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
@@ -79,56 +79,53 @@ tickets:
   plans:
     - name: 岩岳 1 日券
       priceLines:
-        - 成人：¥7,000
+        - 成人：¥7,500
         - 兒童：¥4,300
-        - 熟齡：¥6,600
-        - 高齡熟齡：¥5,900
-        - 身心障礙成人：¥4,900
+        - 長者：¥7,100
+        - 身心障礙成人：¥5,400
         - 身心障礙兒童：¥2,800
     - name: 岩岳 1 日券（線上事前購入 / 加值）
       priceLines:
-        - 成人：¥6,300
+        - 成人：¥6,800
         - 兒童：¥3,900
     - name: 岩岳半日券
       priceLines:
-        - 成人：¥6,500
+        - 成人：¥7,000
         - 兒童：¥3,700
-        - 熟齡：¥6,000
-        - 高齡熟齡：¥5,300
-        - 身心障礙：¥4,200
+        - 長者：¥6,500
+        - 身心障礙：¥4,300
       note: AM 券為營業開始至 13:00；PM 券為 12:00 至營業結束。
     - name: 岩岳 2 日券
       priceLines:
-        - 成人：¥12,200
+        - 成人：¥13,200
         - 兒童：¥7,300
-        - 熟齡：¥11,100
-        - 高齡熟齡：¥9,900
-        - 身心障礙成人：¥8,200
+        - 長者：¥12,100
+        - 身心障礙成人：¥9,200
         - 身心障礙兒童：¥5,000
       note: 需連續 2 日使用。
     - name: 岩岳 2 日券（線上事前購入 / 加值）
       priceLines:
-        - 成人：¥11,300
+        - 成人：¥12,300
         - 兒童：¥6,800
       note: 需連續 2 日使用，線上購買或加值價格。
     - name: 季初 / 春滑 1 日券
       priceLines:
-        - 成人、熟齡：¥5,300
-        - 兒童：¥2,700
-      note: 季初期間 2025/12/19-12/26；春滑期間 2026/3/16-3/29。
+        - 成人、長者：¥5,500
+        - 兒童：¥2,800
+      note: 季初 2026/12/18～12/25，限雪場滑行開放日起適用；春滑 2027/3/15～3/28。
     - name: 滑雪兒童日 1 日券
       priceLines:
         - 兒童：¥0
-      note: 2025/12-2026/3 的第 3 個星期日適用；當季公告日期為 12/21、1/18、2/15、3/15。
+      note: 2026/12-2027/3 的第 3 個星期日適用；日期為 12/20、1/17、2/21、3/21。
     - name: Snowboard 初學者支援方案
       priceLines:
-        - 成人：¥17,300
-        - 兒童：¥14,700
+        - 成人：¥18,500
+        - 兒童：¥15,000
       note: 包含 1 日纜車券、滑雪板與雪靴租借，以及 2 小時初學者課程。
     - name: 觀光用 Gondola 往返券
       priceLines:
-        - 成人：¥2,900
-        - 兒童：¥1,600
+        - 成人：¥3,300
+        - 兒童：¥1,700
         - 寵物：¥800
       note: 僅供不滑雪的觀光客使用，包含 Gondola 往返與 5 線 South 搭乘；寵物僅可搭乘 Gondola。
 snowWeather:

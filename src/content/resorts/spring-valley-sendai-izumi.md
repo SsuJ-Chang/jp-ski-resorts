@@ -37,12 +37,38 @@ contact:
     googleMaps: https://maps.app.goo.gl/Qm6HUCSLJnL41KpX8
   phone: 022-379-3755
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/17～2026/04/01
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/17 開放，因積雪不足延期；結束日期待確認
   hours: 平日：9:00〜17:00 / 假日：9:00〜17:00 / 夜滑：17:00〜22:00※週五、週六は〜23時00分
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33410/
+  source: https://www.springvalley.co.jp/winter
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.springvalley.co.jp/winter/hours_fare/lift-fare
+  note: 以下為一般季當日窗口價格；成人為國中生以上，兒童為小學生，長者為 60 歲以上。未就學兒童 1 日券 ¥1,000。
+  plans:
+    - name: 8 小時券
+      priceLines:
+        - 成人：¥6,000
+        - 長者：¥5,600
+        - 兒童：¥4,500
+    - name: 6 小時券
+      priceLines:
+        - 成人：¥5,700
+        - 長者：¥5,300
+        - 中高中生：¥4,400
+        - 兒童：¥4,300
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥5,400
+        - 長者：¥5,000
+        - 兒童：¥4,000
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥3,900
+        - 長者：¥3,500
+        - 兒童：¥3,000
   earlyBird:
     - name: 【完美行 WAmazing】纜車8小時券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17153

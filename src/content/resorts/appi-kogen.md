@@ -37,10 +37,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/sgdnS3wCt6hqxUqz8
   phone: 0570-029-511
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/05～2026/05/02
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33301/
+  label: 2026-2027
+  operatingPeriod: 2026/12/12 開放，預計最長營業至 2027/5/5
+  note: 實際營業日期與範圍請以官方最新公告為準。
+  source: https://www.appi.co.jp/news/operations-of-appi-resort-from-12-dec-2026/
 trailMaps:
 - label: 安比高原雪道圖
   language: 日英文
@@ -48,10 +48,10 @@ trailMaps:
   url: https://www.appi.co.jp/snow-mountain-resort/assets/pdf/skiablearea2024-25.pdf
   sourceLabel: Hakuba Goryu Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://www.appi.co.jp/snow-mountain-resort/offseason/ticket/
-  note: 主要票種摘要；頁面標示金額皆含 ¥500 IC 卡保証金，退卡可退回。兒童為 12 歲以下免費。
+  source: https://www.appi.co.jp/snow-mountain-resort/ticket/
+  note: 以下價格含 ¥500 IC 卡保證金；東北居民 12 歲以下由家長陪同免費，其他地區每位成人可免費帶 1 名 12 歲以下兒童，第二名起一般季每人 ¥3,500。
   earlyBird:
     - name: 【完美行 WAmazing】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16695
@@ -65,35 +65,24 @@ tickets:
   plans:
     - name: Blue Pass 1 日券（一般旺季）
       priceLines:
-        - 成人：窗口 ¥9,500
-        - 成人：線上 ¥9,000
-        - 兒童：免費
-      note: 適用 2025/12/20 ~ 2026/03/22，可搭乘一般纜車與 Gondola。
-    - name: Blue Pass 1 日券（雪季初期 / 春雪期）
+        - 成人：¥9,500
+      note: 適用 2026/12/19～2027/3/28，可搭乘一般纜車與 Gondola。
+    - name: Blue Pass 1 日券（雪季初期）
       priceLines:
-        - 成人：窗口 ¥4,500
-        - 成人：線上 ¥4,500
-        - 兒童：免費
-      note: 雪季初期 2025/12/06 ~ 12/19、春雪期 2026/03/23 ~ 05/06；線上預購價同為 ¥4,500。
+        - 成人：¥4,900
+      note: 適用 2026/12/12～12/18；春季價格另待官方公告。
     - name: Blue Pass 夜滑券
       priceLines:
         - 成人：¥4,000
-        - 兒童：免費
-      note: 16:00 ~ 20:00，限週六與假日前夕。
+      note: 夜滑日及購票條件請確認官網。
     - name: Gold Pass 1 日券
       priceLines:
-        - 成人：窗口 ¥14,500
-        - 成人：線上 ¥14,000
-      note: 含 Blue Pass 1 日券與指定纜車快速通道；12 歲以下若需使用快速通道也需購買。
+        - 成人：¥14,500
+      note: 含指定纜車優先通道與山頂休息室。
     - name: Black Pass 1 日券
       priceLines:
-        - 成人：窗口 ¥33,500
-        - 成人：線上 ¥33,000
+        - 成人：¥33,500
       note: 每日限量 30 張，含快速通道、Black Pass Lounge、餐廳優先通道、西森山 Snow Cat 無限次與 Fast Track 優先入山。
-    - name: 西森山 Snow Cat 單次
-      priceLines:
-        - 成人：¥5,000
-      note: 西森山區域需另購；Black Pass 可無限次搭乘。
 snowWeather:
   title: 安比高原雪況天氣
   provider: Weathernews

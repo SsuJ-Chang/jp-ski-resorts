@@ -31,17 +31,17 @@ contact:
     googleMaps: https://maps.app.goo.gl/Tujez3jUmnRs4r7G6
   phone: 0266-68-2120
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/3/31
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開幕，因積雪不足延期；2027/3/31 結束預定
   hours: 平日 8:30〜16:45；假日 8:30〜16:45；夜間 17:30〜21:30
   nightSkiingHours: 17:30〜21:30
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/34833/
+  source: https://royalhill.co.jp/gelande/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/34833/
-  note: 票價為 2025-2026 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  source: https://royalhill.co.jp/
+  note: 兒童為小學生以下；中學生以上購買指定票券，每人可搭配最多 2 張免費兒童券，須購票時提出。
   earlyBird:
     - name: 【完美行 WAmazing】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15569
@@ -53,12 +53,12 @@ tickets:
     - name: 1 日券
       priceLines:
         - 成人：¥6,000
-        - 兒童：¥1,200
+        - 兒童：¥1,300
         - 長者：¥4,800
     - name: 1day passport(8:30〜夜間終了止）
       priceLines:
         - 成人：¥7,500
-        - 兒童：¥1,300
+        - 兒童：¥1,500
         - 長者：¥6,000
     - name: 5 小時券
       priceLines:

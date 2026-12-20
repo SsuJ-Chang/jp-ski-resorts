@@ -37,11 +37,30 @@ contact:
     googleMaps: https://maps.app.goo.gl/GELzMkqntcKUoaRYA
   phone: 0224-87-2610
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/04/05
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/15～2027/4/4，依雪況調整
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33405/
+  source: https://www.zao-sumikawa.jp/slope-charge/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.zao-sumikawa.jp/cms/wp-content/uploads/2026/07/20260714_hayawari-2.pdf
+  note: O30 為 30 歲以上，U29 為 13～29 歲，U12 為 6～12 歲小學生；未就學兒童免費但須領票。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - O30：¥4,500
+        - U29：¥3,800
+        - U12：¥2,800
+    - name: 下午券
+      priceLines:
+        - O30：¥4,000
+        - U29：¥3,300
+        - U12：¥2,300
+    - name: 3 回券
+      priceLines:
+        - 全年齡：¥2,200
 snowWeather:
   title: 宮城藏王澄川雪樂園積雪與天氣
   provider: Weathernews

@@ -34,11 +34,34 @@ contact:
     googleMaps: https://maps.app.goo.gl/ZJMnyzU9cGGkM6mGA
   phone: 0184-56-2182
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/02～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/18 開放，因積雪不足延期；預計營業至 2027/3/22
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：17:30〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33206/
+  source: https://ski.city.yurihonjo.lg.jp/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://ski.city.yurihonjo.lg.jp/
+  note: 兒童為國中生以下，長者為 60 歲以上。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,200
+        - 長者：¥2,400
+        - 兒童：¥1,600
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,500
+        - 兒童：¥1,300
+    - name: 2 小時券
+      priceLines:
+        - 成人：¥2,300
+        - 兒童：¥1,200
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥2,300
+        - 兒童：¥1,200
 snowWeather:
   title: 鳥海高原矢島 積雪與天氣
   provider: Weathernews

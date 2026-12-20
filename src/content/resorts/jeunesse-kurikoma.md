@@ -39,11 +39,32 @@ contact:
     googleMaps: https://maps.app.goo.gl/5qZzx4nL1AhugBGS6
   phone: 0182-47-3101
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/15
+  label: 2026-2027
+  operatingPeriod: 官網目前列 2026/12/26～2027/3/7；實際開放依雪況調整
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33209/
+  source: https://www.jeunesse-ski.com/index.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.jeunesse-ski.com/05_annai/index.html
+  note: 成人為國中生以上，兒童為小學生；未就學兒童穿著滑雪板時免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥4,400
+        - 兒童：¥2,000
+    - name: 半日券
+      priceLines:
+        - 成人：¥4,000
+    - name: 1 回券
+      priceLines:
+        - 成人：¥700
+        - 兒童：¥450
+    - name: 雪季券
+      priceLines:
+        - 成人：¥44,000
+        - 兒童：¥30,000
 snowWeather:
   title: Jeunesse 栗駒 積雪與天氣
   provider: Weathernews

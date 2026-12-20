@@ -31,11 +31,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/VpQWmDuP6X23RiDbA
   phone: 0137-64-3036
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/07～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/7，1/1 休業
   hours: 平日：2月末止10:00〜21:00 ３月17:00〜21:00 / 假日：９:00〜20:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/32304/
+  source: https://www.town.yakumo.lg.jp/soshiki/taiiku/y-ski-enki2026.html
 snowWeather:
   title: 八雲町營 積雪與天氣
   provider: Weathernews

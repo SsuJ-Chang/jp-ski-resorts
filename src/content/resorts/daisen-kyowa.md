@@ -32,11 +32,32 @@ contact:
     googleMaps: https://maps.app.goo.gl/PRim99fuRQpKq5gc9
   phone: 018-893-2050
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/03～2026/03/01
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/2/28；本季不提供夜滑
   hours: 平日：9:00〜16:00(週一至週五) / 假日：9:00〜16:00(週末及國定假日)
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33203/
+  source: https://www.kyowasnow.net/ski/rift.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.kyowasnow.net/ski/rift.html
+  note: 成人為國中生以上，兒童為小學生，長者為 60 歲以上；未就學兒童免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,800
+        - 長者：¥2,800
+        - 兒童：¥1,800
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥3,200
+        - 長者：¥2,500
+        - 兒童：¥1,600
+    - name: 11 回券
+      priceLines:
+        - 成人：¥3,500
+        - 長者：¥2,500
+        - 兒童：¥1,500
 snowWeather:
   title: 協和積雪與天氣
   provider: Weathernews

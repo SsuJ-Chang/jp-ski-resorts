@@ -35,10 +35,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/k8ZH7xyJnRCe4YTE7
   phone: 0287-32-4580
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/11/22～2026/04/23
+  label: 2026-2027
+  operatingPeriod: 2026/11/28～預定 2027/5/5
   hours: 平日：8:30〜16:00 假日：8:00〜16:00
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  note: 曾暫停營業，12/18 起恢復；實際開放及結束日期請以官方公告為準。
   source: https://www.hunter.co.jp/winter/ticket/#liftTicket
 trailMaps:
 - label: Hunter Mountain 鹽原 官方雪道資訊
@@ -47,10 +47,10 @@ trailMaps:
   url: https://www.hunter.co.jp/winter/course/
   sourceLabel: Hunter Mountain Shiobara Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.hunter.co.jp/winter/ticket/#liftTicket
-  note: 2025-2026 票價依特定日、假日與平日區分；未就學兒童免費，兒童為小學生，長者優惠需年滿 60 歲並出示證件。回數券可多人共用，單點券依纜車種類扣點。
+  note: 2026-2027 窗口票價依特定日、假日與平日區分；小學生平日免費，未就學兒童免費，長者優惠需年滿 60 歲並出示證件。
   earlyBird:
     - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
@@ -64,24 +64,24 @@ tickets:
   plans:
     - name: 1 日券（特定日）
       priceLines:
-        - 大人 ¥6,800 / 兒童 ¥5,800 / 長者 ¥6,300
+        - 大人 ¥7,500 / 兒童 ¥6,000 / 長者 ¥6,500
     - name: 1 日券（假日）
       priceLines:
         - 大人 ¥6,500 / 兒童 ¥5,500 / 長者 ¥6,000
     - name: 1 日券（平日）
       priceLines:
-        - 大人 ¥5,800 / 兒童 ¥4,800 / 長者 ¥5,300
+        - 大人 ¥6,000 / 兒童免費 / 長者 ¥5,500
     - name: 4 小時券（特定日／假日／平日）
       priceLines:
-        - 大人 ¥6,500 / ¥6,200 / ¥5,500
-        - 兒童 ¥5,500 / ¥5,200 / ¥4,500
-        - 長者 ¥6,000 / ¥5,700 / ¥5,000
+        - 大人 ¥6,700 / ¥6,200 / ¥5,700
+        - 兒童 ¥5,700 / ¥5,200 / 免費
+        - 長者 ¥6,200 / ¥5,700 / ¥5,200
     - name: 10 點回數券
       priceLines:
-        - ¥5,500（可多人共用）
+        - ¥6,000（可多人共用）
     - name: 1 點券
       priceLines:
-        - 共通 ¥600
+        - 共通 ¥700
 snowWeather:
   title: Hunter Mountain 鹽原雪況天氣
   provider: Weathernews

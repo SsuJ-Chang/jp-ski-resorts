@@ -35,10 +35,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/xyR73d7sYSCJMDsz9
   phone: 0278-58-2133
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/25～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/25～2027/3/22
   hours: 平日 8:30-16:00；週末及國定假日 8:00-16:00
-  note: 官方 2026/3/23 公告 2025-2026 雪季已於 2026/3/22 結束；營業期間與時間可能依天候、積雪與雪道狀況調整。
+  note: 營業期間可能依天候、積雪與雪道狀況調整。
   source: https://k-hotaka.jp/ogna/
 trailMaps:
 - label: Ogna 武尊 官方雪場・雪道頁
@@ -47,7 +47,7 @@ trailMaps:
   url: https://k-hotaka.jp/ogna/slope-guide/
   sourceLabel: Ogna Hotaka Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://k-hotaka.jp/ogna/price/
   note: 票價依官方料金案内頁整理，成人為一般成人，兒童為小學生，長者為 60 歲以上且需證件。纜車券不退費、不取消、不重發；部分券種可能另收 ¥500 保證金，退還 key ticket 時返還。學齡前兒童纜車 1 日券免費但可能需保證金，Snow Escalator 仍需付費。
@@ -67,33 +67,33 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
+        - 成人：¥5,900
+        - 兒童：¥4,700
+        - 長者：¥5,300
+    - name: 平日優惠 1 日券
+      priceLines:
         - 成人：¥5,600
         - 兒童：¥4,400
         - 長者：¥5,000
-    - name: 平日優惠 1 日券
-      priceLines:
-        - 成人：¥5,300
-        - 兒童：¥4,100
-        - 長者：¥4,700
-      note: 12/29-1/2 不適用。
+      note: 12/29-1/1 不適用。
     - name: 5 小時券
       priceLines:
-        - 成人：¥5,100
-        - 兒童：¥3,900
-        - 長者：¥4,600
+        - 成人：¥5,400
+        - 兒童：¥4,200
+        - 長者：¥4,900
       note: 時間券以 1 小時為單位使用，僅限 Ogna 武尊使用，不能跨雪季使用。
     - name: 10 小時券
       priceLines:
-        - 成人：¥10,000
+        - 成人：¥10,500
       note: 時間券以 1 小時為單位使用，僅限 Ogna 武尊使用，不能跨雪季使用。
     - name: 20 小時券
       priceLines:
-        - 成人：¥19,600
+        - 成人：¥20,000
       note: 時間券以 1 小時為單位使用，僅限 Ogna 武尊使用，不能跨雪季使用。
     - name: 4 回券
       priceLines:
-        - 成人：¥2,500
-        - 兒童：¥2,000
+        - 成人：¥2,800
+        - 兒童：¥2,300
       note: 回數券為 4 回一組，剩餘次數可於同雪季內使用，不能跨雪季使用。
     - name: Snow Escalator 券
       priceLines:

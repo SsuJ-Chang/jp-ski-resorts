@@ -37,8 +37,8 @@ contact:
     googleMaps: https://maps.app.goo.gl/dTp8CChjDNShfeSY7
   phone: 0575-73-2311
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/26～2026/3/22，實際依積雪與官方公告調整
+  label: 2026-2027
+  operatingPeriod: 2026/12/23～2027/3/22 預定，實際依積雪與官方公告調整
   hours: 平日 8:30-16:30；週末、國定假日及年末年始 8:00-16:30
   source: https://www.hiruganokogen.com/price/
 trailMaps:
@@ -48,7 +48,7 @@ trailMaps:
   url: https://www.hiruganokogen.com/about/#course
   sourceLabel: Hirugano Kogen Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.takasumountains.com/lift/
   note: 票價包含入場費；IC 卡押金另收 ¥500，退卡時退回。兒童票適用 4 歲至小學生。
@@ -88,27 +88,27 @@ tickets:
         - ¥7,000
     - name: 入場券
       priceLines:
-        - 2 歲以上：¥1,000
+        - 4 歲以上：¥1,000
       note: 可使用雪遊廣場「ひるがもキッズランド」。
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 1 日券
       priceLines:
-        - 成人 / ¥6,500
+        - 成人 / ¥6,900
         - 兒童（小學生以下） / ¥3,800
-        - 銀髮族（60 歲以上） / ¥5,500
+        - 銀髮族（60 歲以上） / ¥5,900
         - 中高生（13～18 歲） / ¥4,500
       note: 僅限通過閘門當日有效，可在高鷲滑雪公園、Dynaland、鷲岳、White Pia 高鷲與蛭野高原購買；郡上ヴァカンス村可使用但不販售。需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用，Dynaland 與鷲岳需另購夜滑券。
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 2 日券
       priceLines:
-        - 成人 / ¥11,800
+        - 成人 / ¥12,600
         - 兒童（小學生以下） / ¥6,900
-        - 銀髮族（60 歲以上） / ¥10,500
+        - 銀髮族（60 歲以上） / ¥11,300
         - 中高生（13～18 歲） / ¥8,500
       note: 整個雪季有效，可跨日使用；適用 6 個高鷲地區雪場。需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用，Dynaland 與鷲岳需另購夜滑券。
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 3 日券
       priceLines:
-        - 成人 / ¥17,100
+        - 成人 / ¥18,300
         - 兒童（小學生以下） / ¥10,000
-        - 銀髮族（60 歲以上） / ¥15,500
+        - 銀髮族（60 歲以上） / ¥16,700
         - 中高生（13～18 歲） / ¥12,800
       note: 整個雪季有效，可跨日使用；適用 6 個高鷲地區雪場。需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用，Dynaland 與鷲岳需另購夜滑券。
 snowWeather:

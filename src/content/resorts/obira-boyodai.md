@@ -33,11 +33,45 @@ contact:
     googleMaps: https://maps.app.goo.gl/VD6sEoRLntiRLXMC6
   phone: 0164-56-2244
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/24～2026/02/28
+  label: 2026-2027
+  operatingPeriod: 開放日待官方公告，預計營業至 2027/3/7
   hours: 平日：9:00〜17:00 / 假日：9:00〜17:00 / 夜滑：1/6〜 17:00〜20:45(週六、週日、國定假日除外)
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31309/
+  source: https://www.town.obira.hokkaido.jp/kanko/detail/00001389.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.town.obira.hokkaido.jp/kanko/detail/00001389.html
+  note: 成人為高中生以上，兒童為國中生以下，幼兒免費；小平町內居住的小中學生可申請免費雪季券。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,500
+        - 兒童：¥1,900
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥1,700
+        - 兒童：¥1,300
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,000
+        - 兒童：¥750
+    - name: 11 回券
+      priceLines:
+        - 成人：¥1,700
+        - 兒童：¥1,300
+    - name: 1 回券
+      priceLines:
+        - 成人：¥170
+        - 兒童：¥130
+    - name: 30 日券
+      priceLines:
+        - 成人：¥11,000
+        - 兒童：¥6,000
+    - name: 雪季券
+      priceLines:
+        - 成人：¥20,000
+        - 兒童：¥11,000
 snowWeather:
   title: 小平町望洋台 積雪與天氣
   provider: Weathernews

@@ -35,14 +35,14 @@ contact:
     googleMaps: https://maps.app.goo.gl/eLsN173VuyPixqY47
   phone: 025-593-2041
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 日間 8:30-16:00
   nightSkiingHours: 16:00-20:00（2026/1/2-2/22 的週六與國定假日前一天）
-  note: 2026/3/16-3/19 預定休場；夜滑僅於指定日期營業。
+  note: 原定 12/19 開放因積雪不足延期；實際開放日期與營業期間請以官方公告為準。
   source: https://www.yukidaruma-kogen.com/winter/course.html#business-information
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.yukidaruma-kogen.com/winter/lift-rental.html#lift
   note: 票券販售至日間 15:45、夜滑 19:45；未就學兒童每位保護者可帶 1 名免費，身心障礙手冊持有人 1 日券半價。
@@ -56,9 +56,9 @@ tickets:
   plans:
     - name: 1 日券（8:30-16:00）
       priceLines:
-        - 成人：¥5,600
+        - 成人：¥5,700
         - 國高中生：¥4,200
-        - 小學生：¥3,200
+        - 小學生：¥3,300
     - name: 5 小時券
       priceLines:
         - 成人：¥5,000
@@ -76,8 +76,8 @@ tickets:
       note: 雪季中有效。
     - name: 夜滑券（16:00-20:00）
       priceLines:
-        - 夜滑券：¥2,000
-        - 續滑夜滑券：¥1,000
+        - 夜滑券：¥1,500
+        - 續滑夜滑券：¥500
       note: 續滑夜滑券限當日已購買 1 日券、午後券或 5 小時券者。
 snowWeather:
   title: Cupid Valley雪況預報

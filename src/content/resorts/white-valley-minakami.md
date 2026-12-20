@@ -41,12 +41,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/QokTsbZ6YsFRV7Jz7
   phone: 0278-72-5094
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/15
+  label: 2026-2027
+  operatingPeriod: 2026-2027 雪季休場
   hours: 平日 9:00-16:00；週末及國定假日 8:30-16:15；3 月至結束 9:00-16:00
   nightSkiingHours: 無
-  note: 官方公告顯示 2025-2026 雪季已於 2026/3/15 結束；12/30-1/4 為 8:30-16:15，週三、週四為公休日但國定假日除外，實際營業時間可能因大雪、天候與日落調整。
-  source: https://www.whitevalley.jp/free/price
+  note: 官方公告本雪季因設備更新等因素停止營業。
+  source: https://www.whitevalley.jp/
 trailMaps:
 - label: White Valley 水上官方雪場・雪道頁
   language: 日本語
@@ -57,7 +57,7 @@ tickets:
   season: 2025-2026
   currency: JPY
   source: https://www.whitevalley.jp/free/price
-  note: 票價依官方 2025-2026 料金案内頁整理。國中生、高中生需出示學生證，長者為 55 歲以上且需出示有照片身分證；身心障礙者出示手冊時本人 1 日券半價。6 歲以下學齡前兒童在家長同乘時纜車券免費。票券不可退貨、交換或變更。
+  note: 本雪季休場，以下保留 2025-2026 雪季票價供參考，並非本季可購買的票券。
   plans:
     - name: 1 日券
       priceLines:

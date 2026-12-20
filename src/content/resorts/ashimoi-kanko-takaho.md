@@ -34,11 +34,45 @@ contact:
     googleMaps: https://www.google.com/maps/search/?api=1&query=43.8187,141.9683
   phone: 0164-35-1011
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/01
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因降雪不足延期；新開放日待公告，預計營業至 2027/3/7
   hours: 平日：10:00〜21:00；週六、週日與國定假日：10:00〜16:00；2 月 12 日至 3 月 1 日平日：16:00〜21:00、週六日與國定假日：10:00〜16:00。12 月 31 日營業至 15:00，1 月 1 日與 1 月 2 日休業。
-  note: 2025-2026 雪季已結束；營業日期與時間會依積雪、天候與活動調整，出發前請確認官方公告。
+  note: 營業日期會依積雪、天候與活動調整，出發前請確認官方公告。
+  source: https://www.town.numata.hokkaido.jp/section/kyouiku/gjm1ji0000000b2e.html
+tickets:
+  season: 2026-2027
+  currency: JPY
   source: https://www.town.numata.hokkaido.jp/section/kyouiku/ujj7s30000001mvv.html
+  note: 成人為高中生以上；各券均可於夜滑使用。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,000
+        - 兒童：¥1,000
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥1,200
+        - 兒童：¥600
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,000
+        - 兒童：¥500
+    - name: 1 回券
+      priceLines:
+        - 成人：¥200
+        - 兒童：¥100
+    - name: 1 個月券
+      priceLines:
+        - 成人：¥10,000
+        - 兒童：¥5,000
+    - name: 雪季券
+      priceLines:
+        - 成人：¥18,000
+        - 兒童：¥9,000
+    - name: 夜滑雪季券
+      priceLines:
+        - 成人：¥10,000
+        - 兒童：¥5,000
 snowWeather:
   title: Numatacho 高穗積雪與天氣
   provider: Weathernews

@@ -32,11 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/4s3jc3kG7jk8kLFd9
   phone: 0166-62-4922
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/30～2026/02/23
+  label: 2026-2027
+  operatingPeriod: 2025-2026 雪季結束後停止營業，2026-2027 雪季不開放
   hours: 平日：10:00〜16:00 / 假日：10:00〜16:00 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31210/
+  source: https://www.asahikawa-dpc.co.jp/4ski/skiindex.html
 snowWeather:
   title: 伊之澤市民 積雪與天氣
   provider: Weathernews

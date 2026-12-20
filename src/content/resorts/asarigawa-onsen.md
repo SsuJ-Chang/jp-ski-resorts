@@ -36,12 +36,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/XVNqE6JoJdBYPuaCA
   phone: 0134-54-0101
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/04/05
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/12～2027/4/4
   hours: >-
     平日：開放〜12月19日止9:00〜16:00 12月20日〜3月1日: 9:00〜17:00 3月2日〜關閉 9:00〜16:00 / 假日：開放〜12月19日止9:00〜16:00 12月20日〜3月1日止9:00〜17:00 3/2〜關閉: ９:00〜16:00 / 夜滑：-
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31502/
+  source: https://www.asari-ski.com/news-list/news-detail.php?id=40
 trailMaps:
 - label: 朝里川溫泉雪道圖
   language: 日本語
@@ -49,10 +49,10 @@ trailMaps:
   url: https://asari-ski.com/slopes/pdf/slope_map.pdf
   sourceLabel: Asarigawa Onsen Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://asari-ski.com/#lift
-  note: 票價為含稅價格；官方另提供 Web 販售價。未就學兒童由家長陪同時免費，60 歲以上購票時需出示年齡證明。
+  note: 票價含稅；北海道居民可享道民優惠並可能需出示證明。未就學兒童由家長陪同時免費，60 歲以上購票時需出示年齡證明。
   earlyBird:
     - name: 【完美行 WAmazing】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15715
@@ -76,12 +76,14 @@ tickets:
         - 長者：¥5,500（Web ¥5,300）
         - 中高中生：¥4,500（Web ¥4,300）
         - 小學生：¥4,000（Web ¥3,800）
+        - 道民優惠 成人：¥5,500（Web ¥5,300） / 長者：¥4,900（Web ¥4,700） / 中高中生：¥4,000（Web ¥3,800） / 小學生：¥3,200（Web ¥3,000）
     - name: 4 小時券
       priceLines:
         - 成人：¥5,500（Web ¥5,300）
         - 長者：¥4,500（Web ¥4,300）
         - 中高中生：¥4,000（Web ¥3,800）
         - 小學生：¥3,500（Web ¥3,300）
+        - 道民優惠 成人：¥4,800（Web ¥4,600） / 長者：¥4,000（Web ¥3,800） / 中高中生：¥3,500（Web ¥3,300） / 小學生：¥3,000（Web ¥2,800）
     - name: 14:00 後券
       priceLines:
         - 成人：¥4,000
@@ -90,7 +92,7 @@ tickets:
         - 小學生：¥2,000
     - name: 2 日券
       priceLines:
-        - 成人：¥12,500（Web ¥12,800）
+        - 成人：¥12,500（Web ¥12,300）
         - 長者：¥10,500（Web ¥10,300）
         - 中高中生：¥8,500（Web ¥8,300）
         - 小學生：¥7,500（Web ¥7,300）

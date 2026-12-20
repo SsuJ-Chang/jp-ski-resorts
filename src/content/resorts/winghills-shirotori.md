@@ -35,12 +35,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/XXPxnS3nMWBRuTub8
   phone: 0575-86-3518
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/5～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 2026/12/18 部分雪道開放～2027/3/22 預定
   hours: 8:00-16:00
   nightSkiingHours: 無夜滑
   note: 營業時間可能依時期與天候調整，請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/35212/
+  source: https://winghills.net/snow/
 trailMaps:
 - label: Winghills 白鳥渡假村 course map
   language: Japanese
@@ -48,10 +48,10 @@ trailMaps:
   url: https://winghills.net/snow/coursemap/
   sourceLabel: Winghills Shirotori Resort Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://winghills.net/snow/lift/
-  note: 主要票種摘要，實際販售日、兒童區與其他時段券請以官方售票資訊為準。
+  note: 兒童為 3 歲至小學生、長者為 55 歲以上；12/18-12/24 成人 1 日券有開幕優惠。
   earlyBird:
     - name: 【完美行 WAmazing】Gujo Multi-Resort Pass
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16287
@@ -65,20 +65,22 @@ tickets:
   plans:
     - name: 平日 1 日券
       priceLines:
-        - 成人：¥4,900
-        - 兒童：¥2,200
-        - 長者：¥3,900
+        - 成人：¥5,200
+        - 兒童：¥2,300
+        - 長者：¥4,200
+        - 國高中生：¥3,900
     - name: 週末假日 1 日券
       priceLines:
-        - 成人：¥5,900
-        - 兒童：¥2,200
-        - 長者：¥4,400
+        - 成人：¥6,200
+        - 兒童：¥2,300
+        - 長者：¥4,700
+        - 國高中生：¥4,200
     - name: 下午券
       priceLines:
-        - 成人：¥4,400
+        - 成人：平日 ¥4,700／假日 ¥5,700
     - name: 4 小時券
       priceLines:
-        - 成人：¥4,400
+        - 成人：平日 ¥4,700／假日 ¥5,700
 snowWeather:
   title: Winghills 白鳥渡假村雪況天氣
   provider: Weathernews

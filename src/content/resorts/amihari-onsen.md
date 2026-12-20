@@ -31,11 +31,26 @@ contact:
     googleMaps: https://maps.app.goo.gl/jCavyM2Ji89HMAWi9
   phone: 019-693-2211
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/29
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33305/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延至預計 12/26；預計營業至 2027/3/28
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://qkamura.or.jp/iwate/ski/index.asp
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://qkamura.or.jp/iwate/ski/index.asp
+  note: 成人為國中生以上，長者為 50 歲以上；小學生免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥5,800
+        - 長者：¥5,300
+        - 小學生：免費
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥4,800
+        - 長者：¥4,300
+        - 小學生：免費
   earlyBird:
     - name: 【完美行 WAmazing】【超早鳥7折優惠】成人纜車1日券
       url: https://tw.wamazing.com/snow/items/15053

@@ -35,30 +35,30 @@ contact:
     googleMaps: https://maps.app.goo.gl/mggavbSFoiR1rQjD7
   phone: 0263-99-3700
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/8
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；新日期待公告
   hours: 9:00〜16:00
-  note: 官網目前顯示的最新雪季為 2025-2026，已於 2026 年 3 月 8 日結束營運；下一雪季的日期與營業時間請以官方公告為準。
+  note: 開幕日與結束日請以官方公告為準。
   source: https://asahivalley.jp/winter/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://asahivalley.jp/winter/
-  note: 官網目前顯示 2025-2026 雪季票價。兒童為 3 歲至小學生，U-18 為國中生與高中生，長者為 60 歲以上；未滿 3 歲的纜車與兒童雪地樂園入場免費。身心障礙優惠購票須出示證明。
+  note: 兒童為 3 歲至小學生，U-18 為國中生與高中生，長者為 60 歲以上；未滿 3 歲的纜車與兒童雪地樂園入場免費。身心障礙優惠購票須出示證明。
   plans:
     - name: 1 日券
       priceLines:
         - 成人：¥4,600
-        - 兒童：¥3,100
-        - U-18／長者：¥4,100
+        - 兒童：¥3,200
+        - U-18／長者：¥4,300
     - name: 3.5 小時券
       priceLines:
-        - 成人：¥4,200
-        - 兒童：¥2,600
-        - U-18／長者：¥3,700
+        - 成人：¥4,300
+        - 兒童：¥2,700
+        - U-18／長者：¥3,800
     - name: 家庭 1 日券（成人 1 名＋兒童 1 名）
       priceLines:
-        - ¥7,500
+        - ¥7,600
     - name: 身心障礙者 1 日券
       priceLines:
         - 成人：¥2,300
@@ -69,6 +69,7 @@ tickets:
         - 成人：¥4,000
         - 兒童：¥3,000
         - U-18／長者：¥4,000
+      note: 11 回券價格為前季資料，2026-2027 是否販售待確認。
     - name: 纜車 1 回券
       priceLines:
         - 成人：¥400

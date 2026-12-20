@@ -36,11 +36,42 @@ contact:
     googleMaps: https://maps.app.goo.gl/fLWkUwH4iDGMkast9
   phone: 0137-83-7111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027 年 3 月下旬
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：16:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/32402/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://kurplazapirika.net/wp/wp-content/uploads/2026/11/b9e28150850a79be9535b84401257ec9.pdf
+  note: 優待票適用國高中生及 60 歲以上；未就學兒童由成人陪同時免費。
+  plans:
+    - name: 日間券
+      priceLines:
+        - 成人：¥4,940
+        - 國高中生 / 長者：¥3,080
+        - 小學生：¥2,140
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,960
+        - 國高中生 / 長者：¥1,850
+        - 小學生：¥1,280
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥2,410
+        - 國高中生 / 長者：¥1,510
+        - 小學生：¥1,050
+    - name: 2 小時券
+      priceLines:
+        - 成人：¥1,850
+        - 國高中生 / 長者：¥1,160
+        - 小學生：¥800
+    - name: 11 回券
+      priceLines:
+        - 成人：¥3,700
+        - 國高中生 / 長者：¥2,300
+        - 小學生：¥1,600
 snowWeather:
   title: 今金町 Pirika 積雪與天氣
   provider: Weathernews

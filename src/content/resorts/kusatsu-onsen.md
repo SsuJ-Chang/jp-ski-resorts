@@ -38,10 +38,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/bFJkkpyggPgrsnY27
   phone: 0279-88-8111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/18～2026/03/29
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/18 開幕，因積雪不足延期；2027/4/4 結束預定
   hours: 日間纜車 8:30-16:30；夜滑 16:30-20:00（指定日期）
-  note: 夜滑於 2025/12/27-2026/3/21 的每週六及部分指定日期開放；纜車時間可能依天候與雪況調整。
+  note: 新開幕日待公告；觀光纜車運行不代表滑雪區已開放。夜滑安排於 2026/12/29～2027/3/22 的指定日期，請以實際公告為準。
   source: https://www.932-onsen.com/winter/ryokin/
 trailMaps:
 - label: 草津溫泉 官方雪道資訊
@@ -50,7 +50,7 @@ trailMaps:
   url: https://www.932-onsen.com/winter/course/
   sourceLabel: Kusatsu Onsen Ski Resort Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.932-onsen.com/winter/ryokin/
   note: 兒童為 4 歲以上至小學生，長者／國高中生為 60 歲以上或持學生身分者，3 歲以下免費。1 回券與回數券可用至本季結束，搭乘纜車天狗需依官方規定扣券。
@@ -90,19 +90,19 @@ tickets:
         - 成人：¥3,500
         - 兒童：¥1,500
         - 長者／國高中生：¥3,000
-      note: 2025/12/18-12/24 適用。
+      note: 原訂 2026/12/18-12/25 適用；開幕延期，實際販售日期請確認公告。
     - name: 春滑 1 日券
       priceLines:
         - 成人：¥3,500
         - 兒童：¥1,500
         - 長者／國高中生：¥3,000
-      note: 2026/3/23-3/29 適用。
+      note: 2027/3/23-4/4 適用。
     - name: 季票
       priceLines:
         - 成人：¥48,000～¥60,000
         - 長者／國高中生：¥41,600～¥52,000
         - 兒童：¥16,000～¥20,000
-      note: 依購買時期分級，早鳥價格較優惠。
+      note: 季票價格為先前資料，2026-2027 售價請以官方公告為準。
 snowWeather:
   title: 草津溫泉雪況天氣
   provider: Weathernews

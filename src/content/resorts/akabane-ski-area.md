@@ -32,14 +32,14 @@ contact:
     googleMaps: https://maps.app.goo.gl/mZWQ1UBKroQmBbSc7
   phone: 0198-65-3343
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/14～2026/02/27
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/7；12/31～1/1 休場
   hours: 9:00-16:30
   nightSkiingHours: 17:00-20:45（平日）
   note: 營業期間與時間為公開雪場資料；夜滑與營業日可能依積雪狀況調整，請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33323/
+  source: https://tono-sks.com/akabane-snowpark/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://tono-sks.com/akabane-snowpark/
   note: 未就學兒可免費使用纜車。

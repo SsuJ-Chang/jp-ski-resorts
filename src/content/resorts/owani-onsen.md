@@ -31,12 +31,39 @@ contact:
     googleMaps: https://maps.app.goo.gl/Z3MddtYo5ZYAfzat8
   phone: 0172-49-1023
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/03～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/14
   hours: 8:30-16:45
   nightSkiingHours: 無
   note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33101/
+  source: https://www.owani-ski.com/price/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.owani-ski.com/price/
+  note: 成人為國中生以上，兒童為小學生以下；每週六國中生以下 1 日券 ¥500。原定開幕免費活動因延期取消。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,500
+        - 兒童：¥2,400
+    - name: 5 小時券
+      priceLines:
+        - 成人：¥2,900
+        - 兒童：¥2,100
+    - name: 11 回券
+      priceLines:
+        - 成人：¥3,500
+        - 兒童：¥3,000
+    - name: 1 回券
+      priceLines:
+        - 成人：¥350
+        - 兒童：¥300
+    - name: 雪季券
+      priceLines:
+        - 成人：¥27,500
+        - 國中生以下：¥16,500
+        - 60 歲以上：¥22,000
 snowWeather:
   title: 大鰐溫泉雪況天氣
   provider: Weathernews

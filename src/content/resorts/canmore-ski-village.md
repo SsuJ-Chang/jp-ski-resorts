@@ -37,12 +37,44 @@ contact:
     googleMaps: https://maps.app.goo.gl/QqXUKxTmpgW14YhP8
   phone: 0166-82-5001
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/20
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/19～2027/3/20，實際依雪況調整
   hours: 平日：9:00〜20:30 / 假日：9:00〜20:30 / 夜滑：16:30〜20:30
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31206/
+  source: https://www.canmore-ski.jp/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.canmore-ski.jp/
+  note: 成人為國中生以上，兒童為小學生以下，長者為 65 歲以上；1 日券不含夜滑。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,000
+        - 兒童 / 長者：¥2,500
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥2,500
+        - 兒童 / 長者：¥2,000
+    - name: 2 小時券
+      priceLines:
+        - 成人：¥2,000
+        - 兒童 / 長者：¥1,500
+    - name: 1 小時券
+      priceLines:
+        - 成人：¥1,200
+        - 兒童 / 長者：¥900
+    - name: 夜滑券
+      priceLines:
+        - 成人 / 兒童 / 長者：¥500
+    - name: 1 回券
+      priceLines:
+        - 成人：¥200
+        - 兒童 / 長者：¥180
+    - name: 雪季券
+      priceLines:
+        - 成人：¥35,000
+        - 兒童 / 長者：¥28,000
   earlyBird:
     - name: 【完美行 WAmazing】【超早鳥優惠】纜車1日券
       url: https://tw.wamazing.com/snow/items/15032

@@ -32,11 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/UaVnjsjeHjdfMYAq9
   phone: 0197-52-6611
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/01～2026/03/16
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/22
   hours: 8:30-16:30
   note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33314/
+  source: https://kunimidaira.com/
 snowWeather:
   title: 國見平雪況天氣
   provider: Weathernews

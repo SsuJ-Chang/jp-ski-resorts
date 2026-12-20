@@ -36,12 +36,32 @@ contact:
     googleMaps: https://maps.app.goo.gl/g5NqFwACMnnCjfaTA
   phone: 0241-64-2121
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/22
   hours: 平日：8:30〜16:00 / 假日：8:30〜16:00 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33615/
+  source: https://daikura.net/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://daikura.net/price/
+  note: 兒童為小學生；未就學兒童免費。家庭券的兒童亦包括國中生。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥5,500
+        - 長者：¥4,500
+        - 兒童：¥3,500
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥5,000
+        - 長者：¥4,000
+        - 兒童：¥3,000
+    - name: 2 日券
+      priceLines:
+        - 成人：¥10,000
+        - 長者：¥8,000
+        - 兒童：¥6,000
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0332tk.htm

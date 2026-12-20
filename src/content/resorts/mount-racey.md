@@ -37,11 +37,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/5m6nkTzjiYY9terP7
   phone: 0123-57-7766
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/06～2026/03/29
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/5～2027/3/28
   hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：無夜滑營業
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31608/
+  source: https://yubari-resort.co.jp/2026_2027_open/
 trailMaps:
 - label: 夕張 Mount Racey 雪道圖
   language: 日本語
@@ -49,10 +49,10 @@ trailMaps:
   url: https://pre-pub.yubari-resort.co.jp/wp-content/uploads/2025/10/racey_ski_slope_map_2025-scaled.jpg
   sourceLabel: Mount Racey Ski Area Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://yubari-resort.co.jp/price/
-  note: 票價為含稅價格，官方標示 2025-2026 雪季營業期間為 2025/12/06 至 2026/03/29。票券可於雪場現場購買，亦可使用現金、信用卡與 QR Code 支付。
+  note: 票價含稅；長者為 60 歲以上，未就學兒童由家長陪同時免費。北海道居民享 1 日券優惠，須出示證明。
   earlyBird:
     - name: 【完美行 WAmazing】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17237
@@ -72,23 +72,17 @@ tickets:
         - 成人：¥6,000
         - 中學生、高中生、長者：¥5,100
         - 小學生：¥3,000
+        - 道民優惠 成人：¥4,800 / 中高中生、長者：¥4,000 / 小學生：¥2,400
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥4,800
+        - 中學生、高中生、長者：¥4,000
+        - 小學生：¥2,400
     - name: 團體 1 日券（10 人以上）
       priceLines:
         - 成人：¥5,400
         - 中學生、高中生、長者：¥4,600
         - 小學生：¥2,700
-    - name: 北海道 Ski Season Net 特別 1 日券
-      priceLines:
-        - 成人：¥4,200
-        - 中學生、高中生、長者：¥3,500
-        - 小學生：¥2,100
-      note: 僅限北海道 Ski Season Net 加盟雪場季票持有人本人使用。
-    - name: 早割季票
-      priceLines:
-        - 成人：¥48,000
-        - 中學生、高中生、長者：¥45,000
-        - 小學生：¥32,000
-      note: 官方頁面標示早割販售已結束。
 snowWeather:
   title: Mount Racey 積雪與天氣
   provider: Weathernews

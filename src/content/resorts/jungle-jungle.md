@@ -37,11 +37,36 @@ contact:
     googleMaps: https://maps.app.goo.gl/pVUWyTSwfTzoeLeZ9
   phone: 0237-41-5555
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/07～2026/03/31
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；預計營業至 2027/3/31
   hours: 平日：8:30〜17:00 / 假日：8:30〜17:00 / 夜滑：17:00〜22:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33514/
+  source: https://jxj.co.jp/gelande/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://jxj.co.jp/
+  note: 優待票適用國中生及 60 歲以上；小學生以下免費，但須領取免費票。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥5,800
+        - 國中生 / 長者：¥4,600
+        - 小學生以下：免費
+    - name: 1 日全時段券
+      priceLines:
+        - 成人：¥7,300
+        - 國中生 / 長者：¥5,800
+        - 小學生以下：免費
+    - name: 5 小時券
+      priceLines:
+        - 成人：¥5,300
+        - 國中生 / 長者：¥4,200
+        - 小學生以下：免費
+    - name: 夜滑券
+      priceLines:
+        - 成人 / 國中生 / 長者：¥3,500
+        - 小學生以下：免費
 snowWeather:
   title: 黑伏高原 Snow Park Jungle Jungle 積雪與天氣
   provider: Weathernews

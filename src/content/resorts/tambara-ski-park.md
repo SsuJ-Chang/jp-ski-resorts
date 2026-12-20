@@ -37,10 +37,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/1icKLJXQpP2qr3w49
   phone: 0278-23-9311
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/11/28～2027/05/05
+  label: 2026-2027
+  operatingPeriod: 2026/11/27～預定 2027/5/5
   hours: 初滑 11/28-12/11 8:30-15:30；旺季平日 12/12-4/4 8:30-16:00／特定日 8:00-16:00；春滑 4/5-4/25 8:00-15:30；GW 7:30-15:00
-  note: 特定日包含週末、國定假日與年末年初；營業時間會依積雪與現場狀況調整。
+  note: 開放後曾因雪況暫停，12/17 起恢復部分營業；營業狀況依積雪調整。
   source: https://www.tambara.co.jp/winter/information/
 trailMaps:
 - label: 玉原 Ski Park 官方雪道資訊
@@ -49,10 +49,10 @@ trailMaps:
   url: https://www.tambara.co.jp/winter/course/
   sourceLabel: Tambara Ski Park Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://surfsnow.jp/guide/htm/r0170gc2.htm
-  note: 成人為國中生以上，兒童為小學生，學齡前兒童為 4 歲以上未就學兒童；長者須年滿 60 歲並出示證件。
+  source: https://www.tambara.co.jp/winter/ticket/
+  note: 成人為國中生以上，兒童為小學生，學齡前兒童為 4 歲以上；長者須年滿 60 歲。票價依官方 A、B、C 日程與春季日程區分。
   earlyBird:
     - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
@@ -63,22 +63,19 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥5,500
-        - 兒童：¥3,700
-        - 長者：¥5,200
-        - 學齡前兒童：¥2,700
-    - name: 4 小時券
+        - A 日程：成人 ¥5,500、長者 ¥5,300、小學生及幼兒免費
+        - B 日程：成人 ¥6,300、長者 ¥6,100、小學生 ¥3,900、幼兒 ¥2,700
+        - C 日程：成人 ¥7,000、長者 ¥6,700、小學生 ¥4,000、幼兒 ¥2,700
+    - name: 午後券
       priceLines:
-        - 成人：¥5,000
-        - 兒童：¥3,400
-        - 長者：¥4,800
-        - 學齡前兒童：¥2,500
+        - 成人及長者：A ¥5,000、B ¥6,000、C ¥6,500
+      note: 12:00 起可用，其餘年齡票價請以官方為準。
     - name: 11 回券
       priceLines:
-        - 成人／兒童：¥7,000
+        - 本季價格待確認
     - name: 1 回券
       priceLines:
-        - 成人／兒童：¥700
+        - 共通：¥1,000
 snowWeather:
   title: 玉原 Ski Park雪況天氣
   provider: Weathernews

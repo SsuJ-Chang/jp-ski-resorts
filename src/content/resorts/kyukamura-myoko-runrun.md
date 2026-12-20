@@ -33,15 +33,15 @@ contact:
   phone: 0255-82-3168
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/19～2027/3/28
+  operatingPeriod: 預定 2026/12/26～2027/3/22
   hours: 平日 9:00-16:00；假日 9:00-16:00
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/35469/
+  note: 官方將原定 12/19 的開放日延至 12/26；實際營業仍受積雪影響。
+  source: https://www.qkamura.or.jp/myoukou/ski/index.asp
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35469/
-  note: 票價為 2025-2026 雪季公開資訊整理，實際販售、年齡區分與適用條件請以官方公告與現場資訊為準。
+  source: https://www.qkamura.or.jp/myoukou/ski/index.asp
+  note: 官方公布 2026-2027 雪季票價；兒童為小學生，未就學兒童免費。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0809tk.htm

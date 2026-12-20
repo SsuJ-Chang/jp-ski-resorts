@@ -31,16 +31,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/D2nrT6DaXU7ssevPA
   phone: 0779-78-2711
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/27～3/29
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/28 結束預定
   hours: 平日 8:00-16:30；週末與國定假日 7:00-16:30
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35706/
+  note: 新開幕日待官方公告。
+  source: https://fukuiizumi.com/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35706/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  source: https://fukuiizumi.com/ryoukin
+  note: 兒童為小學生以下，長者為 60 歲以上；實際販售條件請以官方公告為準。
   earlyBird:
     - name: 【完美行 WAmazing】【巴士來回】名古屋⇔福井和泉滑雪場來回乘車券・纜車1日券・租借雙板滑雪或單板滑雪套組・租借滑雪服・租借配件優惠券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F17241
@@ -54,8 +54,14 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,000
-        - 兒童（小學生以下）：¥3,000
+        - 成人：¥5,200
+        - 兒童：¥1,500
+        - 長者：¥4,000
+    - name: 下午券
+      priceLines:
+        - 成人：¥4,300
+        - 兒童：¥1,500
+        - 長者：¥3,000
 snowWeather:
   title: 福井和泉雪況天氣
   provider: Weathernews

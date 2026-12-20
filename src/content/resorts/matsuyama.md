@@ -33,11 +33,31 @@ contact:
     googleMaps: https://maps.app.goo.gl/nzxxXSPznEWtWGuF6
   phone: 0234-62-2020
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/01～2026/03/04
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/7，依雪況調整
   hours: 平日：13:00〜21:00 / 假日：8:30〜20:30 / 夜滑：17:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/33515/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: http://matuyama-net.com/ski/
+  note: 根據山形縣觀光資訊整理一般與 60 歲以上票價；開放當日 13:00～16:30 纜車免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥2,510
+        - 60 歲以上：¥1,890
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥1,680
+        - 60 歲以上：¥1,260
+    - name: 11 回券
+      priceLines:
+        - 成人：¥1,050
+    - name: 1 回券
+      priceLines:
+        - 成人：¥110
 snowWeather:
   title: 松山 積雪與天氣
   provider: Weathernews

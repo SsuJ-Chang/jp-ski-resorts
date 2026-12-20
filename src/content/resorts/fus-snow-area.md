@@ -36,11 +36,49 @@ contact:
     googleMaps: https://maps.app.goo.gl/8LsMGkCu69wYPwkRA
   phone: 011-591-8111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/17～2026/03/29
+  label: 2026-2027
+  operatingPeriod: 因積雪不足延後開放，開放日及結束日期待官方公告
   hours: 平日：9:00〜21:00 / 假日：9:00〜21:00 / 夜滑：16:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31412/
+  source: https://www.fujino-yagai-sports.jp/winter
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.fujino-yagai-sports.jp/winter/fee
+  note: 成人為高中生以上，長者為 60 歲以上，兒童為小學生及國中生。IC 卡保證金 ¥500 可於還卡時退還；未就學兒童免費，需與 18 歲以上陪同者同乘。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,300（Web ¥3,200）
+        - 長者：¥3,000（Web ¥2,900）
+        - 兒童：¥2,600（Web ¥2,500）
+    - name: 6 小時券
+      priceLines:
+        - 成人：¥2,900（Web ¥2,800）
+        - 長者：¥2,600（Web ¥2,500）
+        - 兒童：¥2,200（Web ¥2,100）
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,400（Web ¥2,300）
+        - 長者：¥2,100（Web ¥2,000）
+        - 兒童：¥1,900（Web ¥1,800）
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥2,000（Web ¥1,900）
+        - 長者：¥1,800（Web ¥1,700）
+        - 兒童：¥1,500（Web ¥1,400）
+    - name: 夜滑券
+      priceLines:
+        - 成人 / 長者：¥1,700（Web ¥1,600）
+        - 兒童：¥1,300（Web ¥1,200）
+    - name: 12 回券
+      priceLines:
+        - 成人 / 長者：¥2,800
+        - 兒童：¥2,200
+    - name: 1 回券
+      priceLines:
+        - 成人 / 長者：¥280
+        - 兒童：¥220
 snowWeather:
   title: Fu's snow area 積雪與天氣
   provider: Weathernews

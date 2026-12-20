@@ -38,11 +38,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/nTmyZhak7GxfiuXk9
   phone: 0166-63-3232
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/3/29（3/23～3/29 為延長營業）
+  label: 2026-2027
+  operatingPeriod: 2026-2027 雪季開放與結束日期待官方公告
   hours: 通常 9:00-21:00；3/23-3/29 延長營業 9:00-16:00
   nightSkiingHours: 16:00-21:00（通常營業期間）
-  note: 目前官方公開資訊為 2025-2026 雪季；該雪季已結束，下一季營業期間與票價公布後需再更新。營業日、纜車與開放雪道會受積雪、天候與安全管制影響。
+  note: 上列延長營業時間為前一雪季資料；2026-2027 雪季日期與營業日仍待官方公告。
   source: https://www.asahikawasantapresentpark.com/cont1/main.html
 trailMaps:
 - label: 旭川サンタプレゼントパーク マロースゲレンデ雪場圖
@@ -51,22 +51,22 @@ trailMaps:
   url: https://www.asahikawasantapresentpark.com/cont1/main.html
   sourceLabel: Asahikawa Santa Present Park
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.asahikawasantapresentpark.com/cont1/8.html
-  note: 2025-2026 票價含稅；成人為國中生以上至 64 歲，兒童為小學生以下及 65 歲以上，長者須出示年齡證明。購買後不可退票或更換票種。
+  note: 2026-2027 票價含稅；成人為國中生以上至 64 歲，兒童為小學生以下及 65 歲以上，長者須出示年齡證明。購買後不可退票。
   plans:
     - name: 1 回券
       priceLines:
-        - 成人、兒童：¥500
+        - 成人、兒童：¥550
     - name: 5 回券
       priceLines:
-        - 成人：¥2,400
-        - 兒童：¥2,000
+        - 成人：¥2,500
+        - 兒童：¥2,100
     - name: 12 回券
       priceLines:
-        - 成人：¥3,700
-        - 兒童：¥3,000
+        - 成人：¥3,800
+        - 兒童：¥3,100
     - name: 2 小時券
       priceLines:
         - 成人：¥3,000

@@ -33,16 +33,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/pJfn5viZMB3paaLVA
   phone: 0254-99-3738
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/10～2026/3/8
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/25 開放，官網預告可能延期；預計營業至 2027/3/7
   hours: 平日 9:00-16:00；假日 9:00-16:00
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/35450/
+  source: https://www.town.aga.niigata.jp/kanko_rekishi/mikawa_onsenski/index.html
 tickets:
   season: 2025-2026
   currency: JPY
   source: https://www.town.aga.niigata.jp/kanko_rekishi/mikawa_onsenski/464.html
-  note: 票券僅收現金；學齡前兒童免費，停車免費。
+  note: 1 日券金額與當季觀光資料一致；其他票種為 2025-2026 資料，待確認。票券僅收現金，學齡前兒童免費。
   plans:
     - name: 單次券
       priceLines:

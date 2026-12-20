@@ -36,11 +36,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/gg6smYkAQWKSqXcZ8
   phone: 0233-45-2901
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/02～2026/03/31
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/31
   hours: 平日：8:30〜16:00 / 假日：8:30〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33512/
+  source: https://akakura-spa-ski.com/
 snowWeather:
   title: 最上赤倉溫泉 積雪與天氣
   provider: Weathernews

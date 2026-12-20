@@ -33,11 +33,45 @@ contact:
     googleMaps: https://maps.app.goo.gl/9jed8P3QAW9QGdm5A
   phone: 0157-22-2910
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/14～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 繩索拖牽雪道預定 2026/12/12 開放；其他雪道與結束日期待公告
   hours: 平日：9:00〜21:00 / 假日：9:00〜21:00 / 夜滑：16:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31706/
+  source: https://www.city.kitami.lg.jp/administration/detail.php?content=7589
+tickets:
+  season: 未標示
+  currency: JPY
+  source: https://okhotsk-kikaku.jp/wakamatsuski/ws_ski/
+  note: 管理公司票價表未標明適用雪季；未就學兒童纜車票免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,900
+        - 兒童：¥2,600
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,800
+        - 兒童：¥1,600
+    - name: 夜滑 1 小時券
+      priceLines:
+        - 成人：¥1,000
+        - 兒童：¥700
+    - name: 回數券
+      priceLines:
+        - 成人 12 回：¥3,300
+        - 兒童 11 回：¥2,000
+    - name: 1 回券
+      priceLines:
+        - 成人：¥300
+        - 兒童：¥200
+    - name: 雪季券
+      priceLines:
+        - 成人：¥40,000
+        - 高中生：¥30,000
+        - 小學生 / 國中生：¥22,000
+    - name: 繩索拖牽 1 日券
+      priceLines:
+        - 成人 / 兒童：¥1,400
 snowWeather:
   title: 北見若松市民積雪與天氣
   provider: Weathernews

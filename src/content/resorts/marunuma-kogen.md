@@ -33,10 +33,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/JGMomUM8eK6Cq2xq5
   phone: 0278-58-2211
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/05～2026/05/06
+  label: 2026-2027
+  operatingPeriod: 2026/12/3～預定 2027/5/5
   hours: 平日：（〜1/9)8:30〜16:00、(1/10〜4/5)8:30〜16:30、(4/6〜5/6)8:30〜16:00 假日：（〜1/9)8:30〜16:00、(1/10〜4/5)8:30〜16:30、(4/6〜5/6)8:30〜16:00
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  note: 實際開放範圍與營業結束日請以官方公告為準。
   source: https://www.marunuma.jp/winter/ticket/
 trailMaps:
 - label: 丸沼高原官方雪道資訊
@@ -45,33 +45,36 @@ trailMaps:
   url: https://www.marunuma.jp/winter/wp/wp-content/uploads/2025/10/2026wcoursemap.jpg
   sourceLabel: Marunuma Kogen Ski Resort Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.marunuma.jp/winter/ticket/
-  note: 2025-2026 票價依初滑、旺季與春季期間區分；Friendly Pass 僅限指定纜車，當日 5 小時券自首次通過閘門起連續計時。詳細規則與營業日期請以官方公告為準。
+  note: 以下為 2026-2027 窗口票價；旺季依平日、週末假日及特定日區分，Friendly Pass 限指定纜車，春季另有票價。
   earlyBird:
     - name: 【完美行 WAmazing】片品村共通纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16208
       deadline: "2027-03-31"
   plans:
-    - name: 初滑 1 日券（12/5-12/19）
+    - name: 初滑 1 日券（12/3-12/18）
       priceLines:
-        - 大人 ¥4,900 / Senior ¥4,400 / 小中學生 ¥2,500
+        - 大人 ¥5,200 / Senior ¥4,700 / 小中學生 ¥2,500
     - name: 旺季 1 日券（平日）
       priceLines:
-        - 大人 ¥5,600 / Senior ¥5,200 / 小中學生 ¥3,000
+        - 大人 ¥6,000 / Senior ¥5,700 / 小中學生 ¥3,000
     - name: 旺季 1 日券（週末假日）
       priceLines:
-        - 大人 ¥6,300 / Senior ¥5,900 / 小中學生 ¥3,000
+        - 大人 ¥6,700 / Senior ¥6,400 / 小中學生 ¥3,000
+    - name: 旺季 1 日券（特定日）
+      priceLines:
+        - 大人 ¥7,000 / Senior ¥6,700 / 小中學生 ¥3,000
     - name: Friendly Pass（平日）
       priceLines:
-        - 大人／Senior ¥3,000 / 小中學生 ¥2,000
+        - 大人／Senior ¥3,500 / 小中學生 ¥2,000
     - name: 當日 5 小時券
       priceLines:
-        - 平日 ¥5,100 / 週末假日 ¥5,800（大人、Senior、小中學生共通）
+        - 平日 ¥5,400 / 週末假日 ¥6,100 / 特定日 ¥6,500（大人、Senior、小中學生共通）
     - name: 時數券
       priceLines:
-        - 10 小時 ¥10,500 / 20 小時 ¥19,000
+        - 11 小時券、22 小時券依官方線上售價為準
 snowWeather:
   title: 丸沼高原雪況天氣
   provider: Weathernews

@@ -33,20 +33,28 @@ contact:
     googleMaps: https://maps.app.goo.gl/tZqBjJp4MKEkB3V1A
   phone: 0765-62-1757
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/13～3/8
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/25～2027/3/7
   hours: 8:30-16:30
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35511/
+  note: 2027/1/6 起週三、週四休場，國定假日營業；實際日期依積雪調整。
+  source: https://www.city.kurobe.toyama.jp/news/detail.aspx?servno=40656
 tickets:
-  season: 2025-2026
+  season: 未標示
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35511/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  source: https://www.unazuki-snowpark.com/price/
+  note: 第 1 纜車免費；第 3 纜車使用下列官網價格，官網未標示適用雪季，請向雪場確認。
   plans:
-    - name: 1 日券
+    - name: 第 1 纜車
       priceLines:
         - 免費
+    - name: 第 3 纜車 1 日券
+      priceLines:
+        - 成人（高中生以上）：¥1,560
+        - 兒童（國中生以下）：¥1,030
+    - name: 第 3 纜車半日券
+      priceLines:
+        - 成人：¥1,030
+        - 兒童：¥510
 snowWeather:
   title: 宇奈月溫泉雪況天氣
   provider: Weathernews

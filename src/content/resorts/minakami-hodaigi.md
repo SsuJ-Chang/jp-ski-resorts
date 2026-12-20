@@ -45,10 +45,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/tu6ccyFRR1VpAT6L8
   phone: 0278-75-2557
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/3/29
+  label: 2026-2027
+  operatingPeriod: 原預定 2026/12/12～2027/3/28；開放延期，日期未定
   hours: 8:30-16:30
-  note: 營業期間與時間依 2025-2026 公開資料整理；實際開放日、各纜車運行與雪道開放會受天候與積雪影響。
+  note: 原訂 12/12 開放因積雪不足延期，實際開放日待公告。
   source: https://hodaigi.jp/lift-price/
 trailMaps:
 - label: 群馬水上 Hodaigi 官方雪場・雪道頁
@@ -57,10 +57,10 @@ trailMaps:
   url: https://hodaigi.jp/gelande-guide/
   sourceLabel: Hodaigi Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://hodaigi.jp/lift-price/
-  note: 票價依官方 2025-2026 纜車券頁整理。長者為 55 歲以上且需出示證明，國高中生需出示學生證；未就學兒童免費，但需在售票窗口領取未就學兒券。
+  note: 票價依官方 2026-2027 纜車券頁整理；長者為 55 歲以上，國高中生需出示學生證；未就學兒童免費，須至窗口領票。
   earlyBird:
     - name: 【完美行 WAmazing】纜車1日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15545
@@ -71,23 +71,21 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥6,900
-        - 長者：¥6,300
-        - 國高中生：¥5,200
-        - 小學生：¥4,200
+        - 平日：成人 ¥7,100、長者 ¥6,500、國高中生 ¥5,400、小學生 ¥4,400
+        - 週末國定假日及年末年始：成人 ¥7,400、長者 ¥6,800、國高中生 ¥5,700、小學生 ¥4,700
         - 未就學兒童：免費
     - name: 5 小時券
       priceLines:
-        - 成人、長者、國高中生、小學生：¥6,500
+        - 成人、長者、國高中生、小學生：¥6,900
       note: 從通過 gate 起連續 5 小時有效，限當日使用。
     - name: 時間券
       priceLines:
-        - 10 小時券：¥11,500
-        - 20 小時券：¥21,500
+        - 10 小時券：¥12,200
+        - 20 小時券：¥22,500
       note: 以 1 小時為單位扣抵，雪季中可跨日使用。
     - name: 1 回券
       priceLines:
-        - 成人、長者、國高中生、小學生：¥800
+        - 成人、長者、國高中生、小學生：¥1,100
     - name: 季票
       priceLines:
         - 成人：¥70,000

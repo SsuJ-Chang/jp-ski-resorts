@@ -34,11 +34,19 @@ contact:
     googleMaps: https://maps.app.goo.gl/tG3jwCGhgqn5AqoNA
   phone: 0166-84-2698
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/01
+  label: 2026-2027
+  operatingPeriod: 預計 2026 年 12 月下旬至 2027 年 3 月上旬，實際開放日待確認
   hours: 平日：10:00〜16:00 / 假日：10:00〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31220/
+  source: https://www.town.tohma.hokkaido.jp/all-about/03/01/1763
+tickets:
+  season: 未標示
+  currency: JPY
+  source: https://www.town.tohma.hokkaido.jp/all-about/03/01/1763
+  plans:
+    - name: 使用費
+      priceLines:
+        - 免費
 snowWeather:
   title: 當麻山積雪與天氣
   provider: Weathernews

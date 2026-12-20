@@ -37,16 +37,16 @@ contact:
   phone: 0267-68-5116
 season:
   label: 2026-2027
-  operatingPeriod: 待官方公告
+  operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/22 結束預定
   hours: 待官方公告
   nightSkiingHours: 待官方公告
-  note: 官網正更新 2026-2027 雪季資訊；營業日期、時段、夜滑及服務內容均待正式公告。
+  note: 開幕日待官方公告；夜滑依指定日期營業。
   source: https://www.saku-parada.jp/ski/index.php#info
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.saku-parada.jp/ski/index.php#info
-  note: 官網目前仍顯示 2025-2026 雪季票價；2026-2027 雪季的正式票價尚待公布。成人為高中生以上，長者為 60 歲以上，兒童為國小、國中生。
+  note: 成人為高中生以上，長者為 60 歲以上，兒童為國小、國中生；幼兒適用 Kinder 票價。
   earlyBird:
     - name: 資料北パラダスキー場
       url: https://surfsnow.jp/guide/htm/r0105tk.htm
@@ -59,12 +59,10 @@ tickets:
       priceLines:
         - 平日：成人 ¥5,600、長者 ¥4,800、兒童 ¥3,200、學齡前兒童 ¥2,200
         - 假日：成人 ¥5,900、長者 ¥5,100、兒童 ¥3,500、學齡前兒童 ¥2,500
-        - 特定日：成人 ¥6,500、長者 ¥5,700、兒童 ¥4,100、學齡前兒童 ¥3,100
     - name: 下午券（11:30 起）
       priceLines:
         - 平日：成人 ¥5,200、長者 ¥4,500、兒童 ¥3,000、學齡前兒童 ¥2,000
         - 假日：成人 ¥5,500、長者 ¥4,800、兒童 ¥3,300、學齡前兒童 ¥2,300
-        - 特定日：成人 ¥6,100、長者 ¥5,400、兒童 ¥3,900、學齡前兒童 ¥2,900
     - name: 夕方券（15:00 起）
       priceLines:
         - 成人、長者 ¥2,000

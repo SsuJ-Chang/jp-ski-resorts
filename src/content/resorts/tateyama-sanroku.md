@@ -30,21 +30,22 @@ contact:
     googleMaps: https://maps.app.goo.gl/8DAcQt4BfY2hKivd8
   phone: 076-482-1311
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/13～3/15
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/12 開幕，因積雪不足延期；2027/3/14 結束預定
   hours: 8:00-16:00
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/35505/
+  note: 開幕日待公告，出發前請確認雪況。
+  source: https://www.tateyama36.co.jp/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/35505/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  source: https://www.tateyama36.co.jp/price/
+  note: 學生票適用國高中及大學生，長者為 60 歲以上。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,800
+        - 成人：平日 ¥5,000／假日 ¥5,400
         - 小學生：¥3,000
+        - 學生／長者：平日 ¥4,000／假日 ¥4,400
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0821tk.htm

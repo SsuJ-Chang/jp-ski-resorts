@@ -37,11 +37,37 @@ contact:
     googleMaps: https://maps.app.goo.gl/Fs3Mu6nHGNKuWWBa7
   phone: 0186-82-3311
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/04/26
+  label: 2026-2027
+  operatingPeriod: 2026/12/12 起觀光纜車營業，滑雪開放因積雪不足延期；預計營業至 2027/3/28
   hours: 平日：8:45〜16:00 / 假日：8:45〜16:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33208/
+  source: https://www.aniski.jp/2026/11/30/post-702/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.aniski.jp/ski/
+  note: 長者為 60 歲以上，兒童為小學生；未就學兒童由成人陪同免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥5,000
+        - 長者：¥4,000
+        - 兒童：¥2,000
+    - name: 5 小時券
+      priceLines:
+        - 成人：¥4,500
+        - 長者：¥3,500
+        - 兒童：¥1,500
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥4,000
+        - 長者：¥3,200
+        - 兒童：¥1,300
+    - name: 春滑 1 日券
+      priceLines:
+        - 成人：¥4,000
+        - 長者：¥3,200
+        - 兒童：¥1,300
 snowWeather:
   title: 森吉山阿仁積雪與天氣
   provider: Weathernews

@@ -36,16 +36,55 @@ contact:
     googleMaps: https://maps.app.goo.gl/7VsDBkRRbBML9nHw5
   phone: 01654-2-1180
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 2026/12/12 開放，預計營業至 2027/3/21
   hours: 平日：週一至週三 9:00〜16:30 / 假日：週六、週日 9:00〜16:30 / 夜滑：週四、週五 16:30〜20:30
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31207/
+  source: https://www.nayoro.co.jp/piyashiri/season/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.nayoro.co.jp/piyashiri/season/
+  note: 成人為高中生以上，長者為 60 歲以上；國中生以下免費，但須支付可退還的 ¥500 IC 卡保證金，國中生需出示學生證。名寄市民、在市內工作或就學者另有優惠。
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0621tk.htm
       deadline: "2027-02-28"
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥4,300
+        - 長者：¥2,900
+        - 名寄市民優惠 成人：¥3,600 / 長者：¥2,300
+    - name: 網路 1 日券
+      priceLines:
+        - 成人：¥3,800
+        - 長者：¥2,400
+    - name: 3 小時券
+      priceLines:
+        - 成人：¥3,700
+        - 長者：¥2,600
+    - name: 1 小時券
+      priceLines:
+        - 成人：¥2,000
+        - 長者：¥1,500
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,300
+        - 長者：¥900
+    - name: 12 點券
+      priceLines:
+        - 成人：¥4,100
+        - 長者：¥3,100
+    - name: 1 回券
+      priceLines:
+        - 成人：¥400
+        - 長者：¥300
+    - name: 雪季券
+      priceLines:
+        - 成人：¥39,500
+        - 長者：¥28,500
+      note: 一般雪季券販售至 1 月 31 日；另有不同期間的雪季券價格。
 snowWeather:
   title: 名寄 Piyashiri 積雪與天氣
   provider: Weathernews

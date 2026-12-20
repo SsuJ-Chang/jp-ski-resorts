@@ -35,11 +35,42 @@ contact:
     googleMaps: https://maps.app.goo.gl/8Ui6YKVvFyFd1NiG8
   phone: 011-376-2611
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/15
+  label: 2026-2027
+  operatingPeriod: 原定 2026/12/19 開放，延至 12/22 以後；結束日期待公布
   hours: 平日：9:00〜21:00 / 假日：9:00〜21:00 / 夜滑：16:00〜21:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31416/
+  source: https://www.dynasty-resort.jp/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.dynasty-resort.jp/lift/
+  note: 成人為國中生以上，兒童為小學生以下；現場僅接受現金。
+  plans:
+    - name: 8 小時券
+      priceLines:
+        - 成人：¥3,000
+        - 兒童：¥2,200
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,600
+        - 兒童：¥1,900
+    - name: 2 小時券
+      priceLines:
+        - 成人：¥2,000
+        - 兒童：¥1,700
+    - name: 夜滑券
+      priceLines:
+        - 成人：¥1,900
+        - 兒童：¥1,600
+    - name: 1 回券
+      priceLines:
+        - 成人：¥500
+        - 兒童：¥400
+    - name: 雪季券
+      priceLines:
+        - 成人：¥26,000
+        - 兒童：¥10,000
+        - 60 歲以上：¥20,000
 snowWeather:
   title: Dynasty Ski Resort 積雪與天氣
   provider: Weathernews

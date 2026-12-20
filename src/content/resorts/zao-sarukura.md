@@ -33,11 +33,34 @@ contact:
     googleMaps: https://maps.app.goo.gl/v13bfcBxW5HtAwRb9
   phone: 023-679-2211
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；結束日期待確認
   hours: 平日：8:30〜17:00 / 假日：8:30〜17:00
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33519/
+  source: https://www.zao-sarukura.co.jp/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.zao-sarukura.co.jp/
+  note: 成人為高中生以上，兒童為國中生以下，長者為 60 歲以上。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥4,500
+        - 長者：¥3,500
+        - 兒童：¥3,000
+    - name: 上午券
+      priceLines:
+        - 成人：¥3,000
+        - 兒童：¥2,000
+    - name: 下午券
+      priceLines:
+        - 成人：¥3,500
+        - 兒童：¥2,500
+    - name: 12 回券
+      priceLines:
+        - 成人：¥4,000
+        - 兒童：¥3,000
 snowWeather:
   title: 藏王猿倉 積雪與天氣
   provider: Weathernews

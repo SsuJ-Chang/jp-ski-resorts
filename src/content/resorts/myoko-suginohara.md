@@ -37,9 +37,9 @@ contact:
   phone: 0255-86-6211
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/19～2027/3/28
+  operatingPeriod: 預定 2026/12/26～2027/3/28
   hours: 8:30～16:00
-  note: 營業期間、時間與開放範圍會受積雪與天候影響，出發前請以官方公告為準。
+  note: 原定 12/19 開放因積雪不足延期至預定 12/26；實際營業請以官方公告為準。
   source: https://www.princehotels.co.jp/ski/myoko/winter/coursemap/
 trailMaps:
 - label: 杉之原雪道圖
@@ -48,10 +48,10 @@ trailMaps:
   url: https://www.princehotels.co.jp/file.jsp?id=205779
   sourceLabel: Myoko Suginohara Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.princehotels.co.jp/ski/myoko/winter/lift/#lift-fee
-  note: 官方票價頁目前仍列示 2025–2026 雪季價格；以下金額依官方現行頁面整理，2026–2027 新季票價待官方更新後確認。票價均含稅，小學生以下免費，長者為 55 歲以上且須出示證明。1 日券使用時間為 8:30～16:00，4 小時券自閘門通過起連續 4 小時有效。
+  note: 2026-2027 票價含稅，小學生以下免費，長者為 55 歲以上且須出示證明；4 小時券從 10:00 起可用，自首次通過閘門起連續 4 小時有效。
   earlyBird:
     - name: 【完美行 WAmazing】斑尾・杉之原共用 5Days Snow Pass
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15611
@@ -59,27 +59,27 @@ tickets:
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥8,000
-        - 會員成人：¥7,200
-        - 長者、國高中生：¥7,400
-        - 會員長者、國高中生：¥6,800
+        - 成人：¥9,000
+        - 會員成人：¥8,200
+        - 長者、國高中生：¥8,400
+        - 會員長者、國高中生：¥7,800
       note: 8:30-16:00
     - name: 4 小時券
       priceLines:
-        - 成人：¥7,200
+        - 成人：¥8,000
         - 會員成人：不適用
-        - 長者、國高中生：¥6,700
+        - 長者、國高中生：¥7,500
         - 會員長者、國高中生：不適用
-      note: 自購票起連續 4 小時有效
+      note: 10:00 起可使用，自首次通過閘門起連續 4 小時有效。
     - name: 2 日券
       priceLines:
-        - 成人：¥15,000
-        - 長者、國高中生：¥13,800
+        - 成人：¥17,000
+        - 長者、國高中生：¥15,800
     - name: 點數券
       priceLines:
-        - 3 點（空中纜車）：成人 ¥2,700 / 長者、國高中生 ¥2,400
-        - 2 點（高速纜車）：成人 ¥1,800 / 長者、國高中生 ¥1,600
-        - 1 點（纜車）：成人 ¥900 / 長者、國高中生 ¥800
+        - 3 點（空中纜車）：成人 ¥3,300 / 長者、國高中生 ¥3,000
+        - 2 點（高速纜車）：成人 ¥2,200 / 長者、國高中生 ¥2,000
+        - 1 點（纜車）：成人 ¥1,100 / 長者、國高中生 ¥1,000
 snowWeather:
   title: 杉之原雪況天氣
   provider: Weathernews

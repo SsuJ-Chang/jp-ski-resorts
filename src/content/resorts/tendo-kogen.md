@@ -34,11 +34,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/yphrx2gBLeFRm6pL6
   phone: 023-657-3628
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/15
+  label: 2026-2027
+  operatingPeriod: 預計 2026/12/26～2027/3/22；3/8 起僅週末與假日營業
   hours: 平日：9:00〜16:30 / 假日：9:00〜16:30 / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33508/
+  source: https://tendokogen.or.jp/winter/price/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://tendokogen.or.jp/winter/price/
+  note: 兒童為 3 歲至小學生，長者為 55 歲以上；開放日纜車免費。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥3,050
+        - 兒童 / 長者：¥2,030
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥2,540
+        - 兒童 / 長者：¥1,620
+    - name: 11 回券
+      priceLines:
+        - 成人：¥2,030
+        - 兒童 / 長者：¥1,320
+    - name: 雪季券
+      priceLines:
+        - 成人：¥20,370
+        - 兒童 / 長者：¥15,270
 snowWeather:
   title: 天童高原 積雪與天氣
   provider: Weathernews

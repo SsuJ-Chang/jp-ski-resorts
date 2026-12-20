@@ -36,11 +36,35 @@ contact:
     googleMaps: https://maps.app.goo.gl/ajMKqeKsNiU8naD1A
   phone: 0229-86-2111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/18 開放，因積雪不足延期；結束日期待確認
   hours: 平日：9:00〜16:30（12/12〜12/26迄は16：00終了） / 假日：9:00〜16:30（12/13〜12/26迄は16：00終了） / 夜滑：2025-2026シーズン 無夜滑營業
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33401/
+  source: https://www.onikoube.com/snow/
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.onikoube.com/green/wp-content/uploads/2026/11/2026-2027%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3.pdf
+  note: 成人、長者與兒童的適用資格請依官方票價公告確認。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥5,000
+        - 長者：¥4,000
+        - 兒童：¥2,500
+    - name: 5 小時券
+      priceLines:
+        - 成人：¥4,000
+        - 長者：¥3,000
+        - 兒童：¥2,000
+    - name: 午後券
+      priceLines:
+        - 成人：¥3,500
+        - 長者：¥2,500
+        - 兒童：¥1,500
+    - name: 11 回券
+      priceLines:
+        - 全年齡：¥4,000
 snowWeather:
   title: Onikoube 積雪與天氣
   provider: Weathernews

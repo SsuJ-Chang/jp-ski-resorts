@@ -32,11 +32,33 @@ contact:
     googleMaps: https://maps.app.goo.gl/EtkP7cKjcoxPznUd8
   phone: 01632-5-1620
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/21～2026/03/09
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；開放日待官方公告，預計營業至 2027/3/7
   hours: 平日：10:00〜15:30(週一休み、週二・週三・週四・週五 10：00〜) / 假日：10:00〜15:30（土・週日 10:00〜) / 夜滑：無
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31308/
+  source: https://www.town.horonobe.lg.jp/www4/section/edu/le009f0000001go7.html
+tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.town.horonobe.lg.jp/www4/section/edu/le009f0000001go7.html
+  note: 官網公布的小人為國中生以下，成人為高中生以上；因無法夜滑，1 日券與雪季券以半價計算。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 成人：¥520
+        - 兒童：¥250
+    - name: 11 回券
+      priceLines:
+        - 成人：¥600
+        - 兒童：¥300
+    - name: 1 回券
+      priceLines:
+        - 成人：¥60
+        - 兒童：¥30
+    - name: 雪季券
+      priceLines:
+        - 成人：¥4,790
+        - 兒童：¥2,390
 snowWeather:
   title: 幌延町東丘 積雪與天氣
   provider: Weathernews

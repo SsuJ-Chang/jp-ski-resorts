@@ -35,11 +35,23 @@ contact:
     googleMaps: https://maps.app.goo.gl/bw4yuCpcUykjQEQDA
   phone: 0241-73-2111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/22
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33618/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/22
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://www.nango-ski.com/information/3767/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.nango-ski.com/lift/
+  note: 未就學兒童免費；不同年齡票種購買時須出示證明。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 19～29 歲：¥4,500
+        - 30～49 歲：¥5,500
+        - 50 歲以上：¥5,000
+        - 國高中生：¥3,000
+        - 小學生：¥2,500
   earlyBird:
     - name: 【完美行 WAmazing】纜車1日券（19~29歲）
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F16363

@@ -34,11 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/27xHNwNCYvTxxWGB7
   phone: 0158-42-4536
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/04/05
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/26 開放至 2027 年 4 月上旬，實際依雪況調整
   hours: 平日：9:00〜20:00（3 月為、10:00〜20:00 詳細は、公式HPをご確認下さい） / 假日：9:00〜17:00（詳細は、公式HPをご確認下さい） / 夜滑：16:00〜20:00（夜滑營業日については公式HPをご確認下さい）
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31710/
+  source: https://engaru-mori-no-okhotsk.jp/news/2026/11/26/8848/
 snowWeather:
   title: Engaru Rock Valley 積雪與天氣
   provider: Weathernews

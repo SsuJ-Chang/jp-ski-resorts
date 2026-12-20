@@ -41,10 +41,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/FLSpyawcH3hfDueq9
   phone: 0575-72-7000
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/6～2026/4/26，實際依積雪與官方公告調整
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/11 開幕，兩度延期至 12/26 目標～2027/4/25 預定
   hours: 全日 8:00-16:30
-  note: 官方 TAKASU MOUNTAINS 頁面列出 2025-2026 預定營業期間與基本資料。
+  note: 12/26 為開幕目標，實際仍依積雪與官方公告調整。
   source: https://www.takasumountains.com/ski/
 trailMaps:
 - label: 高鷲滑雪公園 / Dynaland 雪場圖
@@ -53,7 +53,7 @@ trailMaps:
   url: https://www.takasu.gr.jp/assets/img/gelande/map25-26.jpg
   sourceLabel: Takasu Snow Park Official
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://www.takasumountains.com/lift/
   note: TAKASU MOUNTAINS 6 雪場共通券摘要；全山共通券不含 Dynaland 與鷲岳夜滑，IC 卡押金另計 ¥500。
@@ -76,23 +76,23 @@ tickets:
   plans:
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 1 日券
       priceLines:
-        - 成人 / ¥6,500
+        - 成人 / ¥6,900
         - 兒童（小學生以下） / ¥3,800
-        - 銀髮族（60 歲以上） / ¥5,500
+        - 銀髮族（60 歲以上） / ¥5,900
         - 中高生（13～18 歲） / ¥4,500
       note: 僅限通過閘門當日有效，可在高鷲滑雪公園、Dynaland、鷲岳、White Pia 高鷲與蛭野高原購買；郡上ヴァカンス村可使用但不販售。需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用，Dynaland 與鷲岳需另購夜滑券。
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 2 日券
       priceLines:
-        - 成人 / ¥11,800
+        - 成人 / ¥12,600
         - 兒童（小學生以下） / ¥6,900
-        - 銀髮族（60 歲以上） / ¥10,500
+        - 銀髮族（60 歲以上） / ¥11,300
         - 中高生（13～18 歲） / ¥8,500
       note: 整個雪季有效，可跨日使用；適用 6 個高鷲地區雪場。需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用，Dynaland 與鷲岳需另購夜滑券。
     - name: TAKASU MOUNTAINS 6 雪場共通券 / 3 日券
       priceLines:
-        - 成人 / ¥17,100
+        - 成人 / ¥18,300
         - 兒童（小學生以下） / ¥10,000
-        - 銀髮族（60 歲以上） / ¥15,500
+        - 銀髮族（60 歲以上） / ¥16,700
         - 中高生（13～18 歲） / ¥12,800
       note: 整個雪季有效，可跨日使用；適用 6 個高鷲地區雪場。需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用，Dynaland 與鷲岳需另購夜滑券。
 snowWeather:

@@ -33,12 +33,30 @@ contact:
     googleMaps: https://maps.app.goo.gl/c2XtQns22X659sJx5
   phone: 0761-67-1426
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季已結束；2026-2027 雪季請待官方公告
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/20 開幕，因積雪不足延期；2027/3/21 結束預定
   hours: 營業開始日至 2 月底為週二至週六 8:30-21:00、週日 8:30-17:00；3 月起若有積雪則 16:00-21:00
   nightSkiingHours: 週二至週六夜間營業至 21:00，實際依官方營業日曆與雪況調整
   note: 週一休業；若週一為假日，隔週二休業。實際開放日請以官方營業日曆為準。
   source: https://komatsu-ccf.com/sports/ookuradake_kogen_ski_resort/guide/
+tickets:
+  season: 官方公布票價（雪季未標示）
+  currency: JPY
+  source: https://komatsu-ccf.com/sports/ookuradake_kogen_ski_resort/guide/
+  note: 官方價目表未標示適用雪季；學生票適用大學生以下，高中生與大學生須出示學生證。
+  plans:
+    - name: 1 日券
+      priceLines:
+        - 一般：¥4,000
+        - 大學生以下：¥2,800
+    - name: 4 小時券
+      priceLines:
+        - 一般：¥3,000
+        - 大學生以下：¥2,000
+    - name: 夜滑券
+      priceLines:
+        - 一般：¥2,000
+        - 大學生以下：¥1,500
 trailMaps:
 - label: 大倉岳高原雪道與設施資訊
   language: 日本語

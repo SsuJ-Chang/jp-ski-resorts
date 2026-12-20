@@ -36,16 +36,16 @@ contact:
     googleMaps: https://maps.app.goo.gl/3VbcqA1RBNsTWCPa7
   phone: 0154-67-2881
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/25～2026/4/5
+  label: 2026-2027
+  operatingPeriod: 預定 2026/12/25～2027/3/31，實際依雪況調整
   hours: 平日：9:00〜16:00 假日：9:00〜16:00 夜滑：無
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
-  source: https://weathernews.jp/ski/spot/31901/
+  note: 實際營運會受積雪、天候與官方公告影響。
+  source: https://akan-ski.com/2026/12/09/2026-2027-season-opening-date-decided/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
-  source: https://weathernews.jp/ski/spot/31901/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠、IC 卡或保證金請以官方最新公告為準。
+  source: https://akan-ski.com/tickets-passes/
+  note: 成人為高中生以上，兒童為國中生以下，長者為 60 歲以上；雪季券另收可退還的 IC 卡保證金 ¥500。
   plans:
     - name: 1 日券
       priceLines:
@@ -56,6 +56,14 @@ tickets:
       priceLines:
         - 成人：¥3,000
         - 兒童：¥1,700
+    - name: 4 小時券
+      priceLines:
+        - 成人：¥3,000
+        - 兒童：¥1,700
+    - name: 20 小時券
+      priceLines:
+        - 成人：¥16,000
+        - 兒童：¥8,400
     - name: 季票
       priceLines:
         - 成人：¥35,000

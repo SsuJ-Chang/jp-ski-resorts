@@ -35,11 +35,26 @@ contact:
     googleMaps: https://maps.app.goo.gl/2FofFbriwm6eo9Cj7
   phone: 0238-55-2236
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/11/24～2026/05/06
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33506/
+  label: 2026-2027
+  operatingPeriod: 2026/11/27 試營運、11/28 正式開放，預計營業至 2027/5/5
+  note: 實際開放日與營業範圍請以官方最新公告為準。
+  source: https://www.winter.tengendai.jp/
 tickets:
+  season: 2026-2027
+  currency: JPY
+  source: https://www.winter.tengendai.jp/rental-rates
+  note: 1 日護照包含纜車及登山纜車；學生為國中以上在學者，長者為 60 歲以上。
+  plans:
+    - name: 1 日護照
+      priceLines:
+        - 成人：¥6,000
+        - 學生 / 長者：¥4,900
+        - 小學生：¥4,600
+    - name: 雪季券
+      priceLines:
+        - 成人：¥70,000
+        - 學生 / 長者：¥58,000
+        - 小學生：¥50,000
   earlyBird:
     - name: SURF&SNOW
       url: https://surfsnow.jp/guide/htm/r0211tk.htm
