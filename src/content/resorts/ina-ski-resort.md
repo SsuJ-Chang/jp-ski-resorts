@@ -35,23 +35,23 @@ contact:
     googleMaps: https://maps.app.goo.gl/VVavyE396TRx8bmB7
   phone: 0265-73-8855
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/22
+  label: 2026-2027
+  operatingPeriod: 開放日延期未定～2027/3/22（預定）
   hours: 平日 9:00〜16:00；週末及國定假日 8:30〜17:00；夜滑依日程 17:00 或 18:00〜21:00；Long Night Ski 可至 23:00
   nightSkiingHours: 平日 18:00〜21:00；週末及國定假日 17:00〜21:00；Long Night Ski 日程 17:00〜23:00
-  note: 營業期間參考長野伊那谷觀光局與公開資訊；實際營業日、夜滑日程與最終搭乘時間請以官方公告與夜滑 calendar 為準。
+  note: 原定 12/19 開放，因氣溫偏高與造雪不足延期，開放日期待公告。
   source: https://www.inadanikankou.jp/spot/page/id%3D2287
 tickets:
-  season: 2025-2026
+  season: 2026-2027（部分票種沿用前季）
   currency: JPY
   source: https://inaski.com/price
-  note: 官方票價頁以圖片表格公布主要 lift ticket，以下依官方票價頁與 2025-2026 表格整理。兒童為國中三年級以下，樂齡 為 55 歲以上且需出示證明；午後券與 Super 午後券 11:30 起販售。
+  note: 成人與兒童 1 日券及成人季票依 2026-2027 官方公告；其他票價仍為 2025-2026 參考，尚待確認。兒童為國中三年級以下，樂齡為 55 歲以上。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,900
-        - 兒童：¥2,900
-        - 樂齡：¥3,800
+        - 成人：¥5,100
+        - 兒童：¥3,000
+        - 樂齡：¥3,800（前季參考）
       note: 可用時間為平日 9:00〜16:00、週末及國定假日 8:30〜17:00。
     - name: 上午券
       priceLines:

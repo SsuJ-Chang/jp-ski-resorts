@@ -34,10 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/sNusQxuPDFYxn75x8
   phone: 0266-66-2932
 season:
-  label: 2025-2026
+  label: 2026-2027
+  operatingPeriod: 2026/12/26（預定開放）～2027/3/22（預定）
   hours: 平日 9:00〜15:50；週末及國定假日 9:00〜16:20
-  nightSkiingHours: 2026/1/10-2/21 的每週六 18:00〜20:20
-  note: 官網目前公開的票價與夜滑資訊為 2025-2026 雪季；下一雪季的營業日期與票價尚待官方公告。
+  nightSkiingHours: 2027/1/9-2/20 的每週六 18:00〜20:20
+  note: 原定 12/19 開放，因氣溫偏高延期至 12/26；實際營業依雪況調整。
   source: https://fujimikogen-ski.jp/guide/charge.html
 trailMaps:
   - label: 富士見高原雪道介紹
@@ -46,36 +47,36 @@ trailMaps:
     url: https://fujimikogen-ski.jp/skislope.html
     sourceLabel: 富士見高原滑雪場官方網站
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://fujimikogen-ski.jp/guide/charge.html
-  note: 官網目前公開為 2025-2026 雪季票價；成人為國中生以上、兒童為 3 歲至小學生、長者為 60 歲以上。下一雪季票價請待官方公告。
+  note: 成人為國中生以上、兒童為 3 歲至小學生、長者為 60 歲以上。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥4,500
+        - 成人：¥5,000
         - 兒童：¥3,400
-        - 長者：¥3,800
+        - 長者：¥4,400
       note: 平日 9:00〜15:50；週末及國定假日 9:00〜16:20。
     - name: 上午 / 下午券
       priceLines:
-        - 成人：¥3,800
+        - 成人：¥4,400
         - 兒童：¥3,000
-        - 長者：¥3,600
+        - 長者：¥4,000
       note: 上午券 9:00〜13:00；下午券平日至 15:50、週末及國定假日至 16:20。
     - name: 親子雙人 1 日券
       priceLines:
-        - 成人 1 名＋小學生以下兒童 1 名：¥7,000
+        - 成人 1 名＋小學生以下兒童 1 名：¥7,500
     - name: 活力長者日 1 日券
       priceLines:
-        - 長者：¥2,500
+        - 長者：¥2,700
       note: 每週二、週四適用。
     - name: 夜滑券
       priceLines:
-        - 成人：¥2,000
-        - 長者：¥1,700
+        - 成人：¥2,200
+        - 長者：¥2,000
         - 兒童：¥1,500
-      note: 2026/1/10-2/21 的每週六 18:00〜20:20，僅開放 Center 雪道與第 3 Pair 纜車。
+      note: 2027/1/9-2/20 的每週六 18:00〜20:20，僅開放 Center 雪道與第 3 Pair 纜車。
 snowWeather:
   title: 富士見高原雪況預報
   provider: Weathernews

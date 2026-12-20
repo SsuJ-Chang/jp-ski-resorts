@@ -35,32 +35,32 @@ contact:
     googleMaps: https://maps.app.goo.gl/5JsB1uoPLe6PFvsJ7
   phone: 0265-83-4000
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/3/1
+  label: 2026-2027
+  operatingPeriod: 2026/12/25～2027/3/7（預定）
   hours: 平日、週末及國定假日 8:30〜16:00
   note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
   source: https://komaganeski.com/price/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://komaganeski.com/price/
-  note: 2025-2026 雪季官方票價。U-20 為未滿 20 歲，長者為 60 歲以上，兒童為小學生以下；5 小時券自發券起計算。
+  note: U-20 為未滿 20 歲，長者為 60 歲以上，兒童為小學生以下。
   plans:
     - name: 1 日券
       priceLines:
         - 成人：¥4,400
-        - U-20、長者：¥4,100
-        - 兒童：¥3,300
-    - name: 5 小時券
+        - U-20、長者：¥4,000
+        - 兒童：¥2,500
+    - name: 上午券或下午券
       priceLines:
-        - 成人：¥4,000
-        - U-20、長者：¥3,600
-        - 兒童：¥2,800
+        - 成人：¥3,500
+        - U-20、長者：¥3,000
+        - 兒童：¥2,000
     - name: 3 小時套票
       priceLines:
-        - 成人、U-20、長者：¥4,900
-        - 兒童：¥3,900
-      note: 包含纜車 3 小時與租借全套 3 小時；可加購 2 小時，¥2,500。
+        - 成人、U-20、長者：¥5,500
+        - 兒童：¥4,200
+      note: 包含纜車 3 小時與租借全套 3 小時；可加購 2 小時，成人 ¥3,000、兒童 ¥2,000。
     - name: 12 次券
       priceLines:
         - 全年齡共用：¥4,400
@@ -71,13 +71,13 @@ tickets:
       note: 僅限購買當日使用。
     - name: 一日空手套票
       priceLines:
-        - 成人、U-20、長者：¥10,800
-        - 兒童：¥8,800
-      note: 包含 1 日纜車券、1 日租借全套與 ¥1,000 餐券。
+        - 成人：¥9,900
+        - 兒童：¥7,700
+      note: 包含 1 日纜車券與租借全套。
     - name: わくわくランド入場券
       priceLines:
         - 每人：¥1,000
-      note: 可使用樂輕帶、雪橇與彈跳床，陪同者亦須購票。租借雪橇 ¥800。
+      note: 前季參考票價；本季價格請確認官方公告。
 snowWeather:
   title: 駒根高原雪況預報
   provider: Weathernews

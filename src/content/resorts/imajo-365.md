@@ -28,21 +28,25 @@ contact:
     googleMaps: https://maps.app.goo.gl/SuFrZ416TEztWQBHA
   phone: 0778-45-1115
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/20～3/15
+  label: 2026-2027
+  operatingPeriod: 2026/12/26（預定開放）～結束日期待公告
   hours: 8:30-16:30
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
+  note: 開放日期依積雪調整，結束日期待公告。
   source: https://weathernews.jp/ski/spot/35704/
 tickets:
-  season: 2025-2026
+  season: 官方公布票價（雪季未標示）
   currency: JPY
   source: https://weathernews.jp/ski/spot/35704/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  note: 官網一般票價未標示雪季；成人為國中生以上、兒童為小學生以下、長者為 60 歲以上。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥5,000
-        - 小學生：¥3,500
+        - 成人：平日 ¥3,000、週末假日及年末年始 ¥3,500
+        - 兒童、長者：平日 ¥2,500、週末假日及年末年始 ¥3,000
+    - name: 上午券或下午券
+      priceLines:
+        - 成人：平日 ¥2,000、週末假日及年末年始 ¥2,500
+        - 兒童、長者：平日 ¥1,500、週末假日及年末年始 ¥2,000
 snowWeather:
   title: 今庄 365雪況天氣
   provider: Weathernews

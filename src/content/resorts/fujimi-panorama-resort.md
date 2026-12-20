@@ -32,16 +32,16 @@ contact:
     googleMaps: https://www.google.com/maps/search/?api=1&query=Fujimi%20Panorama%20Resort
   phone: 0266-62-5666
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/4/5
+  label: 2026-2027
+  operatingPeriod: 開放日延期未定～2027/4/4（預定）
   hours: 平日 8:30-16:30、假日 8:00-16:30
-  note: 營業期間與開放雪道會依積雪、天候與官方公告調整。
+  note: 原定 12/12 開放，延期至 12/19 後再次延期；新開放日待公告。
   source: https://weathernews.jp/ski/spot/34836/
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://weathernews.jp/ski/spot/34836/
-  note: 主要票種依 2025-2026 公開雪場資料整理；兒童（學齡前）、開幕期間優惠與完整票價請以官方為準。
+  note: 小學生適用兒童票，未就學兒童纜車免費；60 歲以上適用長者票，中高中生另有優惠。
   earlyBird:
     - name: 【完美行 WAmazing】【限量 5,000 張｜最多 66 折特惠價】22 座滑雪場共通纜車 1 日券
       url: https://af-wamazing.catsys.jp/c5e3c193y273353e/cl/?bId=e1f9P296&bannerNum=LB&param3=https%3A%2F%2Ftw.wamazing.com%2Fsnow%2Fitems%2F15083
@@ -65,9 +65,13 @@ tickets:
         - 長者：¥5,100
     - name: 箱型纜車 1 回券
       priceLines:
-        - 成人：¥2,300
-        - 兒童：¥1,100
-        - 長者：¥2,300
+        - 成人：¥2,400
+        - 兒童：¥1,200
+        - 長者：¥2,400
+    - name: 中高中生 1 日券
+      priceLines:
+        - 中高中生：¥4,000
+      note: 須出示學生證等身分證明。
 snowWeather:
   title: 富士見 Panorama Resort 雪況天氣
   provider: Weathernews

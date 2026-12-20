@@ -31,21 +31,24 @@ contact:
     googleMaps: https://maps.app.goo.gl/STj2w5rStGnBdEdN9
   phone: 0779-78-2651
 season:
-  label: 2025-2026
-  operatingPeriod: 2025-2026 雪季：12/27～3/15
+  label: 2026-2027
+  operatingPeriod: 2026/12/26（預定開放）～結束日期待公告
   hours: 8:30-16:30
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料，仍請以官方最新公告為準。
+  note: 開放日期依積雪調整，結束日期待公告。
   source: https://weathernews.jp/ski/spot/35703/
 tickets:
-  season: 2025-2026
+  season: 官方公布票價（雪季未標示）
   currency: JPY
   source: https://weathernews.jp/ski/spot/35703/
-  note: 主要票種摘要取自公開雪場資料；實際販售條件、優惠與停車費請以官方公告為準。
+  note: 官網票價未標示雪季；成人為國中生以上，兒童為小學生以下，長者為 50 歲以上，3 歲以下免費。
   plans:
     - name: 1 日券
       priceLines:
-        - 成人：¥3,000
-        - 國中生以下：¥2,000
+        - 成人：平日 ¥3,000、週末假日及年末年始 ¥4,000
+        - 兒童、長者：平日 ¥2,600、週末假日及年末年始 ¥3,000
+    - name: 上午券或下午券
+      priceLines:
+        - 全年齡：平日 ¥2,300、週末假日及年末年始 ¥2,600
 snowWeather:
   title: 九頭龍雪況天氣
   provider: Weathernews

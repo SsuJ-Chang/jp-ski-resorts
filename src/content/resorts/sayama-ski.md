@@ -31,11 +31,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/9DYDRQG4iRtA3WED7
   phone: 04-2922-1384
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/10/31～2026/03/29
+  label: 2026-2027
+  operatingPeriod: 2026/10/30～2027/3/28
   hours: 10:00〜21:00（部分日期至 18:00）
   nightSkiingHours: 18:00〜21:00
-  note: 2025-2026 雪季營業期間與票券可用時間依 公開資訊整理；實際開放日與營業時間請以官方公告為準。
+  note: 部分日期縮短營業或有活動包場，請以官方公告為準。
   source: https://surfsnow.jp/guide/htm/r0778s.htm
 trailMaps:
 - label: 狹山 資料雪道資訊
@@ -44,27 +44,27 @@ trailMaps:
   url: https://surfsnow.jp/guide/htm/r0778gc1.htm
   sourceLabel: SURF&SNOW
 tickets:
-  season: 2025-2026
+  season: 2026-2027
   currency: JPY
   source: https://surfsnow.jp/guide/htm/r0778gc2.htm
-  note: 2025/26 雪季票價摘要；High Season 價格適用日與實際販售條件請以官方與購票頁公告為準。
+  note: 特定日價格及販售條件請以官方公告為準；2 歲以下免費。
   plans:
     - name: One Day Ticket
       priceLines:
         - 國中生以上：¥4,000
-        - 國中生以上 High Season：¥4,500
+        - 國中生以上特定日：¥4,800
         - 3 歲至小學生：¥1,000
-      note: 可用時間 10:00〜21:00，部分日期至 18:00。
+      note: 可用時間 10:00〜21:00，部分日期縮短營業。
     - name: Afternoon Ticket
       priceLines:
         - 國中生以上：¥3,000
-        - 國中生以上 High Season：¥3,500
+        - 國中生以上特定日：¥3,800
       note: 可用時間 14:00〜21:00。
     - name: Night Ticket
       priceLines:
-        - 國中生以上：¥2,000
-        - 國中生以上 High Season：¥2,500
-      note: 可用時間 18:00〜21:00。
+        - 國中生以上：¥2,500
+        - 國中生以上特定日：¥3,000
+      note: 可用時間 17:00〜21:00。
     - name: 入場券（Snow Park / 觀覽）
       priceLines:
         - 國中生以上：¥1,200
