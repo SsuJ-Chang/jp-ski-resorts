@@ -1,74 +1,72 @@
 ---
 name: jp-ski-resort-data
-description: Project-local rules for creating, updating, and normalizing Japanese ski resort content in this repository.
+description: 本專案新增、更新及整理日本滑雪場內容時使用的規則。
 ---
 
-# JP Ski Resort Data
+# 日本滑雪場資料
 
-Use this project-local skill together with the global `jp-ski-resort-data` skill when editing resort content.
+編輯滑雪場內容時，請同時使用此專案內的 skill 與全域 `jp-ski-resort-data` skill。
 
-Repo-specific override:
+## 本專案的優先規則
 
-- Resort entries no longer use a top-level `sources` field.
-- If the global skill mentions adding `sources`, ignore that part for this repository.
-- Keep provenance in schema-supported URL fields such as `season.source`, `tickets.source`, `snowWeather.url`, `courses.courseInfoPage`, and relevant `links.*` values.
+- 滑雪場資料不再使用頂層 `sources` 欄位。若全域 skill 要求新增此欄位，本專案應忽略該要求。
+- 資料來源應記錄在 schema 支援的 URL 欄位，例如 `season.source`、`tickets.source`、`snowWeather.url`、`courses.courseInfoPage` 和相關的 `links.*`。
 
-Primary references:
+## 主要參考文件
 
 - `DATA_SCHEMA.md`
 - `RESORT_ENTRY_EXAMPLE.md`
 - `src/content.config.ts`
 - `skills/jp-ski-resort-data/rules/coordinates.md`
 
-Research source priority:
+## 資料來源優先順序
 
-- Treat Japan Ski Guide Traditional Chinese (`https://japan-skiguide.com/tw/`) as an important source for resort research, especially Traditional Chinese resort names, summaries, access context, and course/resort basics.
-- When researching current or static resort data, check Japan Ski Guide alongside official resort pages and other trusted sources; prefer official sources for operational facts such as season dates, tickets, lift status, and business hours.
+- 將 Japan Ski Guide 繁體中文版（`https://japan-skiguide.com/tw/`）列為重要參考來源，特別是滑雪場繁體中文名稱、簡介、交通背景及雪道、滑雪場基本資料。
+- 查詢目前或靜態的滑雪場資料時，除了 Japan Ski Guide，也應查閱滑雪場官網及其他可信來源。營業日期、票價、纜車狀態及營業時間等營運資訊，以官方來源優先。
 
-YAML quoting rules:
+## YAML 引號規則
 
-- Keep frontmatter readable and consistent by removing unnecessary quotes from ordinary plain-text values.
-- Unquoted values are appropriate for ordinary names, ids, region keys, prefectures, tags, enum values, and ordinary descriptions when they do not contain YAML-sensitive syntax.
-- Keep quotes around values that could be interpreted as dates, numbers, booleans, nulls, or other YAML types. This includes season labels such as `2025-2026`, date ranges, display timestamps, phone numbers, prices, distances, and other values that must remain strings.
-- Keep quotes around text containing YAML-sensitive punctuation or structures, including a colon followed by a space, a comment marker (`#`), flow collection characters (`[]` or `{}`), leading special characters, or content that could be parsed as a mapping or list item.
-- Ordinary URLs may be unquoted when they contain no YAML-sensitive whitespace or punctuation. Quote URLs when their exact content could be ambiguous to the YAML parser.
-- Measurement values with an explicit unit suffix, such as `1,000m` or `20°`, may use unquoted plain scalars when they cannot be parsed as YAML numbers and the schema expects a string.
-- Keep quotes around ticket lines, times, mixed numeric text, and long descriptions when quoting makes their string type or boundaries clearer.
-- Use block scalars such as `|-` or `>` for multiline text instead of wrapping multiline content in ordinary quotes.
-- Do not change the semantic value while normalizing quotes. Quote removal is a formatting cleanup only; preserve names, URLs, numbers, and user-facing copy exactly.
-- Do not force every string to use the same quoting style. Apply the safe plain-scalar rule field by field, and preserve quotes where they protect parsing or clarify that a value is a string.
+- frontmatter 應保持易讀且一致；一般純文字在安全時可移除不必要的引號。
+- 名稱、id、區域鍵值、都道府縣、標籤、列舉值及一般描述，若不含會影響 YAML 解析的語法，可不加引號。
+- 可能被解析成日期、數字、布林值、null 或其他 YAML 型別，而實際必須保留為字串的值，應加上引號；例如雪季標籤 `2025-2026`、日期範圍、顯示用時間、電話號碼、價格和距離。
+- 包含會影響 YAML 解析的標點或結構時，應加上引號，例如冒號後接空白、註解符號（`#`）、行內集合字元（`[]`、`{}`）、開頭的特殊字元，或可能被解析成 mapping 或 list item 的內容。
+- 一般 URL 若不含可能造成解析歧義的空白或標點，可不加引號；否則應加上引號。
+- 帶明確單位且不會被解析成 YAML 數字的量測值，例如 `1,000m` 或 `20°`，若 schema 需要字串，可不加引號。
+- 票價項目、時間、數字與文字混合的內容，以及較長的描述，可保留引號以明確標示字串型別或範圍。
+- 多行文字使用 `|-` 或 `>` 等 block scalar，不要用一般引號包住多行內容。
+- 整理引號只改變格式，不得改變語意；名稱、URL、數值與顯示文字均須原樣保留。逐欄判斷是否能安全省略引號，不必強制所有字串使用相同格式。
 
-Contact address rules:
+## 聯絡地址規則
 
-- Use `contact.address.ja` as the canonical source when normalizing resort addresses.
-- Write Japanese addresses in the common order: `〒postal code prefecture municipality district and block number`.
-- Omit `日本` / `Japan` from displayed Japanese and Traditional Chinese addresses.
-- Translate `address.ja` into `address.zhTw`; do not preserve a conflicting or stale Chinese address when the Japanese source has changed.
-- Preserve address components such as `大字`, `字`, and `丁目` when they appear in the Japanese source, translating them consistently for Traditional Chinese.
-- Keep `address.en` optional until an accurate Romanized address is available; do not invent English addresses by blindly transliterating kanji.
-- Keep phone values as plain YAML strings without unnecessary quotes, for example `phone: 026-000-0000`.
+- 整理地址時，以 `contact.address.ja` 為準。
+- 日文地址依一般順序書寫：`〒郵遞區號 都道府縣 市區町村 地區與番地`。
+- 日文與繁體中文顯示地址省略 `日本`／`Japan`。
+- 依 `address.ja` 翻譯 `address.zhTw`；日文來源變更時，不要保留衝突或過時的中文地址。
+- 日文來源若包含 `大字`、`字`、`丁目` 等組成部分，應保留並以一致方式翻譯成繁體中文。
+- `address.en` 為選填；取得準確的羅馬字地址前，不要單憑漢字音譯編造英文地址。
+- 電話號碼必須維持 YAML 字串；例如 `phone: 026-000-0000` 可不加引號，可能被解析為其他型別時則應加上引號。
 
-Coordinate rules:
+## 座標規則
 
-- Every existing `src/content/resorts/*.md` entry should have `location.latitude` and `location.longitude`.
-- Keep `links.googleMaps` and `contact.address.googleMaps` as Google Maps search URLs based on place-name strings. Do not replace them with latitude/longitude URLs unless the user explicitly requests it.
-- Resort map components should read resort coordinates from resort content whenever possible.
-- Transport hubs, stations, and non-resort map nodes should keep their coordinates in dedicated data files such as `src/data/transportHubs.ts`.
-- Coordinate values are numeric schema fields. Do not add thousands separators or unit text.
+- 每筆既有的 `src/content/resorts/*.md` 資料都應包含 `location.latitude` 和 `location.longitude`。
+- `links.googleMaps` 與 `contact.address.googleMaps` 應維持以地點名稱搜尋的 Google Maps URL；除非使用者明確要求，否則不要改成經緯度 URL。
+- 滑雪場地圖元件應盡可能讀取滑雪場資料中的座標。
+- 交通樞紐、車站及非滑雪場的地圖節點，應將座標放在專用資料檔案，例如 `src/data/transportHubs.ts`。
+- 座標是 schema 數值欄位，不要加入千分位符號或單位文字。
 
-Access and transport rules:
+## 交通規則
 
-- `access.fromTokyo`, `access.fromOsaka`, `access.fromNagoya`, `access.fromSapporo`, and `access.fromAirport` are origin-based non-driving routes. Use them for railways, buses, official shuttle buses, and other public-transport connections from the named origin.
-- `access.publicTransit` is for non-driving routes that do not fit a major origin group, especially the local connection from a nearby station, bus stop, or transport hub to the resort. Use it for a resort's general public-transport access rather than inventing a city origin.
-- Do not duplicate the same route in an origin-based field and `publicTransit`. Choose the field that best describes the route's starting point; a local station-to-resort connection belongs in `publicTransit` unless it is presented as part of a complete city-to-resort itinerary.
-- `access.car` is the only place for self-driving information, including expressway exits, driving times, parking, winter tyres, snow chains, and road cautions. Do not put a self-driving route in any `from*` or `publicTransit` field.
-- A taxi may appear as a last-mile step in a non-driving route, but a taxi-only itinerary should be labelled clearly; do not describe it as a railway or bus route.
-- Keep `access.*[].estimatedTime` limited to the compact time shown in the route badge. Put transfers, seasonal schedules, reservations, and road conditions in `note`.
+- `access.fromTokyo`、`access.fromOsaka`、`access.fromNagoya`、`access.fromSapporo`、`access.fromAirport` 用於從指定出發地搭乘鐵路、公車、官方接駁車等非自行開車路線。
+- `access.publicTransit` 用於不適合歸入主要出發地的非自行開車路線，尤其是附近車站、公車站或交通樞紐到滑雪場的接駁；一般大眾運輸交通資訊應放在此處，不要虛構城市出發地。
+- 同一路線不要同時放在出發地欄位和 `publicTransit`。依路線起點選擇最適合的欄位；車站到滑雪場的接駁應放在 `publicTransit`，除非它是完整城市出發行程的一部分。
+- 自行開車資訊只能放在 `access.car`，包括交流道、車程、停車、雪胎、雪鏈及道路注意事項；不要放進 `from*` 或 `publicTransit`。
+- 非自行開車路線的最後一段可以搭乘計程車；若全程僅搭計程車，應清楚標示，不要描述成鐵路或公車路線。
+- `access.*[].estimatedTime` 只放路線標籤上顯示的精簡時間；轉乘、季節性班次、預約與路況資訊放在 `note`。
 
-Ticket formatting rules:
+## 票券格式規則
 
-- Follow the Hakuba Goryu-style flat structure: one `tickets.plans[]` item is one ticket type, and each `priceLines[]` item is one readable price category or pricing unit.
-- Prefer one category per line with a colon, for example `成人：¥5,300`, `長者：¥4,500`, and `小學生：¥1,800`. Split weekday/holiday or area-specific prices into separate lines or separate plans when that improves readability.
-- Use the site-wide Traditional Chinese category terms `成人`, `兒童`, `小學生`, `國中生`, `高中生`, and `長者`. Translate `Senior` and `シニア` as `長者`; do not use `樂齡` or `年長者` as ticket category labels.
-- Keep official product names when they are proper names, but translate explanatory ticket text into Traditional Chinese. Do not leave mixed labels such as `大人 / Senior / 小學生`.
-- Use `、` when one `priceLines` item genuinely needs multiple labels, and use spaces around `/` and `~` in display text. Use thousands separators in prices.
+- 採用 Hakuba Goryu 的扁平結構：每個 `tickets.plans[]` 項目代表一種票券，每個 `priceLines[]` 項目代表一個易讀的價格類別或計價單位。
+- 優先每行一個類別並使用冒號，例如 `成人：¥5,300`、`長者：¥4,500`、`小學生：¥1,800`。若可提高可讀性，將平日／假日或不同區域的價格拆成多行或多個方案。
+- 全站票價類別使用 `成人`、`兒童`、`小學生`、`國中生`、`高中生`、`長者`。`Senior` 和 `シニア` 譯為 `長者`，票價類別不要使用 `樂齡` 或 `年長者`。
+- 專有商品名稱保留官方名稱，票券說明文字翻譯成繁體中文；不要留下 `大人 / Senior / 小學生` 這類混合標籤。
+- 同一個 `priceLines` 項目確實需要多個標籤時使用 `、`；顯示文字中的 `/` 和 `~` 前後留空格，價格使用千分位符號。

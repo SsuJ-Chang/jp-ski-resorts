@@ -1,61 +1,25 @@
-# Agent Guide
+# Agent 工作指南
 
-This file defines how AI tools should work in this repository.
+本文件說明 Codex 在本專案的工作方式。
 
-## Project Boundary
+## 專案範圍
 
-The project is a static-first Traditional Chinese site for Japanese ski resort information.
+本專案是以靜態內容為主的日本滑雪場繁體中文資訊網站。未經明確決定，不要加入：
 
-Do not add these without an explicit decision:
+- 後端伺服器、資料庫、身分驗證、使用者帳號或管理後台
+- 付費雲端相依服務或執行階段 API 依賴
+- 網頁爬蟲或雪況、纜車、票券、天氣、交通的即時同步
+- 嵌入式 Google Maps、Leaflet、MapLibre 或圖磚地圖服務
 
-- Backend server
-- Database
-- Authentication
-- User accounts
-- Admin dashboard
-- Paid cloud dependency
-- Runtime API dependency
-- Web scraper
-- Real-time snow, lift, ticket, weather, or transit sync
-- Embedded Google Maps, Leaflet, MapLibre, or tile-based map service
+## 工作規則
 
-## Tool Responsibilities
+- 要求 AI 工具修改檔案前，先檢查 `git status`，並保留既有變更。
+- 除非明確要求，UI 工作不得修改資料結構；資料結構與資料工作不得重新設計 UI。
+- 絕不提交 `.local-ai/`。
 
-Use Codex for:
+## 驗證
 
-- Project documentation
-- Data schema
-- Content model
-- TypeScript types
-- Astro content collections
-- Resort data files
-- Validation scripts
-- GitHub Pages configuration
-- Build and typecheck tasks
-- Small refactors
-
-Use Antigravity for:
-
-- Home page layout
-- Region guide UI
-- Resort card design
-- Resort detail page layout
-- Responsive design
-- Visual iteration
-- UX flow
-
-## Safety Rules
-
-- Only one AI tool should modify files at a time.
-- Commit before switching tools when possible.
-- Always check `git status` before asking an AI tool to modify files.
-- UI work should not change the data schema unless explicitly requested.
-- Schema and data work should not redesign UI unless explicitly requested.
-- Never commit `.local-ai/`.
-
-## Validation
-
-- Run `npm run check` before committing code, content model, schema, SEO, sitemap, metadata, or CI changes.
-- `npm run check` runs `npm run build` and then `npm run seo:audit`.
-- Run `npm run seo:audit` only after a successful build, because it audits the generated `dist/` output.
-- For documentation-only changes, validation can be skipped, but mention that it was skipped.
+- 提交程式碼、內容模型、資料結構、SEO、sitemap、中繼資料或 CI 變更前，執行 `npm run check`。
+- `npm run check` 會先執行 `npm run build`，再執行 `npm run seo:audit`。
+- 僅在建置成功後執行 `npm run seo:audit`，因為它會檢查產生的 `dist/`。
+- 僅修改文件時可略過驗證，但須在回覆中說明。
