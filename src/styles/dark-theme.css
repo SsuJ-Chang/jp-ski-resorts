@@ -296,9 +296,8 @@ html[data-theme='blue-night'] body {
 html[data-theme='blue-night'] body :is(
   .info-panel, .footer-page-card, .resort-card, .ski-area-card,
   .course-card, .course-level-section, .empty-state, .filter-menu__panel,
-  .filter-menu__footer, .prefecture-link-card, .access-card, .ticket-card,
-  .weather-summary div, .weather-table th, .weather-table td,
-  .external-guide-card, .ski-area-position-map, .ski-area-position-map__node
+  .filter-menu__footer, .prefecture-link-card,
+  .ski-area-position-map, .ski-area-position-map__node
 ) {
   border-color: var(--night-border);
   background: var(--night-surface);
@@ -308,9 +307,7 @@ html[data-theme='blue-night'] body :is(
 
 /* Nested content uses explicit semantic layers instead of inheriting its parent's surface. */
 html[data-theme='blue-night'] body :is(
-  .access-card, .ticket-card, .course-card,
-  .prefecture-group .prefecture-link-card, .info-panel .resort-card,
-  .weather-summary div, .weather-table th, .weather-table td
+  .course-card, .prefecture-group .prefecture-link-card, .info-panel .resort-card
 ) {
   border-color: var(--night-border-strong);
   background: var(--night-surface-raised);
@@ -340,8 +337,7 @@ html[data-theme='blue-night'] body :is(
   .page-heading p:not(.eyebrow), .thanks-lead, .privacy-hero p:not(.eyebrow),
   .contact-hero p:not(.eyebrow), .about-hero p:not(.eyebrow),
   .footer-page-card__description, .resort-card p, .ski-area-card p,
-  .ski-area-hero p, .content-body, .fact-list dd, .access-steps,
-  .course-card p, .info-panel p, .empty-state p, .detail-hero__names
+  .ski-area-hero p, .course-card p, .info-panel p, .empty-state p
 ) {
   color: var(--night-text);
 }
@@ -350,19 +346,14 @@ html[data-theme='blue-night'] body :is(
   .footer-page-card__eyebrow, .thanks-note, .resort-list-summary,
   .resort-card__meta, .ski-area-card__footer, .ski-area-hero .ski-area-meta,
   .ski-area-meta__label, .ski-area-map-note, .section-count,
-  .detail-hero__names span, .fact-list dt, .panel-note, .resource-list span,
-  .resource-provider, .access-card__origin, .access-card__note,
-  .ticket-card ul, .ticket-card small, .weather-summary span,
-  .weather-table th, .weather-updated, .subsection-title,
-  .course-level-count, .course-facts dt, .ski-area-position-map__direction,
-  .elevation-mountain__drop, .filter-menu__header span
+  .subsection-title, .course-level-count, .course-facts dt,
+  .ski-area-position-map__direction, .filter-menu__header span
 ) {
   color: var(--night-muted);
 }
 
 html[data-theme='blue-night'] body :is(
-  .footer-page-card__title, .ski-area-meta__value, .access-card h3,
-  .ticket-card__prices li, .weather-summary strong, .weather-table td,
+  .footer-page-card__title, .ski-area-meta__value,
   .filter-menu__header strong, .course-facts dd
 ) {
   color: var(--night-text);
@@ -370,51 +361,29 @@ html[data-theme='blue-night'] body :is(
 
 html[data-theme='blue-night'] body :is(
   .text-link, .resort-actions a, .inline-actions a, .listing-toolbar__link,
-  .section-heading-row a, .detail-breadcrumb a:is(:hover, :focus-visible),
-  .ski-area-pill-link, .prefecture-link-card strong, .footer-page-card__link,
-  .link-list a, .fact-list a, .resource-list a, .resource-provider a,
-  .resource-provider a:visited, .resource-detail-link, .course-video-links a,
-  .external-guide-card__link, .external-guide-card h2, .course-level-toggle
+  .section-heading-row a, .prefecture-link-card strong, .footer-page-card__link,
+  .link-list a, .course-video-links a, .course-level-toggle
 ) {
   color: var(--night-accent);
   text-decoration-color: var(--night-border);
 }
 
 html[data-theme='blue-night'] body :is(
-  .tag-list span, .ski-area-traits span, .access-card__badges span,
-  .copy-resort-url, .ski-area-pill-link,
-  .footer-page-card__link, .contact-link, .fact-list a.official-link,
-  .filter-menu__button, .filter-option:hover, .filter-option:focus-within
+  .tag-list span, .ski-area-traits span, .footer-page-card__link,
+  .contact-link, .filter-menu__button, .filter-option:hover,
+  .filter-option:focus-within
 ) {
   border-color: var(--night-border);
   background: var(--night-surface-raised);
   color: var(--night-text);
 }
 
-html[data-theme='blue-night'] body .access-steps li::before {
-  background: var(--night-surface-inset);
-  color: var(--night-text);
-}
-
-html[data-theme='blue-night'] body .access-card__badges span {
-  background: var(--night-surface-inset);
-}
-
-html[data-theme='blue-night'] body :is(.tag-list span, .ski-area-traits span, .access-card__badges span) {
+html[data-theme='blue-night'] body :is(.tag-list span, .ski-area-traits span) {
   color: var(--night-muted);
 }
 
-html[data-theme='blue-night'] body :is(
-  .footer-page-card__link, .contact-link, .fact-list a.official-link,
-  .copy-resort-url, .ski-area-pill-link
-) {
+html[data-theme='blue-night'] body :is(.footer-page-card__link, .contact-link) {
   color: var(--night-accent);
-}
-
-html[data-theme='blue-night'] body :is(.copy-resort-url--copied, .copy-resort-url--copied:hover) {
-  border-color: var(--night-accent);
-  background: var(--night-accent);
-  color: var(--night-bg);
 }
 
 html[data-theme='blue-night'] body :is(
@@ -449,38 +418,9 @@ html[data-theme='blue-night'] body .button-primary {
   color: var(--night-bg);
 }
 
-html[data-theme='blue-night'] body :is(
-  .course-level-header, .course-video-links, .weather-table th,
-  .weather-table td
-) {
+html[data-theme='blue-night'] body :is(.course-level-header, .course-video-links) {
   border-color: var(--night-border);
 }
-
-html[data-theme='blue-night'] body .access-steps li:not(:last-child)::after {
-  background: var(--night-border);
-}
-
-html[data-theme='blue-night'] body .course-difficulty-chart__pie {
-  background: var(--night-surface-inset);
-}
-
-html[data-theme='blue-night'] body .course-difficulty-chart__slice--beginner { --slice-color: #69c991; }
-html[data-theme='blue-night'] body .course-difficulty-chart__slice--intermediate { --slice-color: #8bbde8; }
-html[data-theme='blue-night'] body .course-difficulty-chart__slice--advanced { --slice-color: #d5e2ea; }
-
-html[data-theme='blue-night'] body .course-difficulty-chart__label--beginner { color: #8cddaa; }
-html[data-theme='blue-night'] body .course-difficulty-chart__label--intermediate { color: #a3cdf2; }
-html[data-theme='blue-night'] body .course-difficulty-chart__label--advanced { color: var(--night-text); }
-
-html[data-theme='blue-night'] body .elevation-mountain__shape--top { fill: #3d7f89; }
-html[data-theme='blue-night'] body .elevation-mountain__shape--bottom { fill: #25445d; }
-
-html[data-theme='blue-night'] body .elevation-mountain__value {
-  color: var(--night-text);
-  text-shadow: 0 2px 8px var(--night-bg);
-}
-
-html[data-theme='blue-night'] body .elevation-mountain__ridge { stroke: var(--night-border); }
 
 html[data-theme='blue-night'] body .ski-area-position-map {
   background:
