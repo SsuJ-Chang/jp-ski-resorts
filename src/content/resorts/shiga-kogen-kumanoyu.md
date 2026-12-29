@@ -156,7 +156,7 @@ snowWeather:
       low: -10°C
       high: -1°C
     - date: 1/1(五)
-      weather: 吹雪時陰
+      weather: 大雪時陰
       low: -16°C
       high: -6°C
     - date: 1/2(六)

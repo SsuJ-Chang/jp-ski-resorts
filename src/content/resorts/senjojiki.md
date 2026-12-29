@@ -72,11 +72,11 @@ snowWeather:
       low: -17°C
       high: -8°C
     - date: 12/31(四)
-      weather: 晴轉吹雪
+      weather: 晴轉大雪
       low: -17°C
       high: -7°C
     - date: 1/1(五)
-      weather: 雪時陰
+      weather: 間歇性降雪
       low: -19°C
       high: -8°C
     - date: 1/2(六)

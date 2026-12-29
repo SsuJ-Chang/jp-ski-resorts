@@ -80,11 +80,11 @@ snowWeather:
       low: -3°C
       high: 3°C
     - date: 1/2(六)
-      weather: 雪時陰
+      weather: 間歇性降雪
       low: -4°C
       high: 2°C
     - date: 1/3(日)
-      weather: 陰有雪
+      weather: 陰短暫雪或雨
       low: -3°C
       high: 1°C
     - date: 1/4(一)
@@ -92,7 +92,7 @@ snowWeather:
       low: -1°C
       high: 5°C
     - date: 1/5(二)
-      weather: 陰時雨雪
+      weather: 陰時有雪或雨
       low: -1°C
       high: 4°C
   note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/35611/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"

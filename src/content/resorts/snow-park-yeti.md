@@ -66,12 +66,43 @@ tickets:
         - 長者：¥2,700
 snowWeather:
   title: Snow Park YETI 雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35003/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/snow-park-yeti/weather
+  snowDepth: 50 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -5°C
+      high: 1°C
+    - date: 12/31(四)
+      weather: 短暫小雪
+      low: -3°C
+      high: 2°C
+      snowfallCm: 6
+    - date: 1/1(五)
+      weather: 大致晴朗
+      low: -13°C
+      high: 4°C
+      snowfallCm: 3
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -15°C
+      high: -4°C
+    - date: 1/3(日)
+      weather: 晴
+      low: -10°C
+      high: 0°C
+    - date: 1/4(一)
+      weather: 大致晴朗
+      low: -10°C
+      high: 1°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -9°C
+      high: 2°C
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0209we.htm）；Weathernews 查詢時另顯示 40 cm，測量點與時間未標示。天氣為雪場山麓（1300 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 4
   beginnerRatio: 50

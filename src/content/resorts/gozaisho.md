@@ -54,12 +54,44 @@ tickets:
         - 兒童：¥2,000
 snowWeather:
   title: 御在所雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35301/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/gozaisho/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 陰
+      low: -3°C
+      high: 3°C
+    - date: 12/31(四)
+      weather: 小雨夾雪
+      low: -1°C
+      high: 4°C
+      snowfallCm: 6
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 5
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -5°C
+      high: 0°C
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -6°C
+      high: 0°C
+      snowfallCm: 1
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -7°C
+      high: 3°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -7°C
+      high: 3°C
+  note: "目前積雪未取得可核對的雪場公告值，原有 Weathernews 連結亦無可用數值。官方 12/30 起僅開放第一雪橇區，滑雪區因積雪不足延後（https://www.gozaisho.co.jp/news/1230open/）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   courseInfoPage: https://weathernews.jp/ski/spot/35301/

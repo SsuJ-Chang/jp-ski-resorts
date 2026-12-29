@@ -84,7 +84,7 @@ snowWeather:
       low: -16°C
       high: 1°C
     - date: 1/1(五)
-      weather: 雪時陰
+      weather: 間歇性降雪
       low: -8°C
       high: 2°C
     - date: 1/2(六)

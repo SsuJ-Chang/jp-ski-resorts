@@ -47,7 +47,7 @@ snowWeather:
   updatedAt: 2026/12/29 23:01:24
   forecast:
     - date: 12/30(三)
-      weather: 雪時陰
+      weather: 間歇性降雪
       low: -12°C
       high: -8°C
     - date: 12/31(四)
@@ -59,7 +59,7 @@ snowWeather:
       low: -7°C
       high: 0°C
     - date: 1/2(六)
-      weather: 雪時陰
+      weather: 間歇性降雪
       low: -12°C
       high: -6°C
     - date: 1/3(日)

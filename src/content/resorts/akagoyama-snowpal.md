@@ -63,11 +63,40 @@ tickets:
 snowWeather:
   title: 赤子山 Snowpal 雪況天氣
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36008/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  url: https://weathernews.jp/onebox/35.546868/136.219681/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時有雪
+      low: 0°C
+      high: 7°C
+    - date: 12/31(四)
+      weather: 陰轉雨
+      low: 0°C
+      high: 8°C
+    - date: 1/1(五)
+      weather: 雨轉雪
+      low: -1°C
+      high: 5°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -2°C
+      high: 4°C
+    - date: 1/3(日)
+      weather: 陰時有雪或雨
+      low: -1°C
+      high: 4°C
+    - date: 1/4(一)
+      weather: 陰
+      low: -3°C
+      high: 6°C
+    - date: 1/5(二)
+      weather: 陰
+      low: -1°C
+      high: 5°C
+  note: "目前積雪未取得可核對的雪場公告值，原有 Weathernews 連結亦無可用數值。官方公告 2026-2027 雪季休業（https://woodypal.jp/facility/赤子山スキー場-スノーパル/）；僅提供所在地天氣。天氣為雪場座標點位預報，天氣圖示依 Weathernews 官方預報代碼轉譯；來源未提供可核對的逐日降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 1
   courseInfoPage: https://woodypal.jp/

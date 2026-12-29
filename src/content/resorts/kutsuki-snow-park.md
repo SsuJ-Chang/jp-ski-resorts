@@ -95,12 +95,44 @@ tickets:
         - 成人、兒童：¥1,000
 snowWeather:
   title: 朽木 Snow Park雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36010/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/kutsuki/weather
+  snowDepth: 15 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 陰
+      low: -2°C
+      high: 3°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 小雨
+      low: -1°C
+      high: 5°C
+    - date: 1/1(五)
+      weather: 短暫雨夾雪
+      low: -3°C
+      high: 4°C
+      snowfallCm: 7
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -3°C
+      high: 2°C
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -3°C
+      high: 1°C
+      snowfallCm: 3
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -4°C
+      high: 5°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -5°C
+      high: 4°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36010/，未標示測量時點）。天氣為雪場山麓（446 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   courseInfoPage: https://kutsuki-snowpark.com/trails
