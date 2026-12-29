@@ -109,12 +109,40 @@ tickets:
         - 小學生：線上 ¥3,000
 snowWeather:
   title: GALA湯澤雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35430/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣為靜態展示資料，出發前請確認當季營運公告與最新天氣資訊。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/gala-yuzawa/weather
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 22:20:52
+  forecast:
+    - date: 12/29(二)
+      weather: 晴時多雲
+      low: -3°C
+      high: 3°C
+    - date: 12/30(三)
+      weather: 雪
+      low: -7°C
+      high: 1°C
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -6°C
+      high: 8°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -3°C
+      high: 6°C
+    - date: 1/2(六)
+      weather: 雪
+      low: -3°C
+      high: 0°C
+    - date: 1/3(日)
+      weather: 雪
+      low: -3°C
+      high: 0°C
+    - date: 1/4(一)
+      weather: 小雪
+      low: -4°C
+      high: 5°C
+  note: 積雪採越後湯澤觀光協會 12/29 05:35 公布值。天氣為雪場山麓（358 m）預報，資料為查詢時的靜態快照，非即時資訊。
 courses:
   total: 16
   beginnerRatio: 35
