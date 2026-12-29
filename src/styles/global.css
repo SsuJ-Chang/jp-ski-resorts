@@ -2934,7 +2934,7 @@ h1 {
 
 .weather-table {
   width: 100%;
-  min-width: 620px;
+  min-width: 704px;
   border-collapse: collapse;
   table-layout: fixed;
 }

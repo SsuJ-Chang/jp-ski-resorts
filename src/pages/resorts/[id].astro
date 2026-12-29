@@ -884,27 +884,37 @@ const resortStructuredData = [
                 </div>
               )}
               {hasWeatherForecast && (
-                <div class="weather-table-wrap" aria-label={`${resort.data.name.zhTw} 一週天氣`}>
+                <div class="weather-table-wrap" aria-label={`${resort.data.name.zhTw} 一週天氣與預測降雪量`}>
                   <table class="weather-table">
                     <tbody>
                       <tr>
+                        <th scope="col">日期</th>
                         {snowWeatherForecast.map((day) => (
                           <th scope="col">{day.date}</th>
                         ))}
                       </tr>
                       <tr>
+                        <th scope="row">天氣</th>
                         {snowWeatherForecast.map((day) => (
                           <td>{day.weather}</td>
                         ))}
                       </tr>
                       <tr>
+                        <th scope="row">最高溫</th>
                         {snowWeatherForecast.map((day) => (
                           <td>{day.high}</td>
                         ))}
                       </tr>
                       <tr>
+                        <th scope="row">最低溫</th>
                         {snowWeatherForecast.map((day) => (
                           <td>{day.low}</td>
+                        ))}
+                      </tr>
+                      <tr class="weather-snowfall-row">
+                        <th scope="row" title="預測新增降雪量（公分）" aria-label="預測新增降雪量（公分）">降雪量</th>
+                        {snowWeatherForecast.map((day) => (
+                          <td>{day.snowfallCm === undefined ? '—' : `${day.snowfallCm} cm`}</td>
                         ))}
                       </tr>
                     </tbody>

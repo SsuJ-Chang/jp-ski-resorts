@@ -114,36 +114,43 @@ snowWeather:
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/hakuba-jigatake/weather
   snowDepth: 40 cm
-  updatedAt: 2026/12/29 22:20:52
+  updatedAt: 2026/12/29 22:55:09
   forecast:
     - date: 12/29(二)
       weather: 雪
       low: -4°C
       high: 0°C
+      snowfallCm: 9
     - date: 12/30(三)
       weather: 晴時多雲
       low: -10°C
       high: 0°C
+      snowfallCm: 2
     - date: 12/31(四)
       weather: 短暫小雨
       low: -7°C
       high: 6°C
+      snowfallCm: 3
     - date: 1/1(五)
       weather: 大雪
       low: -11°C
       high: 3°C
+      snowfallCm: 35
     - date: 1/2(六)
       weather: 雪
       low: -13°C
       high: -5°C
+      snowfallCm: 29
     - date: 1/3(日)
       weather: 小雪
       low: -6°C
       high: -2°C
+      snowfallCm: 12
     - date: 1/4(一)
       weather: 雪
       low: -4°C
       high: 2°C
+      snowfallCm: 20
   note: 積雪採白馬區域官方 12/29 22:08 公布值。天氣為雪場山麓（940 m）預報，資料為查詢時的靜態快照，非即時資訊。
 courses:
   total: 6

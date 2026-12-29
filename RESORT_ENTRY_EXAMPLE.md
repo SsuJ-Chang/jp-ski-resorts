@@ -104,37 +104,44 @@ snowWeather:
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/00000/
   snowDepth: 200 cm
-  updatedAt: 2026/4/30 09:00:00
+  updatedAt: 2026/12/27 09:00:00
   forecast:
     - date: 12/27(日)
       weather: 雪
       low: -5°C
       high: 4°C
+      snowfallCm: 6
     - date: 12/28(一)
       weather: 大雪
       low: -8°C
       high: 0°C
+      snowfallCm: 12
     - date: 12/29(二)
       weather: 大雪
       low: -9°C
       high: -2°C
+      snowfallCm: 28
     - date: 12/30(三)
       weather: 雪
       low: -5°C
       high: 0°C
+      snowfallCm: 5.5
     - date: 12/31(四)
       weather: 陰
       low: -3°C
       high: 3°C
+      snowfallCm: 0
     - date: 1/1(五)
       weather: 雨
       low: -4°C
       high: 1°C
+      # 來源未提供預測降雪量，省略 snowfallCm
     - date: 1/2(六)
       weather: 晴
-      low: 8°C
-      high: 3°C
-  note: 範例資料。正式資料請手動更新或改成待補。
+      low: 3°C
+      high: 8°C
+      snowfallCm: 0
+  note: 範例資料。正式資料請手動更新或改成待補；預測降雪量與目前積雪是不同欄位。
 location:
   latitude: 36.700000
   longitude: 137.850000

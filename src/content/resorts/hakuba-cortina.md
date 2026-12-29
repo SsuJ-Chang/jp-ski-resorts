@@ -100,36 +100,43 @@ snowWeather:
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/hakuba-cortina/weather
   snowDepth: 120 cm
-  updatedAt: 2026/12/29 22:20:52
+  updatedAt: 2026/12/29 22:55:09
   forecast:
     - date: 12/29(二)
       weather: 短暫雪
       low: -3°C
       high: -1°C
+      snowfallCm: 4
     - date: 12/30(三)
       weather: 短暫小雪
       low: -9°C
       high: -2°C
+      snowfallCm: 3
     - date: 12/31(四)
       weather: 晴時多雲
       low: -6°C
       high: 7°C
+      snowfallCm: 1
     - date: 1/1(五)
       weather: 大雪
       low: -9°C
       high: 4°C
+      snowfallCm: 46
     - date: 1/2(六)
       weather: 雪
       low: -10°C
       high: -3°C
+      snowfallCm: 24
     - date: 1/3(日)
       weather: 小雪
       low: -4°C
       high: -1°C
+      snowfallCm: 12
     - date: 1/4(一)
       weather: 雪
       low: -2°C
       high: 3°C
+      snowfallCm: 8
   note: 積雪採白馬區域官方 12/29 22:09 公布值。天氣為雪場山麓（872 m）預報，資料為查詢時的靜態快照，非即時資訊。
 courses:
   beginnerRatio: 50

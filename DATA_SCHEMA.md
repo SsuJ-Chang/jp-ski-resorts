@@ -243,7 +243,7 @@ tree_run
 | `title` | 是 | string | 雪況天氣標題。 |
 | `provider` | 否 | string | 來源名稱，例如 `Weathernews`。 |
 | `url` | 是 | URL | 天氣或雪況頁。 |
-| `snowDepth` | 否 | string | 積雪量。 |
+| `snowDepth` | 否 | string | 查詢時雪場目前積雪深度（實測／公告值），不是預測降雪量。 |
 | `updatedAt` | 否 | string | 更新時間。 |
 | `forecast` | 否 | array | 一週天氣。 |
 | `note` | 否 | string | 備註。 |
@@ -256,6 +256,11 @@ tree_run
 | `weather` | 是 | string | 天氣，例如 `晴`、`陰`、`雪`。 |
 | `low` | 是 | string 或 number | 最低溫。 |
 | `high` | 是 | string 或 number | 最高溫。 |
+| `snowfallCm` | 否 | number | 該日預測新增降雪量（cm），非負數，可含小數。 |
+
+- `snowfallCm` 是日本時間該日的預測新雪量，不是目前積雪深度、降雨量或未來總積雪。
+- 有明確數值時填入 number（例如 `12`、`0.5`）；來源明確表示無降雪時填入 `0`。缺值、未提供、只有無數值的微量／範圍或不完整日預報時省略欄位；不要將缺值轉成 `0` 或推測數值。
+- 未填欄位的既有資料仍符合 schema；頁面「降雪量」列顯示數值及 cm 單位，缺值顯示 `—`，確認零降雪顯示 `0 cm`。
 
 ## `location`
 

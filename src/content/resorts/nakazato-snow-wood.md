@@ -67,7 +67,7 @@ snowWeather:
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/nakazato-snow-wood/weather
   snowDepth: 20 cm
-  updatedAt: 2026/12/29 22:20:52
+  updatedAt: 2026/12/29 22:55:09
   forecast:
     - date: 12/29(二)
       weather: 雪
@@ -77,6 +77,7 @@ snowWeather:
       weather: 小雪
       low: -4°C
       high: 0°C
+      snowfallCm: 16
     - date: 12/31(四)
       weather: 晴時多雲
       low: -2°C
@@ -85,18 +86,22 @@ snowWeather:
       weather: 大雪
       low: -5°C
       high: 6°C
+      snowfallCm: 31
     - date: 1/2(六)
       weather: 雪
       low: -5°C
       high: -1°C
+      snowfallCm: 18
     - date: 1/3(日)
       weather: 雪
       low: -5°C
       high: -2°C
+      snowfallCm: 18
     - date: 1/4(一)
       weather: 短暫小雪
       low: -4°C
       high: 4°C
+      snowfallCm: 6
   note: 積雪採越後湯澤觀光協會 12/29 15:44 公布值。天氣為雪場山麓（487 m）預報，資料為查詢時的靜態快照，非即時資訊。
 courses:
   beginnerRatio: 100
