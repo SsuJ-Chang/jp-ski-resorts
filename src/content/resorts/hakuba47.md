@@ -139,48 +139,48 @@ tickets:
         - 兒童：¥4,500
       note: Gondola 消耗 2 點，各纜車消耗 1 點。
 snowWeather:
-  title: Hakuba 47雪況天氣
+  title: "Hakuba 47雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/hakuba-47/weather
   snowDepth: 140 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 大雪
-      low: -3°C
-      high: -2°C
-      snowfallCm: 8
     - date: 12/30(三)
-      weather: 短暫小雪
+      weather: 晴時多雲
       low: -8°C
-      high: -2°C
+      high: -1°C
       snowfallCm: 2
     - date: 12/31(四)
       weather: 短暫小雨
-      low: -5°C
+      low: -6°C
       high: 6°C
-      snowfallCm: 1
     - date: 1/1(五)
       weather: 大雪
-      low: -13°C
+      low: -12°C
       high: 3°C
-      snowfallCm: 50
+      snowfallCm: 46
     - date: 1/2(六)
-      weather: 雪
-      low: -13°C
-      high: -6°C
-      snowfallCm: 34
-    - date: 1/3(日)
-      weather: 小雪
-      low: -6°C
-      high: -3°C
-      snowfallCm: 16
-    - date: 1/4(一)
       weather: 大雪
-      low: -5°C
-      high: 1°C
-      snowfallCm: 26
-  note: 積雪採白馬區域官方 12/29 08:38 公布值（標高 1,450 m）。天氣為雪場山麓（820 m）預報，資料為查詢時的靜態快照，非即時資訊。
+      low: -12°C
+      high: -6°C
+      snowfallCm: 37
+    - date: 1/3(日)
+      weather: 雪
+      low: -8°C
+      high: -6°C
+      snowfallCm: 18
+    - date: 1/4(一)
+      weather: 雪
+      low: -6°C
+      high: 0°C
+      snowfallCm: 27
+    - date: 1/5(二)
+      weather: 大雪
+      low: -8°C
+      high: -2°C
+      snowfallCm: 27
+  note: "積雪採白馬區域官方 12/29 08:38 公布值（標高 1,450 m）。天氣為雪場山麓（820 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 8
   beginnerRatio: 30

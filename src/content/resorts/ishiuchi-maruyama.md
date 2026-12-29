@@ -193,17 +193,12 @@ tickets:
         - 小國中生：¥3,000
       note: 僅提供國內事前 Web 購買。
 snowWeather:
-  title: 石打丸山雪況天氣
+  title: "石打丸山雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/ishiuchi-maruyama/weather
   snowDepth: 45 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 短暫雪
-      low: -3°C
-      high: 1°C
-      snowfallCm: 8
     - date: 12/30(三)
       weather: 小雪
       low: -5°C
@@ -233,7 +228,13 @@ snowWeather:
       low: -4°C
       high: 5°C
       snowfallCm: 5
-  note: 積雪採12/29 公布的平均積雪值（SURF&SNOW）。天氣為雪場山麓（256 m）預報，資料為查詢時的靜態快照，非即時資訊。
+    - date: 1/5(二)
+      weather: 小雪
+      low: -4°C
+      high: 3°C
+      snowfallCm: 5
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0788we.htm）。天氣為雪場山麓（256 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 45
   intermediateRatio: 45

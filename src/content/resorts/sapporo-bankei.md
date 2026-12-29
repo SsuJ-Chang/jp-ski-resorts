@@ -78,41 +78,49 @@ tickets:
       priceLines:
         - 一般：¥45,000 / 道民 ¥36,000
 snowWeather:
-  title: 札幌盤溪雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31405/
-  snowDepth: 35 cm
-  updatedAt: 2026/12/12 12:09:29
+  title: "札幌盤溪雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/sapporo-bankei/weather
+  snowDepth: 120 cm
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/12(六)
-      weather: 陰偶有雪
-      low: -4°C
-      high: -1°C
-    - date: 12/13(日)
-      weather: 陰
-      low: -5°C
-      high: -1°C
-    - date: 12/14(一)
-      weather: 陰轉雪
-      low: -6°C
-      high: -3°C
-    - date: 12/15(二)
-      weather: 陰時多雲
-      low: -8°C
-      high: -1°C
-    - date: 12/16(三)
+    - date: 12/30(三)
       weather: 晴時多雲
-      low: -8°C
+      low: -15°C
+      high: -7°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 小雪
+      low: -14°C
       high: 2°C
-    - date: 12/17(四)
-      weather: 陰
-      low: -6°C
-      high: 4°C
-    - date: 12/18(五)
-      weather: 陰
-      low: -3°C
-      high: 3°C
-  note: 查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
+      snowfallCm: 6
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -10°C
+      high: 2°C
+      snowfallCm: 5
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -10°C
+      high: -6°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -9°C
+      high: -6°C
+      snowfallCm: 1
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -12°C
+      high: -5°C
+      snowfallCm: 1
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -16°C
+      high: -6°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0246we.htm）。天氣為雪場山麓（200 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 17
   beginnerRatio: 30

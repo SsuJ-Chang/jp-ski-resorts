@@ -129,47 +129,48 @@ tickets:
         - 寵物：¥800
       note: 僅供不滑雪的觀光客使用，包含 Gondola 往返與 5 線 South 搭乘；寵物僅可搭乘 Gondola。
 snowWeather:
-  title: 白馬岩岳雪況天氣
+  title: "白馬岩岳雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/hakuba-iwatake/weather
   snowDepth: 60 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 短暫雪
-      low: -2°C
-      high: 0°C
-      snowfallCm: 5
     - date: 12/30(三)
       weather: 晴時多雲
-      low: -7°C
-      high: 1°C
+      low: -6°C
+      high: 2°C
       snowfallCm: 1
     - date: 12/31(四)
-      weather: 晴時多雲
+      weather: 短暫小雨
       low: -4°C
       high: 7°C
     - date: 1/1(五)
       weather: 大雪
-      low: -7°C
+      low: -6°C
       high: 5°C
-      snowfallCm: 27
+      snowfallCm: 29
     - date: 1/2(六)
       weather: 雪
       low: -7°C
       high: -1°C
-      snowfallCm: 23
+      snowfallCm: 27
     - date: 1/3(日)
       weather: 小雪
-      low: -4°C
-      high: 0°C
-      snowfallCm: 10
+      low: -6°C
+      high: -2°C
+      snowfallCm: 12
     - date: 1/4(一)
-      weather: 雨夾雪
-      low: -2°C
-      high: 3°C
-      snowfallCm: 11
-  note: 積雪採白馬區域官方 12/29 07:45 公布值。天氣為雪場山麓（750 m）預報，資料為查詢時的靜態快照，非即時資訊。
+      weather: 雪
+      low: -5°C
+      high: 2°C
+      snowfallCm: 17
+    - date: 1/5(二)
+      weather: 雪
+      low: -5°C
+      high: 1°C
+      snowfallCm: 18
+  note: "積雪採白馬區域官方 12/29 07:45 公布值。天氣為雪場山麓（750 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 40
   intermediateRatio: 20

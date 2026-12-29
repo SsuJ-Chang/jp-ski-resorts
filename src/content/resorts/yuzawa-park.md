@@ -110,25 +110,20 @@ tickets:
         - 兒童：¥17,000
         - 雙人：¥55,000
 snowWeather:
-  title: 湯澤公園雪況天氣
+  title: "湯澤公園雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/yuzawa-park/weather
   snowDepth: 10 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 小雪
-      low: -3°C
-      high: 2°C
-      snowfallCm: 5
     - date: 12/30(三)
       weather: 小雪
-      low: -8°C
-      high: -1°C
-      snowfallCm: 18
+      low: -7°C
+      high: 0°C
+      snowfallCm: 19
     - date: 12/31(四)
       weather: 晴時多雲
-      low: -6°C
+      low: -5°C
       high: 6°C
     - date: 1/1(五)
       weather: 大雪
@@ -150,7 +145,13 @@ snowWeather:
       low: -4°C
       high: 4°C
       snowfallCm: 4
-  note: 積雪採越後湯澤觀光協會 12/29 08:18 公布值。天氣為雪場山麓（440 m）預報，資料為查詢時的靜態快照，非即時資訊。
+    - date: 1/5(二)
+      weather: 小雨夾雪
+      low: -2°C
+      high: 4°C
+      snowfallCm: 3
+  note: "積雪採越後湯澤觀光協會 12/29 08:18 公布值。天氣為雪場山麓（440 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 40
   intermediateRatio: 40

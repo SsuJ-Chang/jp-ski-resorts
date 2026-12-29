@@ -77,13 +77,48 @@ tickets:
       priceLines:
         - 全年齡：¥8,200
 snowWeather:
-  title: 乘鞍山滑雪度假村雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34807/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 非雪季或尚未開季時，雪深與預報可能不具即時意義；出發前請以官方公告及 Weathernews 為準。
+  title: "乘鞍山滑雪度假村雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/mt-norikura/weather
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -15°C
+      high: -3°C
+    - date: 12/31(四)
+      weather: 短暫小雪
+      low: -11°C
+      high: 1°C
+      snowfallCm: 5
+    - date: 1/1(五)
+      weather: 雪
+      low: -15°C
+      high: 1°C
+      snowfallCm: 19
+    - date: 1/2(六)
+      weather: 雪
+      low: -15°C
+      high: -7°C
+      snowfallCm: 12
+    - date: 1/3(日)
+      weather: 小雪
+      low: -10°C
+      high: -6°C
+      snowfallCm: 9
+    - date: 1/4(一)
+      weather: 小雪
+      low: -10°C
+      high: -5°C
+      snowfallCm: 4
+    - date: 1/5(二)
+      weather: 小雪
+      low: -12°C
+      high: -5°C
+      snowfallCm: 4
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0845we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 20
   beginnerRatio: 40

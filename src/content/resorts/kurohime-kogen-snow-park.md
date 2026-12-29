@@ -85,13 +85,49 @@ tickets:
         - 1 日券：Regular ¥3,200、weekday ¥1,000
       note: 3 歲以上同一票價。
 snowWeather:
-  title: 黑姬高原雪地公園雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34866/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "黑姬高原雪地公園雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/kurohime-kogen-snow-park/weather
+  snowDepth: 20 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -7°C
+      high: -1°C
+      snowfallCm: 3
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -5°C
+      high: 5°C
+      snowfallCm: 2
+    - date: 1/1(五)
+      weather: 大雪
+      low: -9°C
+      high: 3°C
+      snowfallCm: 23
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -9°C
+      high: -2°C
+      snowfallCm: 8
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -8°C
+      high: -2°C
+      snowfallCm: 6
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -6°C
+      high: 2°C
+      snowfallCm: 9
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -8°C
+      high: 1°C
+      snowfallCm: 4
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0051we.htm）。天氣為雪場山麓（770 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 13
   beginnerRatio: 45

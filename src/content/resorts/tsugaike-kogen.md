@@ -154,48 +154,49 @@ tickets:
         - 小學生：¥6,300
       note: 需連續 2 日使用，需出示身心障礙手冊等證明；不提供 WEB 票。
 snowWeather:
-  title: 栂池高原雪況天氣
+  title: "栂池高原雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/tsugaike/weather
   snowDepth: 120 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 短暫雪
-      low: -2°C
-      high: 0°C
-      snowfallCm: 5
     - date: 12/30(三)
       weather: 晴時多雲
       low: -7°C
-      high: 1°C
+      high: 2°C
       snowfallCm: 1
     - date: 12/31(四)
-      weather: 晴時多雲
+      weather: 短暫小雨
       low: -4°C
-      high: 7°C
+      high: 6°C
       snowfallCm: 1
     - date: 1/1(五)
       weather: 大雪
       low: -7°C
       high: 4°C
-      snowfallCm: 27
+      snowfallCm: 29
     - date: 1/2(六)
       weather: 雪
-      low: -8°C
+      low: -7°C
       high: -1°C
-      snowfallCm: 23
+      snowfallCm: 27
     - date: 1/3(日)
       weather: 小雪
-      low: -4°C
-      high: 0°C
-      snowfallCm: 10
+      low: -6°C
+      high: -2°C
+      snowfallCm: 12
     - date: 1/4(一)
       weather: 雪
-      low: -3°C
-      high: 3°C
-      snowfallCm: 11
-  note: 積雪採白馬區域官方 12/29 22:08 栂之森公布值。天氣為雪場山麓（800 m）預報，資料為查詢時的靜態快照，非即時資訊。
+      low: -5°C
+      high: 1°C
+      snowfallCm: 17
+    - date: 1/5(二)
+      weather: 雪
+      low: -5°C
+      high: 1°C
+      snowfallCm: 18
+  note: "積雪採白馬區域官方 12/29 22:08 栂之森公布值。天氣為雪場山麓（800 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 10
   beginnerRatio: 50

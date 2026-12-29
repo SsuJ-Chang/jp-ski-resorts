@@ -119,17 +119,12 @@ tickets:
         - 每次 ¥800
       note: 每搭乘一條纜車需 1 張。
 snowWeather:
-  title: 岩原雪況天氣
+  title: "岩原雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/iwappara/weather
   snowDepth: 15 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 雪
-      low: -4°C
-      high: -1°C
-      snowfallCm: 6
     - date: 12/30(三)
       weather: 雪
       low: -6°C
@@ -159,7 +154,13 @@ snowWeather:
       low: -4°C
       high: 5°C
       snowfallCm: 9
-  note: 積雪採越後湯澤觀光協會 12/29 06:08 公布值。天氣為雪場山麓（585 m）預報，資料為查詢時的靜態快照，非即時資訊。
+    - date: 1/5(二)
+      weather: 小雪
+      low: -5°C
+      high: 2°C
+      snowfallCm: 6
+  note: "積雪採越後湯澤觀光協會 12/29 06:08 公布值。天氣為雪場山麓（585 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 20
   beginnerRatio: 40

@@ -41,13 +41,49 @@ season:
   note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
   source: https://weathernews.jp/ski/spot/31614/
 snowWeather:
-  title: 岩內積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31614/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "岩內積雪與天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/iwanai-resort/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -9°C
+      high: -7°C
+      snowfallCm: 6
+    - date: 12/31(四)
+      weather: 小雪
+      low: -10°C
+      high: 0°C
+      snowfallCm: 12
+    - date: 1/1(五)
+      weather: 雪
+      low: -9°C
+      high: 0°C
+      snowfallCm: 20
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -10°C
+      high: -8°C
+      snowfallCm: 7
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -10°C
+      high: -8°C
+      snowfallCm: 5
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -9°C
+      high: -7°C
+      snowfallCm: 6
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -10°C
+      high: -8°C
+      snowfallCm: 6
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（200 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 3
   beginnerRatio: 80

@@ -60,47 +60,48 @@ tickets:
         - 小學生：¥2,000
         - 幼兒（3 歲以上）：¥1,500
 snowWeather:
-  title: 一本杉雪況天氣
+  title: "一本杉雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/ipponsugi/weather
   snowDepth: 15 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 短暫雨夾雪
-      low: -3°C
-      high: 3°C
-      snowfallCm: 7
     - date: 12/30(三)
       weather: 雪
-      low: -5°C
-      high: 0°C
-      snowfallCm: 17
+      low: -4°C
+      high: 1°C
+      snowfallCm: 19
     - date: 12/31(四)
       weather: 晴時多雲
-      low: -3°C
+      low: -2°C
       high: 8°C
     - date: 1/1(五)
       weather: 大雪
       low: -4°C
       high: 6°C
-      snowfallCm: 22
+      snowfallCm: 18
     - date: 1/2(六)
       weather: 雪
       low: -4°C
       high: 0°C
-      snowfallCm: 16
+      snowfallCm: 18
     - date: 1/3(日)
-      weather: 小雪
+      weather: 雪
       low: -4°C
-      high: 0°C
-      snowfallCm: 13
+      high: -1°C
+      snowfallCm: 18
     - date: 1/4(一)
-      weather: 小雪
+      weather: 短暫小雨夾雪
       low: -3°C
-      high: 7°C
-      snowfallCm: 7
-  note: 積雪採越後湯澤觀光協會 12/29 06:53 公布值。天氣為雪場山麓（370 m）預報，資料為查詢時的靜態快照，非即時資訊。
+      high: 5°C
+      snowfallCm: 6
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 3
+  note: "積雪採越後湯澤觀光協會 12/29 06:53 公布值。天氣為雪場山麓（370 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 100
   intermediateRatio: 0

@@ -113,22 +113,17 @@ tickets:
         - 小學生以下：免費
       note: 僅限 Seibu Prince Global Rewards（SEIBU PRINCE CLUB）會員。
 snowWeather:
-  title: 苗場雪況天氣
+  title: "苗場雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/naeba/weather
   snowDepth: 40 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 雪
-      low: -4°C
-      high: -3°C
-      snowfallCm: 5
     - date: 12/30(三)
       weather: 小雪
-      low: -7°C
+      low: -6°C
       high: -3°C
-      snowfallCm: 12
+      snowfallCm: 9
     - date: 12/31(四)
       weather: 晴時多雲
       low: -5°C
@@ -138,23 +133,29 @@ snowWeather:
       weather: 大雪
       low: -8°C
       high: 4°C
-      snowfallCm: 31
+      snowfallCm: 28
     - date: 1/2(六)
       weather: 雪
       low: -8°C
       high: -4°C
-      snowfallCm: 12
+      snowfallCm: 15
     - date: 1/3(日)
-      weather: 小雪
+      weather: 雪
       low: -7°C
-      high: -4°C
-      snowfallCm: 9
+      high: -5°C
+      snowfallCm: 14
     - date: 1/4(一)
       weather: 短暫小雪
       low: -6°C
-      high: 3°C
-      snowfallCm: 3
-  note: 積雪採越後湯澤觀光協會 12/29 08:02 公布值。天氣為雪場山麓（900 m）預報，資料為查詢時的靜態快照，非即時資訊。
+      high: 2°C
+      snowfallCm: 4
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -10°C
+      high: 0°C
+      snowfallCm: 2
+  note: "積雪採越後湯澤觀光協會 12/29 08:02 公布值。天氣為雪場山麓（900 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 24
   beginnerRatio: 42

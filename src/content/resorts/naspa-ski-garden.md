@@ -121,26 +121,21 @@ tickets:
         - 成人、兒童（2 歲以上）：¥2,000
       note: 自發券時間起算 3 小時 30 分鐘，另加 15 分鐘。
 snowWeather:
-  title: NASPA滑雪公園雪況天氣
+  title: "NASPA滑雪公園雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/naspa-ski-garden/weather
   snowDepth: 20 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 短暫雨夾雪
-      low: -3°C
-      high: 4°C
-      snowfallCm: 7
     - date: 12/30(三)
       weather: 雪
       low: -5°C
       high: 0°C
-      snowfallCm: 17
+      snowfallCm: 20
     - date: 12/31(四)
       weather: 晴時多雲
-      low: -4°C
-      high: 8°C
+      low: -2°C
+      high: 7°C
     - date: 1/1(五)
       weather: 大雪
       low: -5°C
@@ -161,7 +156,13 @@ snowWeather:
       low: -3°C
       high: 6°C
       snowfallCm: 7
-  note: 積雪採越後湯澤觀光協會 12/29 07:34 公布值。天氣為雪場山麓（430 m）預報，資料為查詢時的靜態快照，非即時資訊。
+    - date: 1/5(二)
+      weather: 小雪
+      low: -4°C
+      high: 3°C
+      snowfallCm: 6
+  note: "積雪採越後湯澤觀光協會 12/29 07:34 公布值。天氣為雪場山麓（430 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 40
   intermediateRatio: 30

@@ -81,13 +81,48 @@ tickets:
         - 兒童：¥27,000
         - U-18／長者：¥33,000
 snowWeather:
-  title: Asahi Prime雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34890/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "Asahi Prime雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/asahi-prime/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -7°C
+      high: 5°C
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -5°C
+      high: 7°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 小雪
+      low: -8°C
+      high: 3°C
+      snowfallCm: 6
+    - date: 1/2(六)
+      weather: 雪
+      low: -7°C
+      high: -2°C
+      snowfallCm: 14
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -7°C
+      high: -3°C
+      snowfallCm: 5
+    - date: 1/4(一)
+      weather: 小雪
+      low: -5°C
+      high: 0°C
+      snowfallCm: 3
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -6°C
+      high: 1°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0864we.htm）。天氣為雪場山麓（900 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   beginnerRatio: 50

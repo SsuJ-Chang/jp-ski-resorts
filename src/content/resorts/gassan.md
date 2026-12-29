@@ -87,13 +87,48 @@ tickets:
         - ¥200
       note: 乘車時現金支付。
 snowWeather:
-  title: 月山雪況與纜車狀態
-  provider: Mt.月山 Official
-  url: https://mt-gassan.com/snow/
-  snowDepth: 0 cm
-  updatedAt: 2026/6/19 03:00:00
-  forecast: []
-  note: 此區塊僅保留官方雪況與纜車狀態頁連結；實際積雪、天氣、纜車與開放區域請以出發當日官方公告為準。
+  title: "月山雪況與纜車狀態"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/gassan/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -7°C
+      high: -4°C
+      snowfallCm: 9
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -8°C
+      high: 4°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -8°C
+      high: 2°C
+      snowfallCm: 37
+    - date: 1/2(六)
+      weather: 雪
+      low: -8°C
+      high: -6°C
+      snowfallCm: 20
+    - date: 1/3(日)
+      weather: 小雪
+      low: -7°C
+      high: -4°C
+      snowfallCm: 20
+    - date: 1/4(一)
+      weather: 雪
+      low: -4°C
+      high: -2°C
+      snowfallCm: 19
+    - date: 1/5(二)
+      weather: 雪
+      low: -7°C
+      high: -3°C
+      snowfallCm: 19
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（700 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 0
   intermediateRatio: 0

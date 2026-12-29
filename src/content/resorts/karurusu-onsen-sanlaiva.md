@@ -63,41 +63,46 @@ tickets:
         - 成人：¥3,000
         - 兒童：¥2,000
 snowWeather:
-  title: Karurusu 溫泉 Sanlaiva雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/32103/
-  snowDepth: 30 cm
-  updatedAt: 2026/12/12 12:09:29
+  title: "Karurusu 溫泉 Sanlaiva雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/karurusu-onsen-sanlaiva/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/12(六)
-      weather: 陰
-      low: -5°C
-      high: 0°C
-    - date: 12/13(日)
-      weather: 陰
-      low: -6°C
-      high: -2°C
-    - date: 12/14(一)
-      weather: 陰轉晴
-      low: -8°C
-      high: -3°C
-    - date: 12/15(二)
+    - date: 12/30(三)
       weather: 晴時多雲
-      low: -8°C
+      low: -16°C
+      high: -8°C
+    - date: 12/31(四)
+      weather: 雪
+      low: -16°C
+      high: 1°C
+      snowfallCm: 13
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -10°C
       high: 0°C
-    - date: 12/16(三)
+      snowfallCm: 7
+    - date: 1/2(六)
       weather: 晴時多雲
-      low: -5°C
-      high: 3°C
-    - date: 12/17(四)
-      weather: 陰短暫雪或雨
-      low: -3°C
-      high: 3°C
-    - date: 12/18(五)
-      weather: 陰時多雲
-      low: -3°C
-      high: 3°C
-  note: 查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
+      low: -12°C
+      high: -9°C
+      snowfallCm: 1
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -12°C
+      high: -9°C
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -15°C
+      high: -8°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -15°C
+      high: -8°C
+      snowfallCm: 1
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 7
   beginnerRatio: 20

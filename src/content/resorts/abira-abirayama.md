@@ -82,13 +82,45 @@ tickets:
         - 兒童 1 人 + 成人 1 人：¥2,000
       note: 兒童日中券 1 張加成人日中券 1 張。
 snowWeather:
-  title: 安平町安平山 積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31801/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "安平町安平山 積雪與天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/anpeizan/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -16°C
+      high: -6°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 雪
+      low: -14°C
+      high: 2°C
+      snowfallCm: 12
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -10°C
+      high: 2°C
+      snowfallCm: 5
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -11°C
+      high: -5°C
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -11°C
+      high: -5°C
+    - date: 1/4(一)
+      weather: 大致晴朗
+      low: -15°C
+      high: -5°C
+    - date: 1/5(二)
+      weather: 大致晴朗
+      low: -19°C
+      high: -6°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（50 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 5
   beginnerRatio: 40

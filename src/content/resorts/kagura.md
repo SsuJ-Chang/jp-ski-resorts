@@ -96,47 +96,48 @@ tickets:
         - 小學生以下免費
       note: 2026/12/18～2027/4/5 適用苗場、神樂、三俣、田代四區；Dragondola 預定於 2026/12/26～2027/3/22 運行期間可搭乘。
 snowWeather:
-  title: 神樂雪況天氣
+  title: "神樂雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/kagura/weather
   snowDepth: 80 cm
-  updatedAt: 2026/12/29 22:55:09
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/29(二)
-      weather: 雪
-      low: -4°C
-      high: -1°C
-      snowfallCm: 6
     - date: 12/30(三)
-      weather: 雪
-      low: -6°C
+      weather: 小雪
+      low: -5°C
       high: -1°C
-      snowfallCm: 20
+      snowfallCm: 16
     - date: 12/31(四)
       weather: 晴時多雲
-      low: -4°C
+      low: -3°C
       high: 6°C
     - date: 1/1(五)
       weather: 大雪
       low: -6°C
       high: 5°C
-      snowfallCm: 31
+      snowfallCm: 32
     - date: 1/2(六)
       weather: 雪
       low: -6°C
       high: -2°C
-      snowfallCm: 16
+      snowfallCm: 18
     - date: 1/3(日)
-      weather: 小雪
+      weather: 雪
       low: -6°C
-      high: -2°C
-      snowfallCm: 13
+      high: -3°C
+      snowfallCm: 18
     - date: 1/4(一)
-      weather: 小雪
-      low: -4°C
-      high: 5°C
-      snowfallCm: 9
-  note: 積雪採越後湯澤觀光協會 12/29 06:51 三俣區公布值。天氣為雪場山麓（620 m）預報，資料為查詢時的靜態快照，非即時資訊。
+      weather: 短暫小雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 8
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -6°C
+      high: 1°C
+      snowfallCm: 4
+  note: "積雪採越後湯澤觀光協會 12/29 06:51 三俣區公布值。天氣為雪場山麓（620 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 30
   beginnerRatio: 37

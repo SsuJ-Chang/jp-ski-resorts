@@ -76,13 +76,48 @@ tickets:
         - 共通：¥7,500
       note: 同一雪季內皆可使用。
 snowWeather:
-  title: 胎內雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35481/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "胎內雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/tainai/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -5°C
+      high: 2°C
+      snowfallCm: 10
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -6°C
+      high: 10°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -2°C
+      high: 7°C
+      snowfallCm: 10
+    - date: 1/2(六)
+      weather: 雪
+      low: -2°C
+      high: 0°C
+      snowfallCm: 25
+    - date: 1/3(日)
+      weather: 雪
+      low: -2°C
+      high: 0°C
+      snowfallCm: 17
+    - date: 1/4(一)
+      weather: 小雨夾雪
+      low: 0°C
+      high: 2°C
+      snowfallCm: 7
+    - date: 1/5(二)
+      weather: 雪
+      low: -3°C
+      high: 2°C
+      snowfallCm: 14
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（145 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 13
   courseInfoPage: https://tainairesort.jp/skislope.html

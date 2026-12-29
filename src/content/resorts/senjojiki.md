@@ -61,13 +61,42 @@ tickets:
         - 成人：¥1,230 起
         - 兒童：¥610 起
 snowWeather:
-  title: 中央阿爾卑斯千疊敷雪況預報
+  title: "中央阿爾卑斯千疊敷雪況預報"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/44806/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣、可滑範圍與 Ropeway 運行請以官方公告與當日資訊為準。
+  url: https://weathernews.jp/onebox/35.778555/137.814510/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -17°C
+      high: -8°C
+    - date: 12/31(四)
+      weather: 晴轉吹雪
+      low: -17°C
+      high: -7°C
+    - date: 1/1(五)
+      weather: 雪時陰
+      low: -19°C
+      high: -8°C
+    - date: 1/2(六)
+      weather: 陰
+      low: -22°C
+      high: -10°C
+    - date: 1/3(日)
+      weather: 陰有雪
+      low: -17°C
+      high: -9°C
+    - date: 1/4(一)
+      weather: 陰
+      low: -18°C
+      high: -8°C
+    - date: 1/5(二)
+      weather: 陰時晴
+      low: -17°C
+      high: -8°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 4
   beginnerRatio: 40

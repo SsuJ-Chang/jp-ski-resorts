@@ -63,13 +63,48 @@ tickets:
       priceLines:
         - 共通：¥1,500
 snowWeather:
-  title: 小出雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35417/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "小出雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/koide/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 13
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -6°C
+      high: 10°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -2°C
+      high: 7°C
+      snowfallCm: 17
+    - date: 1/2(六)
+      weather: 大雪
+      low: -2°C
+      high: 1°C
+      snowfallCm: 36
+    - date: 1/3(日)
+      weather: 雪
+      low: -2°C
+      high: 1°C
+      snowfallCm: 33
+    - date: 1/4(一)
+      weather: 小雨
+      low: -2°C
+      high: 4°C
+      snowfallCm: 5
+    - date: 1/5(二)
+      weather: 小雪
+      low: -6°C
+      high: 3°C
+      snowfallCm: 3
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（100 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 5
   summary: 共 5 條正式雪道，初級 40%、中級 50%、上級 10%；最長滑走距離 1,000m、最大坡度 32°，全區以壓雪雪面為主。雪場前方另設中心前廣場，提供雪橇、雪圈與初次滑行練習。
