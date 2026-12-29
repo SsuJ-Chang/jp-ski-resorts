@@ -41,8 +41,8 @@ snowWeather:
   title: "七戶町營雪況天氣"
   provider: Weathernews
   url: https://weathernews.jp/onebox/40.698206/141.099054/
-  snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: 15 cm
+  updatedAt: 2026/12/29 23:25:53
   forecast:
     - date: 12/30(三)
       weather: 雪轉陰
@@ -72,7 +72,7 @@ snowWeather:
       weather: 陰時晴
       low: -5°C
       high: 0°C
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/33109/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 6

@@ -67,8 +67,8 @@ snowWeather:
   title: "八幡平渡假村下倉雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/hachimantai-resort-shimokura/weather
-  snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: 50 cm
+  updatedAt: 2026/12/29 23:25:53
   forecast:
     - date: 12/30(三)
       weather: 小雪
@@ -105,7 +105,7 @@ snowWeather:
       low: -13°C
       high: -8°C
       snowfallCm: 15
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/33316/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 7

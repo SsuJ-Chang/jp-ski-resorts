@@ -64,8 +64,8 @@ snowWeather:
   title: "七尾 Korosa 雪況天氣"
   provider: Weathernews
   url: https://weathernews.jp/onebox/36.975374/136.959630/
-  snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: 20 cm
+  updatedAt: 2026/12/29 23:25:53
   forecast:
     - date: 12/30(三)
       weather: 陰時有雪
@@ -95,7 +95,7 @@ snowWeather:
       weather: 陰時雨雪
       low: -1°C
       high: 4°C
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/35611/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   beginnerRatio: 33
