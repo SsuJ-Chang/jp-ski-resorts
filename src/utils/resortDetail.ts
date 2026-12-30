@@ -21,6 +21,9 @@ const EMPTY_SNOW_DEPTH_VALUES = new Set([
   'to be filled',
 ])
 
+export const getSnowDepthCentimeters = (value?: string): string | undefined =>
+  value?.trim().match(/^(\d+(?:\.\d+)?)\s*(?:cm|公分)?$/i)?.[1]
+
 export const isDisplayableSnowDepth = (value?: string): boolean => {
   const normalizedValue = value?.trim()
   if (!normalizedValue) return false

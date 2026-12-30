@@ -1,12 +1,13 @@
 ---
 import ResortWeatherIcon from './ResortWeatherIcon.astro'
+import { getSnowDepthCentimeters } from '../../utils/resortDetail'
 
 type Props = {
   snowDepth?: string
 }
 
 const { snowDepth } = Astro.props
-const depth = snowDepth?.trim().match(/^(\d+(?:\.\d+)?)\s*(?:cm|公分)?$/i)?.[1]
+const depth = getSnowDepthCentimeters(snowDepth)
 ---
 
 {depth !== undefined && (
