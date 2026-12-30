@@ -31,11 +31,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/oNzj6bkmNAtnZXZB7
   phone: 0176-62-5612
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/10～2026/03/01
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/3 月上旬（營業資訊，實際依雪況）
   hours: 9:00-16:00
-  nightSkiingHours: 17:00-21:00（週二至週六，依積雪調整）
-  note: 營業期間與時間為公開雪場資料；夜滑可能依積雪量延期或調整，請以官方最新公告為準。
+  nightSkiingHours: 週二至週六 17:00-20:30（依積雪）
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33109/
 snowWeather:
   title: "七戶町營雪況天氣"

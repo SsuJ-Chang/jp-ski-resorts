@@ -38,10 +38,11 @@ contact:
   phone: 025-787-3511
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
-  hours: 8:30～17:00
-  note: 原定 12/19 開放因積雪不足延期，實際開放日待公告。
+  operatingPeriod: 2026/12/27～2027/3/31（預定）
+  hours: 8:30-17:00
+  note: 原定 12/19 開場，官方更新為 12/27；與湯澤中里 Snow Resort 的營業期間不同，依度假飯店公告。
   source: https://www.angel-g.co.jp/snowinformation/ski_guide/
+  nightSkiingHours: 無
 trailMaps:
   - label: 雪場指南
     language: 日本語

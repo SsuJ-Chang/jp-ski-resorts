@@ -33,7 +33,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/12 開幕，因積雪不足延期；2027/3/14 結束預定
   hours: 8:00-16:00
-  note: 開幕日待公告，出發前請確認雪況。
+  note: 開幕日待公告，出發前請確認雪況。Weathernews 另列 2026/12/28～2027/3/14；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.tateyama36.co.jp/
 tickets:
   season: 2026-2027

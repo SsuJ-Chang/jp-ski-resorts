@@ -27,6 +27,12 @@ contact:
     en: Odamiyama, Kita District Uchiko, Ehime 791-3524
     googleMaps: https://maps.app.goo.gl/zPhM6wW1xBSykLcG9
   phone: 0892-52-3232
+season:
+  label: 2026-2027
+  operatingPeriod: 2026/12/30～2027/3 月中旬（營業資訊，實際依雪況）
+  source: https://weathernews.jp/ski/spot/37304/
+  hours: 9:00-16:30
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
 snowWeather:
   title: SOL-FA 小田雪況天氣
   provider: Japan-Ski.com

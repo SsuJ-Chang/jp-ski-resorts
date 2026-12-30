@@ -32,10 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/k2iLafQcDkWCFMMw8
   phone: 0826-28-7007
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/29
+  label: 2026-2027
+  operatingPeriod: 2026/12/27～2027/3 月下旬（營業資訊，實際依雪況）
   hours: 8:00-17:00
-  source: https://osorakan.co.jp/winter/
+  source: https://weathernews.jp/ski/spot/36706/
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
 trailMaps:
   - label: 恐羅漢 Snow Park 官方雪道地圖
     language: 日本語

@@ -31,9 +31,11 @@ contact:
   phone: 0241-36-2071
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/19 開放，因雪況延期；預計營業至 2027/3/14
-  note: 實際開放日與營業範圍請以官方最新公告為準。
-  source: https://sites.google.com/view/sannokura-area
+  operatingPeriod: 原定 2026/12/19；實際開放與結束日期待公告
+  note: 實際開放日與營業範圍請以官方最新公告為準。夜滑日期請以市府最新公告為準。
+  source: https://www.city.kitakata.fukushima.jp/soshiki/sangyo-a/59284.html
+  hours: 9:00-16:30
+  nightSkiingHours: 指定夜滑日營業至 21:00
 snowWeather:
   title: "三之倉雪況天氣"
   provider: Japan-Ski.com

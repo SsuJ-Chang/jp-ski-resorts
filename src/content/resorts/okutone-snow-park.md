@@ -34,10 +34,11 @@ contact:
   phone: 0278-72-8101
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/12～2027/3/31；開放延期，日期未定
-  hours: 平日：8:00〜17:00 假日：8:00〜17:00 夜滑：16:00〜22:00
-  note: 原定 12/12 開放因積雪不足延期，實際開放日待公告。
+  operatingPeriod: 2026/12/30 試營運～2027/3/31（預計）
+  hours: 平日 8:30-17:00；週末及國定假日 6:00-17:00
+  note: 原定 12/12 開放因積雪不足延期，官網 12/30 確認試營運；常規時間及夜滑日期依雪況調整。
   source: https://okutone.jp/gelande/
+  nightSkiingHours: 12/26～3/13（原計畫）；平日 16:00-21:00，週五、週六及國定假日前一天至 23:00
 trailMaps:
 - label: 奧利根 Snow Park 官方雪道資訊
   language: 日本語

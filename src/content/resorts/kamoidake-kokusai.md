@@ -36,9 +36,9 @@ contact:
   phone: 0125-74-5900
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/20 預先開放，正式開放預定 12/25；結束日期待公告
-  hours: 平日：9:00〜15:30 / 假日：9:00〜15:30 / 夜滑：無
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  operatingPeriod: 2026/12/20 開放；結束日待公告
+  hours: 9:00-15:30
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。實際停駛與營業結束日依官網公告。
   source: https://www.kamoidake.co.jp/
 tickets:
   season: 2026-2027

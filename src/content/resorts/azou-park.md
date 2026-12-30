@@ -29,10 +29,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/2FenWqwjVMxj34mB6
   phone: 0857-56-0024
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/15
-  hours: 假日：9:00〜16:00（積雪時的週末假日營業）
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/3/15（營業資訊，實際依雪況）
+  hours: 僅有積雪的週末及國定假日 9:00-16:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36913/
 trailMaps:
 - label: 安藏公園官方設施資訊

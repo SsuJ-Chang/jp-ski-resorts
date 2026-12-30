@@ -32,11 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/eXqcJ7iRtQQC5HW98
   phone: 050-8889-0684
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/1～2026/3/15
-  hours: 平日 8:30-16:00；假日 8:30-16:00
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
-  source: https://weathernews.jp/ski/spot/35445/
+  label: 2026-2027
+  operatingPeriod: 原訂 2026/12/19～2027/3/22；實際開放待公告；3/15～3/19 預定休業
+  hours: 平日 9:00-15:30；週末及國定假日、年末年初 8:30-16:00
+  note: 每週四休業（12/24、2/11、12/29～1/3 除外）；12/30 官網仍顯示關閉。
+  source: https://snow.budoh-resorts.jp/
 tickets:
   season: 2025-2026
   currency: JPY

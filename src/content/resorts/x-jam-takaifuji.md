@@ -37,10 +37,11 @@ contact:
   phone: 0269-33-6252
 season:
   label: 2026-2027
-  operatingPeriod: 預定 2026/12/26～2027/3/28
-  hours: 待官方公告
-  note: 原定 12/23 開放因積雪不足延期至預定 12/26，實際營業請以官方公告為準。
+  operatingPeriod: 2026/12/23～2027/3/28（官方計畫）
+  hours: 8:15-16:20（最後下纜車時間）
+  note: 原定 12/23 開放因積雪不足延期至預定 12/26，實際營業請以官方公告為準。實際積雪與開放依官網；備案列 12/28 起營業。
   source: https://x-jam.jp/liftpass/
+  nightSkiingHours: 無
 trailMaps:
 - label: X-JAM 高井富士 & 夜間瀨溫泉雪道圖
   language: 日本語

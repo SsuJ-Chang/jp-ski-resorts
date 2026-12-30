@@ -39,11 +39,11 @@ contact:
   phone: 0261-75-2452
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/18～2027/3/22
+  operatingPeriod: 2026/12/23 部分開放～2027/3/22（預計）
   hours: 日間纜車營業時段待官方公布
   nightSkiingHours: 2026/12/29-2027/2/28，17:30-21:30；週五、週六至 22:30
-  note: 官方目前公布 2026-27 冬季預定營業期間；夜滑自 2026/12/29 起於 Carving Slope 開放，使用第 6 Pair Lift，實際營業可能受積雪、天候與整備影響。
-  source: https://sanosaka.jp/lift/
+  note: 初期第 2 四人纜車 9:00-15:30，並非全年常規；各纜車依最新公告。
+  source: https://sanosaka.jp/12%E6%9C%8823%E6%97%A5%EF%BC%88%E6%B0%B4%EF%BC%89%E3%81%8B%E3%82%89%E3%81%AE%E9%99%90%E5%AE%9A%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E5%96%B6%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/
 trailMaps:
 - label: 白馬佐野坂雪場圖
   language: 日本語

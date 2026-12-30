@@ -38,9 +38,10 @@ contact:
   phone: 0269-34-2147
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/19～2027/3/31，實際開放日待確認
-  hours: 8:30-16:30 左右，依官方即時狀態頁為準
-  source: https://shigakogen.co.jp/winter/lift-price/
+  operatingPeriod: 2026/12/19～2027/3/31（官方計畫）
+  hours: 8:30-16:30
+  source: https://shigakogen.co.jp/lift-price/
+  note: 官方中央區營業計畫，實際開放及各纜車運行情況依最新公告。
 trailMaps:
 - label: 志賀高原全山雪場圖
   language: English

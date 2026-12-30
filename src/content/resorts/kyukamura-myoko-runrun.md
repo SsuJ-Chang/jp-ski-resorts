@@ -35,7 +35,7 @@ season:
   label: 2026-2027
   operatingPeriod: 預定 2026/12/26～2027/3/22
   hours: 平日 9:00-16:00；假日 9:00-16:00
-  note: 官方將原定 12/19 的開放日延至 12/26；實際營業仍受積雪影響。
+  note: 官方將原定 12/19 的開放日延至 12/26；實際營業仍受積雪影響。Weathernews 營業資訊另列 2026/12/26～2027/3/28；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.qkamura.or.jp/myoukou/ski/index.asp
 tickets:
   season: 2026-2027

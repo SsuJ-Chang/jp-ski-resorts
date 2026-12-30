@@ -40,7 +40,7 @@ season:
   operatingPeriod: 原預定 2026/12/12～2027/5/9；開放延期，日期未定
   hours: 8:30-16:00
   nightSkiingHours: 16:30-20:00
-  note: 原定 12/12 開放因積雪不足延期，實際開放日待公告。
+  note: 原定 12/12 開放因積雪不足延期，實際開放日待公告。Weathernews 另列 2026/12/27～2027/5/9；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.lottehotel.com/arai-resort/en/snow/ski-lift/economy-class
 trailMaps: []
 tickets:

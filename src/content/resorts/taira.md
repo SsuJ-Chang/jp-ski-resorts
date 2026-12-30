@@ -29,10 +29,11 @@ contact:
   phone: 0763-66-2911
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/12 起視降雪開放，因積雪不足延期；開幕日待公告
-  hours: 8:30-16:30
-  note: 12/12 為安全祈願祭，實際開放日期依積雪決定。
-  source: https://gokayama-taira.com/ski/
+  operatingPeriod: 2026/12/28 起營業（備案）；預計 2027/3 月下旬結束
+  hours: 8:30-16:00
+  note: 12/12 為安全祈願祭，實際開放日期依積雪決定。官網 12/30 顯示多部纜車正常運作；12/28 為備案開場日。
+  source: https://gokayama-taira.com/ski
+  nightSkiingHours: 暫停夜滑（依公告）
 tickets:
   season: 2026-2027
   currency: JPY

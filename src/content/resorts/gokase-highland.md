@@ -35,11 +35,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/dmRxHABJ1bt8dCts7
   phone: 0982-83-2144
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/26～2026/3/1
-  hours: 8:00-16:30
-  note: 初版依公開資料與官方 2025-2026 雪季公告整理；實際營業與開放雪道請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/38602/
+  label: 2026-2027
+  operatingPeriod: 2026/7/8 公告永久終止滑雪場營業
+  hours: 不適用（停業）
+  note: 營運公司於 2026/7/8 公告終止滑雪場業務，2026-2027 雪季不營業，並非僅因積雪不足暫停。
+  source: https://www.gokase.co.jp/ski/
+  nightSkiingHours: 不適用（停業）
 tickets:
   season: 2025-2026
   currency: JPY

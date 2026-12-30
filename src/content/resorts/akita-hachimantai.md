@@ -33,10 +33,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/cWVp9oDHuau9PNVy5
   phone: 0186-31-2020
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/11/21～2026/05/02
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33211/
+  label: 2026-2027
+  operatingPeriod: 2026/11 中旬～2027/5/5（官方計畫）
+  note: 1/12～3/12 部分平日休業，請依官網日曆；3/13～5/5 每日營業。
+  source: https://www.akihachi.jp/calen.html
+  hours: 9:00-16:00
 snowWeather:
   title: "秋田八幡平雪況天氣"
   provider: Japan-Ski.com

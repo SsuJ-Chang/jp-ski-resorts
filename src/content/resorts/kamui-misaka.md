@@ -32,11 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/6czJkZvWD6FppsNA9
   phone: 055-264-2614
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/3/29
-  hours: 9:00〜16:30
-  note: 2025-2026 雪季營業期間依 公開資訊整理；實際開放日與營業時間請以官方公告為準。
-  source: https://surfsnow.jp/guide/htm/r0325s.htm
+  label: 2026-2027
+  operatingPeriod: 2026/12/19～2027/3/28（官方計畫）
+  hours: 9:00-16:30
+  note: 2026-2027 雪季營業資訊依官方公告，實際開放日與營業時間依雪況調整。
+  source: https://misaka.kamuisp.com/price/
 trailMaps:
 - label: Kamui Misaka 官方雪道圖
   language: 日本語

@@ -34,11 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/aAedDmQRWWz9wbaC9
   phone: 01586-2-3111
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/04～2026/03/20
+  label: 2026-2027
+  operatingPeriod: 2027 年 1月～2027 年 3月（營業資訊，實際依雪況）
   hours: 平日：10:00〜21:00 / 假日：10:00〜21:00 / 夜滑：16:00〜21:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/31712/
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Japan-Ski 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。 既有時段為參考，尚未完整核對本季。
+  source: https://japan-ski.com/ja/resorts/yubetsu-gokazan
 snowWeather:
   title: "湧別町五鹿山 積雪與天氣"
   provider: Japan-Ski.com

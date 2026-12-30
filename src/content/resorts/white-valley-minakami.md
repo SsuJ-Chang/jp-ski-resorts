@@ -42,10 +42,10 @@ contact:
   phone: 0278-72-5094
 season:
   label: 2026-2027
-  operatingPeriod: 2026-2027 雪季休場
-  hours: 平日 9:00-16:00；週末及國定假日 8:30-16:15；3 月至結束 9:00-16:00
-  nightSkiingHours: 無
-  note: 官方公告本雪季因設備更新等因素停止營業。
+  operatingPeriod: 2026-2027 雪季暫停營業
+  hours: 不適用（停業）
+  nightSkiingHours: 不適用（停業）
+  note: 因設備更新，本雪季停止營業；復業時間待官方公告。
   source: https://www.whitevalley.jp/
 trailMaps:
 - label: White Valley 水上官方雪場・雪道頁

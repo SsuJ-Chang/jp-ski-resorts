@@ -42,7 +42,7 @@ season:
   operatingPeriod: 2026/12/12～2027/03/28
   hours: 日間 8:30-16:30；夜滑 16:30-21:00（指定營業日）
   nightSkiingHours: 16:30-21:00（指定營業日）
-  note: 夜滑日期與纜車運行時間依當季公告；目前票價頁為 2026-2027 雪季資訊。
+  note: 夜滑日期與纜車運行時間依當季公告；目前票價頁為 2026-2027 雪季資訊。Weathernews 營業資訊另列 2026/12/26～2027/3/28；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.madarao.jp/ski/price
 trailMaps:
 - label: 斑尾高原雪道圖

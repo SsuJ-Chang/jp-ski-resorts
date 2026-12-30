@@ -36,7 +36,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/14
   hours: 平日：8:30〜16:30 / 假日：8:30〜16:30
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 另列 2026/12/28～2027/3/14；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.shizenkan.jp/
 snowWeather:
   title: "Asahi 自然觀 Snow Park 積雪與天氣"

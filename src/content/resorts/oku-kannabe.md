@@ -36,10 +36,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/maeHeLJnQ9WKSCkeA
   phone: 0796-45-0510
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/15
-  hours: 依纜車及營運安排而異，官方頁面提供各設備當日運行資訊。
-  note: 2025-2026 營業期間摘要；實際開放日與營業時間請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12/28～2027/3/22（官方公告）
+  hours: 8:30-16:30
+  note: 實際開放日及營業時間依官方最新公告。
   source: https://okukan.com/price/
 trailMaps:
   - label: 奧神鍋官方雪道資訊

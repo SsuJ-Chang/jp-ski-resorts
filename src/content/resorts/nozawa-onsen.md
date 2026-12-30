@@ -52,10 +52,10 @@ contact:
   phone: 0269-85-3166
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/19～2027/3/28
+  operatingPeriod: 一般季至 2027/3/28；春滑至 2027/5/5（備案資訊）
   hours: 8:30-16:30；春季部分期間 8:10-16:00
   nightSkiingHours: 17:00-20:00
-  note: 2025-2026 冬季營業期間依官方票價頁與雪道狀態頁整理；每日開放雪道與纜車請以官網即時狀態為準。
+  note: 每日開放雪道與纜車請以官網即時狀態為準。Weathernews 與 SURF&SNOW 均列雪季結束 5/5；開場日兩者不同（12/2、11/28），需依官網確認。
   source: https://nozawaski.com/winter/lift_price/
 trailMaps:
 - label: 野澤溫泉雪場圖

@@ -33,9 +33,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/14
-  hours: 8:30-16:45
+  hours: 8:30-16:30
   nightSkiingHours: 無
-  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
+  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。官網列原定營業計畫 12/19～3/14；實際開放依積雪。
   source: https://www.owani-ski.com/price/
 tickets:
   season: 2026-2027

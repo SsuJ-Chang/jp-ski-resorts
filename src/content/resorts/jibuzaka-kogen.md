@@ -31,11 +31,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/5xoP2qUYc3okeb199
   phone: 0265-47-1111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/3/25
-  hours: 平日 8:30〜16:30；週末及國定假日、年末年初 8:15〜16:30
-  note: 2025-2026 雪季公開資訊；營業期間與時間會依積雪、天候及場內維護調整，出發前請以官方公告確認。
-  source: https://surfsnow.jp/guide/htm/r0253gc1.htm
+  label: 2026-2027
+  operatingPeriod: 2026/12/29～2027/3/25（營業資訊，實際依雪況）
+  hours: 平日 8:30-16:30；週末及國定假日 8:15-16:30
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/34829/
 trailMaps:
 - label: 治部坂高原雪道圖
   language: 日本語

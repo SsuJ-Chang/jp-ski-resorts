@@ -33,10 +33,10 @@ contact:
   phone: 0551-48-4111
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/12 開幕，兩度延期至 12/24 預定～2027/4/4
+  operatingPeriod: 2026/12/24～2027/4/4（備案營業資訊；實際以官網為準）
   hours: 中心館 8:00-17:00；纜車 8:30-16:30
-  note: 營業期間與時間可能依積雪、天候與整備狀況調整，出發前請確認官方公告。
-  source: https://www.sunmeadows.co.jp/winter/ticket/lift/#02
+  note: 營業期間與時間可能依積雪、天候與整備狀況調整，出發前請確認官方公告。原營業計畫為 原訂 2026/12/12 開幕，兩度延期至 12/24 預定～2027/4/4。Weathernews 與 SURF&SNOW 開放資訊列上述日期，實際開放仍以官網最新公告為準。
+  source: https://weathernews.jp/ski/spot/34903/
 tickets:
   season: 2026-2027
   currency: JPY

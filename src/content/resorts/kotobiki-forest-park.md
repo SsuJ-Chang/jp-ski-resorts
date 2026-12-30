@@ -35,11 +35,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/6rZovrjekpiXw3cA9
   phone: 0854-72-1021
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/03/01
-  hours: 平日：8:30〜16:30 假日：8:30〜16:30 夜滑：貸し切り販売限定（要予約）
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12/18～2027/3/7（營業資訊，實際依雪況）
+  hours: 8:30-16:30
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36804/
+  nightSkiingHours: 僅包場預約
 trailMaps:
 - label: 琴引 Forest Park 官方雪道資訊
   language: 日本語

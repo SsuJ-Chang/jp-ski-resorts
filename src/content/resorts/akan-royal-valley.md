@@ -36,10 +36,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/Mut1hKFuv2QLLHV16
   phone: 0154-66-3422
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/下旬～2026/03/上旬
-  hours: 平日：9:00〜16:00 / 假日：9:00〜16:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2027/1/5～2027/3 月上旬（營業資訊，實際依雪況）
+  hours: 9:00-16:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/31902/
 snowWeather:
   title: "阿寒 Royal Valley 積雪與天氣"

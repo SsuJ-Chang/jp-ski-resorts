@@ -36,7 +36,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/12/19～2027/3/31
   hours: 8:30-16:30（最終搭乘）
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。Weathernews 營業資訊另列 2026/12/25～2027/3/31；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.shirakabaresort.jp/snowpark/about/
 tickets:
   season: 2026-2027

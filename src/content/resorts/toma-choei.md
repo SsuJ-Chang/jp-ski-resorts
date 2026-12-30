@@ -35,9 +35,9 @@ contact:
   phone: 0166-84-2698
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2026 年 12 月下旬至 2027 年 3 月上旬，實際開放日待確認
-  hours: 平日：10:00〜16:00 / 假日：10:00〜16:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  operatingPeriod: 一般為 12 月下旬～3 月上旬；本季確切日期待官方公告
+  hours: 10:00-16:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。本季實際起迄日尚未確認。
   source: https://www.town.tohma.hokkaido.jp/all-about/03/01/1763
 tickets:
   season: 未標示

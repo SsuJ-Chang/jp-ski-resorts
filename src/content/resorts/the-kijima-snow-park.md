@@ -26,10 +26,10 @@ contact:
   phone: 0269-82-4150
 season:
   label: 2026-2027
-  operatingPeriod: 預定 2026/12/30 開放，結束日期待確認
-  hours: 平日 8:30〜16:30；假日 同上；夜間 無
-  note: 原訂 12/20 開放，最新公告改為 12/30；實際營業依積雪與官方公告調整。
-  source: https://weathernews.jp/ski/spot/44805/
+  operatingPeriod: 2027/1/9 預定開放；結束日期待公告
+  hours: 8:30-16:30（一般營業）
+  note: 原訂 12/20 開放，後延至 12/30；官網現在更新為 1/9 預定開場，實際依積雪。
+  source: https://kijima.snowpark.jp/snow/
 tickets:
   season: 2026-2027
   currency: JPY

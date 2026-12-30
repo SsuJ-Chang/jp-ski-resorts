@@ -34,11 +34,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/newDWGjVUj37fEXg7
   phone: 0229-83-3650
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/24～2026/02/26
-  hours: 假日：9:00〜16:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33406/
+  label: 2026-2027
+  operatingPeriod: 2026-2027 雪季暫停營業
+  hours: 不適用（停業）
+  note: 大崎市 2026/12/28 公告本雪季停業，並非永久關閉公告。
+  source: https://www.city.osaki.miyagi.jp/kanko/asobu/3/5120.html
+  nightSkiingHours: 不適用（停業）
 snowWeather:
   title: "上野野 積雪與天氣"
   provider: Weathernews

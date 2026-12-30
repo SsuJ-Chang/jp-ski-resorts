@@ -44,7 +44,7 @@ season:
   operatingPeriod: 2026/12/11～2027/4/11
   hours: 全日 9:00～17:00（前一雪季資料，待確認）
   nightSkiingHours: 無夜滑
-  note: 2026-2027 營業日期待官方確認；目前官方頁面仍顯示前一雪季的營業期間與時間。
+  note: 2026-2027 營業日期待官方確認；目前官方頁面仍顯示前一雪季的營業期間與時間。Weathernews 營業資訊另列 2026/12/12～2027/3/31；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.kamui-skilinks.com/
 trailMaps:
 - label: 神居滑雪場雪場圖

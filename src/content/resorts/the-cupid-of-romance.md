@@ -38,7 +38,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/12～2027/4/4；開放延期，日期未定
   hours: 8:00-16:30
-  note: 原定 12/12 開放因積雪不足延期，實際開放日待公告。
+  note: 原定 12/12 開放因積雪不足延期，實際開放日待公告。Weathernews 另列 2026/12/27～2027/4/4；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://kijimadaira-ski.com/charge/
 tickets:
   season: 2026-2027

@@ -34,11 +34,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/fFnEKyzbSRAfZuFb6
   phone: 0167-45-3567
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/09
-  hours: 平日：9:00〜20:30 / 假日：9:00〜20:30 / 夜滑：16:00〜20:30
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12/26～2027/3/7（營業資訊，實際依雪況）
+  hours: 9:00-20:30
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/31509/
+  nightSkiingHours: 16:00-20:30
 snowWeather:
   title: "日之出 積雪與天氣"
   provider: Weathernews

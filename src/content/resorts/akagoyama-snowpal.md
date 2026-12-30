@@ -31,11 +31,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/sFvHMxXVePnwRLwPA
   phone: 0749-86-4145
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/08
-  hours: 平日：9:30〜16:00 假日：9:30〜16:00
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/36008/
+  label: 2026-2027
+  operatingPeriod: 2026-2027 雪季停止營業
+  hours: 不適用（停業）
+  note: 官方公告本雪季不開放滑雪；此公告不等同雪遊憩設施全部停業。
+  source: https://woodypal.jp/facility/%E8%B5%A4%E5%AD%90%E5%B1%B1%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4-%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%91%E3%83%AB/
+  nightSkiingHours: 不適用（停業）
 trailMaps:
 - label: 赤子山 Snowpal 官方雪道資訊
   language: 日本語

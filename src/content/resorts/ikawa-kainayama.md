@@ -22,6 +22,13 @@ contact:
     en: Iuchinishi, Ikawa-Cho, Miyoshi, Tokushima 779-4805
     googleMaps: https://maps.app.goo.gl/FR3miW8ZXaPb2VCf9
   phone: 0883-78-3003
+season:
+  label: 2026-2027
+  operatingPeriod: 2026/3/1 起停止營業；2026-2027 雪季不營業
+  hours: 不適用（停業）
+  nightSkiingHours: 不適用（停業）
+  note: 官方觀光資料確認停止營業，本雪季未復業。
+  source: https://shikoku-tourism.com/spot/13830
 snowWeather:
   title: 井川腕山雪況天氣
   provider: Weathernews

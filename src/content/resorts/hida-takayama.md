@@ -35,7 +35,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/31 結束預定
   hours: 平日 8:30-16:30；假日 8:30-16:30
-  note: 營業期間與時間可能依積雪、天候與纜車運行狀況調整。
+  note: 營業期間與時間可能依積雪、天候與纜車運行狀況調整。Weathernews 另列 2026/12/29～2027/3/31；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.hidatakayama.or.jp/special/detail_223.html
 tickets:
   season: 2026-2027

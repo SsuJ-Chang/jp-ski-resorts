@@ -42,7 +42,7 @@ contact:
   phone: 011-682-6000
 season:
   label: 2026-2027
-  operatingPeriod: 2026/11/22～2027/5/5；奧林匹亞區 2026/12/5～2027/3/28
+  operatingPeriod: 2026/11/21～2027/5/5；奧林匹亞區 2026/12/5～2027/3/28（官方計畫）
   hours: 夜滑 16:00～20:00，纜車末班 19:40；各纜車營業時間依官方公告。
   note: 營業期間及開放範圍可能受積雪與天候影響。
   source: https://sapporo-teine.com/snow/course

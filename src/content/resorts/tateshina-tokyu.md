@@ -33,10 +33,10 @@ contact:
   phone: 0266-69-3245
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/18 開幕，延至 12/25 預定～2027/3/7
-  hours: 平日、週末及國定假日 9:00〜16:00
-  note: 12/25 能否開幕將依雪況判斷；1/11 後週一至週四休業，國定假日除外。
-  source: https://www.tateshina-tokyu.com/ski/ski-slope/
+  operatingPeriod: 2026/12/27～2027/3/7（預定）
+  hours: 9:00-16:00
+  note: 官網確認 12/30 營業中；除國定假日外週一至週四休業，12/18～1/11 不休。
+  source: https://www.tateshina-tokyu.com/ski/
 trailMaps:
 - label: 蓼科東急雪場圖
   language: 日本語

@@ -45,11 +45,11 @@ contact:
   phone: 050-1809-2606
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/1～2027/5/7
+  operatingPeriod: 2026/12/1～2027/5/5（官方雪季預定）
   hours: 8:00-17:00
   nightSkiingHours: 無夜滑
-  note: 官方雪道頁標示滑走可能日至 2027/5/7，實際開放雪道、纜車與春季營業會依積雪、天候及設備狀況調整；2026-2027 雪季取消夜滑。
-  source: https://www.tsugaike.gr.jp/snow/price
+  note: 12/30～1/3 部分纜車提早至 7:45；各纜車實際營運依官網。
+  source: https://www.tsugaike.gr.jp/blog/0017611/
 trailMaps:
 - label: 栂池高原雪場圖
   language: 日本語

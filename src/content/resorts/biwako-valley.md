@@ -30,11 +30,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/KHBwaoxJVTDNEe3PA
   phone: 077-592-1155
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/22
-  hours: 平日：8:30〜16:30 假日：8:30〜16:30
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/36001/
+  label: 2026-2027
+  operatingPeriod: 冬季觀光 2026/12/18～2027/3/22；滑雪自 12/28 起（預定）
+  hours: 9:00-16:30（各纜車依公告）
+  note: 觀光纜車營運與滑雪開放日不同。
+  source: https://www.biwako-valley.com/w_season/hours_fare_winter
 trailMaps:
 - label: 琵琶湖山谷官方雪道資訊
   language: 日本語

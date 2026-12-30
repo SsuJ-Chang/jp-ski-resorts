@@ -32,9 +32,10 @@ contact:
   phone: 026-254-2106
 season:
   label: 2026-2027
-  hours: 8:30〜16:15
-  note: 2026-2027 雪季票價已公開，營業期間與實際開放範圍仍以官方公告為準。
-  source: https://www.togakusi.com/ski/charge/
+  hours: 8:30-16:15
+  note: 2026-2027 雪季票價已公開，營業期間與實際開放範圍仍以官方公告為準。實際開放依積雪；第三方列 12/22 開場。
+  source: https://www.togakusi.com/ski/course/
+  operatingPeriod: 2026/12/12～2027/3/31（官方計畫）；中社區 12/26～3/7 指定週末及連假
 trailMaps:
   - label: 戶隱雪道圖
     language: 日本語

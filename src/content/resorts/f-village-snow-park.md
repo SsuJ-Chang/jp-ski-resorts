@@ -30,10 +30,10 @@ contact:
     en: Fbirejji, Kitahiroshima, Hokkaido 061-1116
     googleMaps: https://maps.app.goo.gl/7Pzsq6hm8BbU6BCB6
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/01～2026/02/末
-  hours: 10:00-16:00
-  note: 2025-2026 雪季官方公告於 2/28 結束營業；各活動區會依積雪與現場狀況調整開放。
+  label: 2026-2027
+  operatingPeriod: 本季營業期間待官方公告
+  hours: 本季營業時間待確認（舊時段 10:00-16:00）
+  note: 前一筆資料（2025-2026）：2025/12/01～2026/02/末。本季確切期間尚未取得，不沿用舊雪季日期。 舊時段僅供參考，非本季確認資訊。
   source: https://shorefield.jp/fv-snowpark/
 tickets:
   season: 2025-2026

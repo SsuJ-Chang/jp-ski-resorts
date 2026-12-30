@@ -33,10 +33,11 @@ contact:
   phone: 0165-28-3140
 season:
   label: 2026-2027
-  operatingPeriod: 已於 2026/6/30 廢止，2026-2027 雪季不營業
-  hours: 平日：13:00〜21:00、3月1日から16:00〜21:00、週一定假日（國定假日除外） / 假日：9:00〜17:00（週六、週日、國定假日） / 夜滑：16:00〜21:00（週末及國定假日17:00止）、週一定假日（國定假日除外）
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://www.city.shibetsu.lg.jp/soshikikarasagasu/gasshukunosato_supotsusuishinka/shiminsupotsukakari/610.html
+  operatingPeriod: 2026/6/30 廢止；2026-2027 雪季不營業
+  hours: 不適用（停業）
+  note: 士別市公告本雪場已廢止，滑雪場設施整合至日向雪場。
+  source: https://www.city.shibetsu.lg.jp/kosodatesaito/sankasuru/supotsushisetsu/4496.html
+  nightSkiingHours: 不適用（停業）
 snowWeather:
   title: "朝日 積雪與天氣"
   provider: Weathernews

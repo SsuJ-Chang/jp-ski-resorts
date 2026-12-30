@@ -48,8 +48,8 @@ season:
   label: 2026-2027
   operatingPeriod: 降雪與準備完成後至 2027/5/6，實際依積雪與當日營運公告調整
   hours: Line-8 Gondola 約 8:00-15:00 至 16:00；Line-A/B 約 8:10-15:20 至 15:50；Line-C 約 8:40-15:20 至 15:50；Line-E 約 8:50-15:25 至 16:00
-  note: 各纜車會依雪季開放階段、準備狀況與天候調整，Line-D 主要作為 Gondola 停駛時的替代運行。
-  source: https://www.hakuba47.co.jp/winter/ticket/lift_ticket/
+  note: 各纜車會依雪季開放階段、準備狀況與天候調整，Line-D 主要作為 Gondola 停駛時的替代運行。12/14 一度暫停部分營運、12/22 恢復，並非初次開幕；實際開放及收場以官網為準。
+  source: https://hakuba47.co.jp/en/news/news-10560/
 trailMaps:
 - label: Hakuba 47雪場圖
   language: 日本語

@@ -39,9 +39,10 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
-  hours: 請以官方營業時間公告為準
-  note: 因積雪不足暫緩開放，開放日將由官方另行公告。
+  hours: 9:00-16:00
+  note: 原開場因積雪不足延期，12/28 已部分開放；實際範圍依官方最新公告。
   source: https://www.ipponsugi.net/
+  nightSkiingHours: 無
 trailMaps:
 - label: 一本杉雪場圖
   language: 日本語

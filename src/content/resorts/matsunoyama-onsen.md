@@ -38,7 +38,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
   hours: 平日 9:30-17:00；假日 9:00-17:00
-  note: 原定 12/19 開放因積雪不足延期，實際開放日待公告。
+  note: 原定 12/19 開放因積雪不足延期，實際開放日待公告。Weathernews 另列 2026/12/28～2027/3/31；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.matsunoyama-ski.com/
 tickets:
   season: 2026-2027

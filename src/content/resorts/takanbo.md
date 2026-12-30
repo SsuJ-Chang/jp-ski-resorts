@@ -30,9 +30,9 @@ contact:
   phone: 0763-67-3766
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/25～2027/3/7 預定
-  hours: 8:00-16:30
-  note: 實際開放依積雪與官方公告調整。
+  operatingPeriod: 2026/12/29 開放～2027/3/7（預計）
+  hours: 8:00-16:00
+  note: 實際開放依積雪與官方公告調整。官網 12/28 公告 12/29 全面滑走可，原定開場日已延期。
   source: https://gokayama-kankou.com/
 tickets:
   season: 2026-2027

@@ -40,7 +40,7 @@ season:
   label: 2026-2027
   operatingPeriod: 預計 2026/12/25～2027/3/7
   hours: 平日：9:00〜17:00 假日：9:00〜17:00 夜滑：17:00〜20:45
-  note: 實際營運會受積雪、天候與官方公告影響。
+  note: 實際營運會受積雪、天候與官方公告影響。Weathernews 營業資訊另列 2026/12/29～2027/3/7；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.gp-onuma.com/wp/wp-content/themes/gp-onuma_ver2/img/ski/pamphlet2026-2027.pdf
   nightSkiingHours: 17:00〜20:45
 tickets:

@@ -34,7 +34,7 @@ season:
   label: 2026-2027
   operatingPeriod: 預定 2026 年 12 月下旬開放，結束日期待公告
   hours: 平日 9:00-16:30；假日 9:00-16:30
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。Weathernews 列時段 9:00-16:00；與既有資料不同，常規時段待官方確認。
   source: https://www.sekionsen.jp/
 tickets:
   season: 2026-2027

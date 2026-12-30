@@ -37,7 +37,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/12/24～2027/03/28
   hours: 平日：8:30〜16:15（2 月以後至 16:30） / 假日：8:00〜16:15（2 月以後至 16:30）
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 營業資訊另列 2026/12/26～2027/3/28；日期差異尚未由官網核實，請依官方最新公告。
   source: https://katashinakogen.co.jp/facility/
 trailMaps:
 - label: 片品高原官方雪道圖

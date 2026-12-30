@@ -30,10 +30,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/bXiwr3CAKjgNMw6q7
   phone: 0767-57-0022
 season:
-  label: 2025-2026
-  operatingPeriod: 營業期間依積雪與官方公告調整
-  note: 官方頁面未列固定雪季日期；出發前請以官方設施頁、電話或 公開雪況資訊確認。
-  source: https://www.city.nanao.lg.jp/syougai/shisetsu/korosa.html
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/2 月下旬（營業資訊，實際依雪況）
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/35611/
+  hours: 9:00-16:00
 tickets:
   season: 2025-2026
   currency: JPY

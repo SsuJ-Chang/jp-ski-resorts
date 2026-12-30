@@ -43,9 +43,9 @@ contact:
   phone: 025-787-3301
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
+  operatingPeriod: 2026/12/19～2027/3/28（官方原計畫）；Japan-Ski 列12/27起營業
   hours: 8:30-16:30
-  note: 原定 12/19 開放因積雪不足延期，實際開放日待官方公告。
+  note: 原定 12/19 開放因積雪不足延期，實際開放日待官方公告。實際營業範圍請查官網最新公告。
   source: https://www.yuzawa-nakazato.com/winter/fee/
 trailMaps:
 - label: 湯澤中里雪場圖

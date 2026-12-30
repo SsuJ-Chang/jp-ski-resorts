@@ -38,7 +38,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/12/25～2027/3/7（預定）
   hours: 平日、週末及國定假日 8:30〜16:00
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。Weathernews 營業資訊另列 2026/12/31～2027/3/7；日期差異尚未由官網核實，請依官方最新公告。
   source: https://komaganeski.com/price/
 tickets:
   season: 2026-2027

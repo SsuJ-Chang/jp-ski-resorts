@@ -32,11 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/k5irGqxy1gCECMoa8
   phone: 0740-22-2486
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/15
-  hours: 平日：8:30〜17:00 假日：土休週日8:00〜17:00日(変動あり） 夜滑：無
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/36007/
+  label: 2026-2027
+  operatingPeriod: 2026/12/25～2027/3/22（官方計畫）
+  hours: 平日 8:30-17:00；指定假日提早開放，時間依月別纜車表
+  note: 實際開放日、纜車營業時間與夜滑日依官方最新公告。
+  source: https://www.hakodateyama.com/winter/slope/
 trailMaps:
 - label: 箱館山 官方雪道資訊
   language: 日本語

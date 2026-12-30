@@ -37,12 +37,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/nWTPU3CCX2kUhnBb9
   phone: 0138-67-3355
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/3/31
-  hours: 平日：9:00〜17:00 假日：9:00〜17:00 夜滑：9:00〜21:00(12/27〜3/1予定）
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
+  label: 2026-2027
+  operatingPeriod: 2026/12/20～2027/3/31（營業資訊，實際依雪況）
+  hours: 9:00-17:00
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/32301/
-  nightSkiingHours: 9:00〜21:00(12/27〜3/1予定）
+  nightSkiingHours: 1/2～2/28 指定夜滑日營業至 21:00（預定）
 tickets:
   season: 2025-2026
   currency: JPY

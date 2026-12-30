@@ -34,10 +34,11 @@ contact:
   phone: 0234-62-2020
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2026/12/26～2027/3/7，依雪況調整
-  hours: 平日：13:00〜21:00 / 假日：8:30〜20:30 / 夜滑：17:00〜21:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33515/
+  operatingPeriod: 2026/12/30 開放；結束日待確認
+  hours: 12/30～1/3 8:30-16:30；其他日期依公告
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。開放初期僅人工雪道及主雪道下部。
+  source: https://matuyama-net.com/ski/
+  nightSkiingHours: 12/30～1/3 無夜滑；之後依公告
 tickets:
   season: 2026-2027
   currency: JPY

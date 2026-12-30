@@ -34,10 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/riWeNFRsxiQXEAvS9
   phone: 017-738-0343
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/05/03
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/5 月上旬（營業資訊，實際依雪況）
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33105/
+  hours: 9:00-16:00；冬季至 2/28 約 15:20 結束
 snowWeather:
   title: "八甲田雪況天氣"
   provider: Japan-Ski.com

@@ -33,10 +33,11 @@ contact:
   phone: 0155-65-2121
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2026/12/26～2027/3/14；12/31、1/1 休業
-  hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：營業しない
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  operatingPeriod: 2026/12/29 部分開放～2027/3/14（預計）；12/31、1/1 休業
+  hours: 9:00-16:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。芽室町 12/28 公告 12/29 開放部分雪道。
   source: https://www.memuro.net/administration/soshiki/kankyoudoboku/shin-arashiyama/2025-1112-1623-114.html
+  nightSkiingHours: 無
 tickets:
   season: 2026-2027
   currency: JPY

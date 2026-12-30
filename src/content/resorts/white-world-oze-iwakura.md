@@ -38,10 +38,11 @@ contact:
   phone: 0278-58-7777
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/12～2027/4/4；開放延期，日期未定
-  hours: 平日：8:30〜16:45 假日：8:30〜16:45 夜滑：16:30〜20:00(12/31、1/3、1/10、1/11、1/17、1/24、1/31、2/7、2/14、2/21、2/22、2/28）
-  note: 原定 12/12 開放因積雪不足延期；實際開放日請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/34207/
+  operatingPeriod: 原訂 2026/12/12～2027/4/4；備案列 12/26 起營業
+  hours: 8:30-16:45（末班 16:30）
+  note: 原定 12/12 開放因積雪不足延期；實際開放日請以官方公告為準。官網列常規日期；夜滑為上述 11 日，實際依雪況。
+  source: https://www.oze-iwakura.co.jp/ski/price/hours/
+  nightSkiingHours: 16:30-20:00（12/31、1/2、1/9、1/10、1/16、1/23、1/30、2/6、2/13、2/20、2/27）
 trailMaps:
 - label: White World 尾瀨岩鞍官方雪道資訊
   language: 日本語

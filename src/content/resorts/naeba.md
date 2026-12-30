@@ -43,11 +43,11 @@ contact:
   phone: 025-789-4117
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/18～2027/4/4
+  operatingPeriod: 2026/12/22 開放～2027/4/4（預計）
   hours: 8:00～17:00；夜間營業期間至 20:30
   nightSkiingHours: 夜間營業期間至 20:30
-  note: 一般營業時間為 8:00～17:00，夜間營業期間全日延長至 20:30；各纜車與雪道開放狀況依當日公告調整。
-  source: https://www.princehotels.co.jp/ski/naeba/winter/lift/
+  note: 一般營業時間為 8:00～17:00，夜間營業期間全日延長至 20:30；各纜車與雪道開放狀況依當日公告調整。新潟縣官方觀光資訊列 12/22 滑雪開放，業者原規劃 12/18；每日纜車及夜滑依業者最新公告。
+  source: https://niigata-kankou.or.jp/spot/detail_10680.html
 trailMaps:
 - label: 苗場雪場圖
   language: 日本語

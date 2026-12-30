@@ -37,10 +37,10 @@ contact:
   phone: 0255-86-6211
 season:
   label: 2026-2027
-  operatingPeriod: 預定 2026/12/26～2027/3/28
+  operatingPeriod: 2026/12/27～2027/3/28（備案營業資訊；實際以官網為準）
   hours: 8:30～16:00
-  note: 原定 12/19 開放因積雪不足延期至預定 12/26；實際營業請以官方公告為準。
-  source: https://www.princehotels.co.jp/ski/myoko/winter/coursemap/
+  note: 原定 12/19 開放因積雪不足延期至預定 12/26；實際營業請以官方公告為準。原營業計畫為 預定 2026/12/26～2027/3/28。Weathernews 與 SURF&SNOW 開放資訊列上述日期，實際開放仍以官網最新公告為準。
+  source: https://weathernews.jp/ski/spot/35423/
 trailMaps:
 - label: 杉之原雪道圖
   language: 日本語

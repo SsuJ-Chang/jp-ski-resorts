@@ -40,7 +40,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 8:30-16:45
-  note: 原定 12/19 開放因積雪不足延期，實際開放日待公告。
+  note: 原定 12/19 開放因積雪不足延期，實際開放日待公告。Weathernews 另列 2026/12/27～2027/3/28；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://fujiwaraski.com/charge/
 trailMaps:
 - label: 藤原官方雪道資訊

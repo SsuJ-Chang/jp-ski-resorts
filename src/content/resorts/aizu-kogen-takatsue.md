@@ -31,9 +31,9 @@ contact:
   phone: 0241-78-2220
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/22
-  note: 實際開放日與營業範圍請以官方最新公告為準。
-  source: https://takatsue.jp/information/8/
+  operatingPeriod: 2027/1/2 預定開放～2027/3/22（原結束計畫）
+  note: 12/29 官方更新，原定 12/18 的開放日延期，實際依積雪。
+  source: https://www.takatsue.jp/information/9/
 tickets:
   season: 2026-2027
   currency: JPY

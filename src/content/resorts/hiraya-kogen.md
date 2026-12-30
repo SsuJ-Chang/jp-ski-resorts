@@ -33,11 +33,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/GHpJWyRMtgCGuBBs6
   phone: 0265-48-2100
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/15
-  hours: 平日 8:30-16:00，週末與國定假日 8:00-16:30
-  note: 2025-2026 雪季起每週三公休；年末年始、天候、積雪與場內整備可能調整營業內容，出發前請以官方公告為準。
-  source: https://hiraya-kougen.com/winter/index.php
+  label: 2026-2027
+  operatingPeriod: 2026/12/30～2027/3/22（營業資訊，實際依雪況）
+  hours: 平日 8:30-16:00；週末及國定假日 8:00-16:30
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/44807/
 tickets:
   season: 2025-2026
   currency: JPY

@@ -43,7 +43,7 @@ season:
   operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 8:30-16:30
   nightSkiingHours: 18:00-20:00
-  note: 原定 12/19 開放因積雪不足延期；夜滑僅於官方指定日期營業。
+  note: 原定 12/19 開放因積雪不足延期；夜滑僅於官方指定日期營業。Weathernews 另列 2026/12/28～2027/3/28；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://togari.jp/winter/gelande/
 trailMaps:
 - label: 戶狩溫泉雪場地圖

@@ -31,10 +31,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/mz4YqsEPBYWknX21A
   phone: 0198-25-2711
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/23～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/3/14（營業資訊，實際依雪況）
   hours: 9:00-16:00
-  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33306/
 snowWeather:
   title: "花卷市鉛溫泉雪況天氣"

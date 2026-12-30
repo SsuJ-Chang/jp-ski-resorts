@@ -34,10 +34,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/LuEpoMNDNH8eRRY7A
   phone: 0796-92-1005
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/02/28
-  hours: 平日：9:00〜16:40 / 假日：8:00〜16:40
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12/28～2027/3/7（營業資訊，實際依雪況）
+  hours: 平日 9:00-16:40；週末及國定假日 8:00-16:40
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36319/
 trailMaps:
   - label: 但馬牧場公園官方雪道資訊

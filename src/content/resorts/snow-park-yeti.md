@@ -32,12 +32,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/u4Boj4WHwEX5MZ4v8
   phone: 055-998-0636
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/10/24～2026/3/29
-  hours: 平日 9:00-22:00、假日 9:00-22:00
-  nightSkiingHours: 17:00-22:00
-  note: 營業至 22:00 並有夜滑；實際營業日與雪道開放請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/35003/
+  label: 2026-2027
+  operatingPeriod: 2026/10/23～2027/3/28（預計）
+  hours: 通常 9:00-22:00；指定日 10:00-22:00 或 9:00-18:00
+  nightSkiingHours: 當期公告 15:30-22:00；實際依日曆
+  note: 本雪季無通宵營業，夜滑與日間營業依官方日曆。
+  source: https://www.yeti-resort.com/service/
 tickets:
   season: 2025-2026
   currency: JPY

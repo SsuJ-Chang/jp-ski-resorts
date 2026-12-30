@@ -42,7 +42,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026 年 12 月 11 日預計全面開放；若雪況允許，目標於 12 月上旬預先開放
   hours: 待官方公布
-  note: 官方目前僅公告預計全面開放日與可能的預先開放時程；每日營業時段及雪季結束日仍待公告。
+  note: 官方目前僅公告預計全面開放日與可能的預先開放時程；每日營業時段及雪季結束日仍待公告。Japan-Ski 列時段 8:30-16:00；與既有資料不同，常規時段待官方確認。
   source: https://www.instagram.com/p/Def4oXjGtg0/
 trailMaps:
 - label: 爺岳雪場圖

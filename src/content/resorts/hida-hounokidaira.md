@@ -35,7 +35,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/12 開幕，延期至 12/25 目標～2027/3/28 預定
   hours: 平日 8:30-16:30；假日 8:00-16:30
-  note: 營業期間與時間可能依積雪、天候與纜車運行狀況調整。
+  note: 營業期間與時間可能依積雪、天候與纜車運行狀況調整。Weathernews 另列 2026/12/26～2027/3/28；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://hounoki-daira.com/
 tickets:
   season: 2026-2027

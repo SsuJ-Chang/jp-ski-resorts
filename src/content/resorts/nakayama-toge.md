@@ -33,11 +33,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/yVU8fe3FF6afzaf76
   phone: 0136-33-3373
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/4/1～2026/5/6
-  hours: 平日：9:00〜16:00 假日：9:00〜16:00 夜滑：無
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
-  source: https://weathernews.jp/ski/spot/31606/
+  label: 2026-2027
+  operatingPeriod: 春滑 2027/4/1～5/9；Fun Park 4/3～5/9（預定）
+  hours: 春滑 9:00-16:00；Fun Park 10:00-15:30
+  note: 實際依積雪與天候調整。
+  source: https://nakayama-ski.com/
+  nightSkiingHours: 無
 tickets:
   season: 2025-2026
   currency: JPY

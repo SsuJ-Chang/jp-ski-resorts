@@ -40,10 +40,11 @@ contact:
   phone: 0269-34-2241
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/4 開始部分營業，預定至 2027/5/5
-  note: 曾因雪況暫停，12/18 起恢復部分營業；4 月起多為週末及指定日營業。
+  operatingPeriod: 2026/12/4 部分開放；常規計畫 12/5～2027/5/5
+  note: 官方中央區營業計畫，實際開放及各纜車運行情況依最新公告。 夜滑為年末年初、週三至週六及 1/10、3/21 的指定日期。
   hours: 8:30-16:30
-  source: https://shigakogen-ski.or.jp/winter/ticket/
+  source: https://shigakogen.co.jp/lift-price/
+  nightSkiingHours: 12/24～3/21 指定日期 18:30-21:00（3 月平日至 20:45）
 trailMaps:
 - label: 志賀高原全山雪場圖
   language: English

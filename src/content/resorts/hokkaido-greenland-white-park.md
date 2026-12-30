@@ -31,11 +31,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/HTYufrLLN288vVNZ9
   phone: 0126-22-2121
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/08～2026/02/25
-  hours: 平日：9:00〜16：00夜滑開催日限定21：00止營業 / 假日：9:00〜16：00夜滑開催日限定21：00止營業 / 夜滑：16:00〜21:00夜滑開催日限定
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12/18～2027/2 月下旬（營業資訊，實際依雪況）
+  hours: 9:00-16:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/31507/
+  nightSkiingHours: 指定日 16:00-20:00
 snowWeather:
   title: "北海道 Greenland White Park 積雪與天氣"
   provider: Japan-Ski.com

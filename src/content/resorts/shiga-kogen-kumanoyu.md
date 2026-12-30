@@ -36,9 +36,10 @@ contact:
   phone: 0269-34-2166
 season:
   label: 2026-2027
-  operatingPeriod: 2026/11/21 開始部分營業，預定至 2027 年 5 月上旬
+  operatingPeriod: 2026/11/21 開放～2027/5/9（預計）
   hours: 8:30-16:30 左右，依官方即時狀態頁為準
-  source: https://www.kumanoyu.co.jp/lift/index.html#ticket
+  source: https://kumanoyu.co.jp/lift/
+  note: 分纜車運行與夜滑以官方公告為準。
 trailMaps:
 - label: 志賀高原全山雪場圖
   language: English

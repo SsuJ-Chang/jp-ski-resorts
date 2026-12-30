@@ -24,6 +24,12 @@ contact:
     en: 81, Shimonoya-ko, Nishinokawa, Saijo-shi, Ehime, 793-0215
     googleMaps: https://maps.app.goo.gl/VQM7k4QEmaMo1Wg3A
   phone: 0897-59-0331
+season:
+  label: 2026-2027
+  operatingPeriod: 2026/12/29～2027/3/7（預定）；1/1 休業
+  hours: 雪場 9:00-16:30；箱型纜車 8:40-17:00
+  nightSkiingHours: 無
+  source: https://www.ishizuchi.com/winter/
 snowWeather:
   title: 石鎚雪況天氣
   provider: Japan-Ski.com

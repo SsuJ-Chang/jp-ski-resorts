@@ -41,8 +41,9 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/18 開幕，因積雪不足延期；2027/4/4 結束預定
   hours: 日間纜車 8:30-16:30；夜滑 16:30-20:00（指定日期）
-  note: 新開幕日待公告；觀光纜車運行不代表滑雪區已開放。夜滑安排於 2026/12/29～2027/3/22 的指定日期，請以實際公告為準。
+  note: 觀光纜車運行不代表滑雪區已開放。夜滑日期依最新官網公告；Weathernews 列 12/22 開場。
   source: https://www.932-onsen.com/winter/ryokin/
+  nightSkiingHours: 16:30-20:00（12/29～3/21 每週六、12/29～1/3、1/10、3/21）
 trailMaps:
 - label: 草津溫泉 官方雪道資訊
   language: 日本語

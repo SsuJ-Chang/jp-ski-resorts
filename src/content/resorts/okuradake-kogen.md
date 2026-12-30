@@ -35,9 +35,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/20 開幕，因積雪不足延期；2027/3/21 結束預定
-  hours: 營業開始日至 2 月底為週二至週六 8:30-21:00、週日 8:30-17:00；3 月起若有積雪則 16:00-21:00
+  hours: 開場日至 2 月底：週二至週六 8:30-21:00、週日 8:30-17:00（週一為國定假日時至 21:00）；3 月起有積雪時 17:00-21:00
   nightSkiingHours: 週二至週六夜間營業至 21:00，實際依官方營業日曆與雪況調整
-  note: 週一休業；若週一為假日，隔週二休業。實際開放日請以官方營業日曆為準。
+  note: 週一休業；國定假日為週一時順延至週二。實際開場依公告。
   source: https://komatsu-ccf.com/sports/ookuradake_kogen_ski_resort/guide/
 tickets:
   season: 官方公布票價（雪季未標示）

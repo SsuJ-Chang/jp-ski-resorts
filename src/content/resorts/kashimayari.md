@@ -41,9 +41,9 @@ contact:
   phone: 0261-23-1231
 season:
   label: 2026-2027
-  operatingPeriod: 2026-12-12～2027-03-22
-  hours: 08:30-16:00
-  note: 平日與週末假日的纜車運行時間均為 08:30-16:00；實際開放雪道與纜車仍依當日公告為準。
+  operatingPeriod: 2026/12/12～2027/3/22（官方計畫）
+  hours: 8:30-16:00
+  note: 平日與週末假日的纜車運行時間均為 08:30-16:00；實際開放雪道與纜車仍依當日公告為準。實際依雪況及官方公告；設施與雪遊樂區另有營業時間。
   source: https://www.kashimayari.net/snow/tickets/
 trailMaps:
 - label: 鹿島槍雪場圖

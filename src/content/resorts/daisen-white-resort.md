@@ -34,11 +34,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/fKgkBZkjgRWC5yYP8
   phone: 0859-52-2315
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/3/22
-  hours: 8:30-17:00
-  note: 2025-2026 雪季資訊已更新結束；下雪季資訊預計 11 月後再更新。實際營業日與開放區域請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12/28～2027/3/28（營業資訊，實際依雪況）
+  hours: 8:30-16:30
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36904/
+  nightSkiingHours: 無
 trailMaps:
 - label: 大山白色度假村雪道圖
   language: 日本語

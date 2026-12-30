@@ -31,11 +31,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/FQ49q2mn5omQVCaKA
   phone: 0172-84-2020
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/08
-  hours: 平日 10:00-17:00；假日 9:00-17:00
-  nightSkiingHours: 17:00-21:00（週一、三、五、六）
-  note: 營業期間與時間為公開雪場資料；夜滑日與接駁安排請以官方最新公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/3/14（營業資訊，實際依雪況）
+  hours: 平日 10:00-17:00；週末、國定假日及寒假 9:00-17:00
+  nightSkiingHours: 週一、三、五、六 17:00-21:00
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33113/
 snowWeather:
   title: "Soma Romantopia 雪況天氣"

@@ -29,11 +29,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/BrU8vvaG4kGXN6Mb6
   phone: 059-392-2261
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/10～2026/3/15
-  hours: 纜車 9:00-16:00；滑雪纜車 9:30-15:30
-  note: 無夜滑；雪場位於御在所岳山上，需另行搭乘纜車上山，營業時間可能依天候調整。
+  label: 2026-2027
+  operatingPeriod: 2027/1/1～2027/3 月下旬（營業資訊，實際依雪況）
+  hours: 箱型纜車 9:00-16:00（下山最終 16:30）；滑雪纜車 9:30-15:30
+  note: 無夜滑；雪場位於御在所岳山上，需另行搭乘纜車上山，營業時間可能依天候調整。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/35301/
+  nightSkiingHours: 無
 tickets:
   season: 2025-2026
   currency: JPY

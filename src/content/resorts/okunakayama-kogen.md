@@ -38,8 +38,10 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延至預計 12/25；預計營業至 2027/3/28
-  note: 實際開放日與營業範圍請以官方最新公告為準。
-  source: https://www.okunakayamakogen.jp/winter-season/lift-status/
+  note: 實際開放日與營業範圍請以官方最新公告為準。官網原營業計畫 12/19 起，備案列 12/27 開放；實際開放依官網。
+  source: https://www.okunakayamakogen.jp/winter-season/
+  hours: 平日 8:40-16:20；週末及國定假日 8:30-16:30
+  nightSkiingHours: 週末及國定假日 16:00-20:00
 tickets:
   season: 2026-2027
   currency: JPY

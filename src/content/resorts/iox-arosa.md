@@ -34,7 +34,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/18 開幕，因積雪不足延期；2027/3/7 結束預定
   hours: 8:00-16:30；週六 8:00-21:00
-  note: 新開幕日待官方公告。
+  note: 新開幕日待官方公告。Weathernews 另列 2026/12/28～2027/3/7；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://iox-arosa.jp/
   nightSkiingHours: 週六 16:30-21:00
 tickets:

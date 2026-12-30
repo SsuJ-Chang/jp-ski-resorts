@@ -39,7 +39,8 @@ season:
   label: 2026-2027
   hours: 8:30-16:30
   note: NINJA Lift 最後運行至 16:30，REWILD Lift 最後運行至 16:00。官方公告下個雪季將恢復使用峰の原高原スキー場名稱；實際營業日期、時間與開放雪道會依天候、積雪及道路狀況調整。
-  source: https://rewild-ninja-snow-highland.com/info/
+  source: https://weathernews.jp/ski/spot/34838/
+  operatingPeriod: 2026/12/26～2027/3/28（備案營業資訊，實際依官方公告）
 tickets:
   season: 2026-2027
   currency: JPY

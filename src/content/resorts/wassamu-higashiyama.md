@@ -37,7 +37,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；開放日待公告，預計營業至 2027/3/21
   hours: 平日：12 月至 2 月為10:00〜20:00、3 月為13:00〜20:00 / 假日：週日限定10:00〜日落前 / 夜滑：12 月至 1 月為週一至週六、2 月起為週二至週六
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 另列 2026/12/26～2027/3/21；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.town.wassamu.hokkaido.jp/school-board/facility/ski-resort/
 tickets:
   season: 2026-2027

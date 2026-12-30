@@ -39,9 +39,10 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；預計營業至 2027/3/31
-  hours: 平日：8:30〜17:00 / 假日：8:30〜17:00 / 夜滑：17:00〜22:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  hours: 8:30-17:00（四人纜車依日落時間調整）
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。官網常規期間 12/12～3/31；開場曾延期，Weathernews 列 12/26，實際以官網最新公告為準。
   source: https://jxj.co.jp/gelande/
+  nightSkiingHours: 17:00-21:00（12/19～3/7 計畫）
 tickets:
   season: 2026-2027
   currency: JPY

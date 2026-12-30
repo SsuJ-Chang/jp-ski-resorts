@@ -33,10 +33,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/183c3hUZ45Gdhyxt6
   phone: 0575-73-2206
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/5～2026/3/15，實際依官方公告調整
-  hours: 8:30-16:00
-  note: 官方飯店英文首頁列出 2026 年營業期間；TAKASU MOUNTAINS 區域頁仍保留 2024-2025 摘要資訊。
+  label: 2026-2027
+  operatingPeriod: 本季營業期間待官方公告
+  hours: 本季營業時間待確認（舊時段 8:30-16:00）
+  note: 前一筆資料（2025-2026）：2026/1/5～2026/3/15，實際依官方公告調整。本季確切期間尚未取得，不沿用舊雪季日期。 舊時段僅供參考，非本季確認資訊。
   source: https://www.gujyokogen-hotel.com/en/
 trailMaps:
 - label: TAKASU MOUNTAINS 區域雪場介紹

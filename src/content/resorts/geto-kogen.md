@@ -39,8 +39,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 2026/11/28 開放，預計營業至 2027/5/5；暫停後預計 2026/12/20 恢復部分滑行
-  note: 實際開放日、營業時間與營業範圍請以官方最新公告為準。
+  note: 實際開放日、營業時間與營業範圍請以官方最新公告為準。營業時段參考 Weathernews 本季資訊；實際依官方公告。
   source: https://www.getokogen.com/winter/index.html
+  hours: 8:30-16:30
 tickets:
   season: 2025-2026
   currency: JPY

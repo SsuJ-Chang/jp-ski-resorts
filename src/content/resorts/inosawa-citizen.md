@@ -34,9 +34,10 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 2025-2026 雪季結束後停止營業，2026-2027 雪季不開放
-  hours: 平日：10:00〜16:00 / 假日：10:00〜16:00 / 夜滑：無
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  hours: 不適用（停業）
+  note: 既有官方營運公告列前一雪季結束後停止營業，2026-2027 雪季不開放。
   source: https://www.asahikawa-dpc.co.jp/4ski/skiindex.html
+  nightSkiingHours: 不適用（停業）
 snowWeather:
   title: "伊之澤市民 積雪與天氣"
   provider: Weathernews

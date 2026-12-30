@@ -33,10 +33,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/L4MiAomtUNZz2K6x7
   phone: 0158-24-7099
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/上旬～2026/03/中旬
-  hours: 平日：9:00〜21:00(第1ロマンスリフト)、9:30〜日落(第2リフト) / 假日：9:00〜17:00(第1ロマンスリフト)、9:00〜日落(第2リフト)
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2027/1 月上旬～2027/3 月中旬（營業資訊，實際依雪況）
+  hours: 第 1 雙人纜車平日 9:00-21:00、假日 9:00-17:00；第 2 纜車平日 9:30 起、假日 9:00 起，至日落
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/31716/
 snowWeather:
   title: "市營大山積雪與天氣"

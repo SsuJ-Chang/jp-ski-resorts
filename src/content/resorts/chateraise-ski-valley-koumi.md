@@ -37,7 +37,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開幕，再延期至 12/23 前後目標～2027/3/25 預定
   hours: 全日 8:30〜16:30
-  note: 正式開幕日待公告；2/7～2/28 的週日預定早朝營業，實際依雪況調整。
+  note: 正式開幕日待公告；2/7～2/28 的週日預定早朝營業，實際依雪況調整。Weathernews 另列 2026/12/23～2027/3/25；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://koumi.chateraiseski.jp/fee/lift/
 tickets:
   season: 2026-2027

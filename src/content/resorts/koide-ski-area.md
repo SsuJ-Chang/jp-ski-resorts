@@ -39,9 +39,9 @@ trailMaps:
 season:
   label: 2026-2027
   operatingPeriod: 預計 2026/12/29～2027/3/7，依雪況調整
-  hours: 平日 9:00-16:30；假日 9:00-17:00
+  hours: 平日 9:00-15:30；週末及國定假日 9:00-16:30
   nightSkiingHours: 17:00-20:00（1-3 月每週六）
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。Weathernews 本季常規營業時段；出發前請查官網。
   source: https://weathernews.jp/ski/spot/35417/
 tickets:
   season: 2026-2027

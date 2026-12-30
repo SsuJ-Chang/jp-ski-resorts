@@ -36,9 +36,9 @@ contact:
   phone: 0241-73-2111
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/22
-  note: 實際開放日與營業範圍請以官方最新公告為準。
-  source: https://www.nango-ski.com/information/3767/
+  operatingPeriod: 2027/1/2 預定開放；結束日期待確認
+  note: 12/30 官方更新開放日；實際營業範圍及時間以開放公告為準。
+  source: https://www.nango-ski.com/information/3802/
 tickets:
   season: 2026-2027
   currency: JPY

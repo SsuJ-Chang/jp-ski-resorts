@@ -33,9 +33,9 @@ contact:
   phone: 0153-85-2172
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2027/1/1～2027/2/28，實際開放日依雪況調整
-  hours: 平日：9:00〜16:00（2月は水・週四・週末及國定假日營業） / 假日：9:00〜16:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  operatingPeriod: 2027/1/1～2027/2/28（預定）
+  hours: 9:00-16:00；1 月每日、2 月週末及國定假日
+  note: 實際開放日依積雪及官方公告。
   source: https://weathernews.jp/ski/spot/32104/
 tickets:
   season: 未標示

@@ -33,11 +33,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/gPtSv5naurcaZyoq8
   phone: 0237-74-2778
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/下旬～2026/03/15
-  hours: 平日：16:30〜21:00(夜滑限定營業) / 假日：9:00〜16:30※年末年始期間予定 (12月31日〜1月1日は暫停營運) / 夜滑：17:30〜21:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12/18～2027/3/7（營業資訊，實際依雪況）
+  hours: 平日僅夜滑 16:30-20:30；假日 9:00-16:30
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33521/
+  nightSkiingHours: 17:30-20:30；週二休業（國定假日除外），1/1、2/24、2/25 休業
 snowWeather:
   title: "西川町民 積雪與天氣"
   provider: Japan-Ski.com

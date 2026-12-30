@@ -37,9 +37,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 2026/12/18 部分雪道開放～2027/3/22 預定
-  hours: 8:00-16:00
+  hours: 12/30 當期 8:00-16:30（依營業日期調整）
   nightSkiingHours: 無夜滑
-  note: 營業時間可能依時期與天候調整，請以官方公告為準。
+  note: 營業時間可能依時期與天候調整，請以官方公告為準。12/28 起箱型纜車運行。
   source: https://winghills.net/snow/
 trailMaps:
 - label: Winghills 白鳥渡假村 course map

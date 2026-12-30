@@ -34,12 +34,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/BADvxkFmaTSbWmkGA
   phone: 0237-75-2025
 season:
-  label: >-
-    2026
-  operatingPeriod: 2026/04/10～2026/06/14
+  label: 2026-2027
+  operatingPeriod: 2027 年 4月～2027 年 7月（營業資訊，實際依雪況）
   hours: 8:00-16:30
-  note: 2026 年雪季官方營業期間為 4 月 10 日至 6 月 14 日；結束日會依積雪狀況調整。雪場營業結束後只販售單次券與來回券。
-  source: https://mt-gassan.com/snow/info/
+  note: 2026 年雪季官方營業期間為 4 月 10 日至 6 月 14 日；結束日會依積雪狀況調整。雪場營業結束後只販售單次券與來回券。Japan-Ski 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://japan-ski.com/ja/resorts/gassan
+  nightSkiingHours: 無
 tickets:
   season: >-
     2026

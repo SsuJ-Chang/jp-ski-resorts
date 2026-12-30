@@ -34,11 +34,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/zUyuMveTTWEpJzNw7
   phone: 01635-2-3540
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/下旬～2026/02/下旬
-  hours: 平日：週一至週四 13:00〜16:00、週五 13:00〜21:00 / 假日：週六 10:00〜21:00、週日 10:00〜16:00 / 夜滑：週五、週六 17:30〜21:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/2 月下旬（營業資訊，實際依雪況）
+  hours: 週一至週四 13:00-16:00；週五 13:00-21:00；週六 10:00-21:00；週日 10:00-16:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/31104/
+  nightSkiingHours: 週五、週六 17:30-21:00
 snowWeather:
   title: "猿拂村營 積雪與天氣"
   provider: Weathernews

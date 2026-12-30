@@ -43,7 +43,7 @@ season:
   operatingPeriod: 2026/11/28～2027/4/4
   hours: 日間 8:30-16:30
   nightSkiingHours: 2026/12/12-2027/3/22，16:00-19:00
-  note: 夜滑票於一般季與旺季販售；各纜車營運可能依雪況調整。
+  note: 夜滑票於一般季與旺季販售；各纜車營運可能依雪況調整。Weathernews 營業資訊另列 2026/11/28～2027/5/5；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.niseko-village.com/ja/white/lift-passes/
 trailMaps:
 - label: 二世谷渡假村雪場圖

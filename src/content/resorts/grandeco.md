@@ -41,7 +41,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/11/21～2027/4/11
   hours: 8:30-16:00
-  note: 2026-2027 雪季分為 Pre-season（11/21-12/11）、On-season（12/12-3/22）與 Spring season（3/23-4/11），纜車運行時間可能依天候、降雪與日落時間調整。
+  note: 2026-2027 雪季分為 Pre-season（11/21-12/11）、On-season（12/12-3/22）與 Spring season（3/23-4/11），纜車運行時間可能依天候、降雪與日落時間調整。Weathernews 營業資訊另列 2026/12/1～2027/4/11；日期差異尚未由官網核實，請依官方最新公告。
   source: https://grandecoresort.co.jp/snow/course/
 trailMaps:
 - label: Grandeco 雪道圖

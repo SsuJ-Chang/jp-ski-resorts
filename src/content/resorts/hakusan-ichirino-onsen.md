@@ -42,7 +42,7 @@ season:
   operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/22 結束預定
   hours: 平日 8:30-16:45，週末與假日 8:00-16:45，依天候與雪況調整
   nightSkiingHours: 1 月、2 月的週六、週日與假日約 16:45-20:50
-  note: 新開幕日待官方公告；夜滑預定 2027/1/2～2/21 的週末與國定假日營業。
+  note: 新開幕日待官方公告；夜滑預定 2027/1/2～2/21 的週末與國定假日營業。Weathernews 另列 2026/12/28～2027/3/22；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.sam-hakusan.com/white/ichirino/course/
 trailMaps:
 - label: 白山一里野溫泉雪道資訊

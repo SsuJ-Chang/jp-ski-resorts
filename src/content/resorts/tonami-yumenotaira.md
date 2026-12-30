@@ -33,7 +33,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/12/26～2027/2/28 預定
   hours: 8:30-16:30
-  note: 實際開放日期依積雪與官方公告調整。
+  note: 實際開放日期依積雪與官方公告調整。Weathernews 列時段 8:30-17:00；與既有資料不同，常規時段待官方確認。
   source: https://ski.yumeno-taira.com/
 tickets:
   season: 2026-2027

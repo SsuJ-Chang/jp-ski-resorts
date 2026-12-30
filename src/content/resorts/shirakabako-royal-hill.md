@@ -35,7 +35,7 @@ season:
   operatingPeriod: 原訂 2026/12/12 開幕，因積雪不足延期；2027/3/31 結束預定
   hours: 平日 8:30〜16:45；假日 8:30〜16:45；夜間 17:30〜21:30
   nightSkiingHours: 17:30〜21:30
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。Weathernews 另列 2026/12/25～2027/3/31；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://royalhill.co.jp/gelande/
 tickets:
   season: 2026-2027

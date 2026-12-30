@@ -39,8 +39,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 2026/12/12 開放，預計最長營業至 2027/5/5
-  note: 實際營業日期與範圍請以官方最新公告為準。
+  note: 實際營業日期與範圍請以官方最新公告為準。營業時段參考 Weathernews 本季資訊；實際依官方公告。
   source: https://www.appi.co.jp/news/operations-of-appi-resort-from-12-dec-2026/
+  hours: 平日 8:30-17:00；週末及國定假日 8:30-20:00
 trailMaps:
 - label: 安比高原雪道圖
   language: 日英文

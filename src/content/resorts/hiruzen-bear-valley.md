@@ -33,11 +33,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/BCVHr7bmAeH1Mywq9
   phone: 0867-66-5333
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/01
-  hours: 平日：8:30〜16:55 假日：8:00〜16:55 夜滑：17:30〜21:00
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12/27～2027/3/21（營業資訊，實際依雪況）
+  hours: 平日 8:30-16:55；週末及國定假日 8:00-16:55
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36607/
+  nightSkiingHours: 17:30-21:00
 trailMaps:
 - label: 蒜山 Bear Valley 官方雪道資訊
   language: 日本語

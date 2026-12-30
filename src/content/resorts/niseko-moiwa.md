@@ -43,7 +43,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/11/28～2027/04/04
   hours: 纜椅營運時間依雪況與當季公告為準。
-  note: 4 人座纜椅預定 2026/12/12～2027/3/21 運行；營業日期與時間會依積雪、天候調整。
+  note: 4 人座纜椅預定 2026/12/12～2027/3/21 運行；營業日期與時間會依積雪、天候調整。Weathernews 列時段 8:00-16:00；與既有資料不同，常規時段待官方確認。
   source: https://niseko-moiwa.jp/ja/lift-pass/
 trailMaps:
 - label: 二世谷 Moiwa 雪道圖

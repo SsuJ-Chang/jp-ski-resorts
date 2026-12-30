@@ -39,11 +39,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/MEnq34gEr6ghMBDGA
   phone: 0242-66-4111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/22
+  label: 2026-2027
+  operatingPeriod: 2026/12/29～2027/3/28（營業資訊，實際依雪況）
   hours: 8:30-16:30
-  note: 票價頁目前標示為 2025-2026 季；纜車營業時間可能依天候與活動調整，Royal Christi 本季不提供夜間滑雪。
-  source: https://www.listel-inawashiro.jp/snow_season/price.php#lift-tickets
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/33606/
 trailMaps:
   - label: Listel Ski Fantasia 雪道資訊
     language: 日本語

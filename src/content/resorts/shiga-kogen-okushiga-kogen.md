@@ -39,9 +39,9 @@ contact:
   phone: 0269-34-2225
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/12～2027/5/5；開放延期，日期未定
-  hours: 平日 8:30-16:00；週末與國定假日 8:00-16:00
-  note: 原定 12/12 開放因降雪與安全狀況延期，開放日待公告。
+  operatingPeriod: 2026/12/28～2027/5/5（官方公告）
+  hours: 8:30-15:45
+  note: 原定 12/12 開場延期，官網更新為 12/28～5/5；實際依雪況。
   source: https://okushigakogenresort.com/winter/ski/
 trailMaps:
 - label: 奧志賀高原雪場圖

@@ -36,11 +36,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/RA5Gp4gnxvdapPmF7
   phone: 018-827-2221
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/21～2026/03/15
-  hours: 平日：9:00〜16:00 / 假日：9:00〜16:00 / 夜滑：17:00〜21:00(クワッドリフト限定運転)
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://weathernews.jp/ski/spot/33210/
+  label: 2026-2027
+  operatingPeriod: 原定 2026/12/20～2027/3/21；積雪不足，實際開放待公告
+  hours: 9:00-16:00
+  note: 12/30 查核官網仍提示等待纜車開放。
+  source: http://www.theboon.net/opas/
+  nightSkiingHours: 17:00-21:00（限四人纜車；營運日待確認）
 snowWeather:
   title: "太平山 Opas 積雪與天氣"
   provider: Japan-Ski.com

@@ -31,11 +31,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/5RmLCLXHiMderHrWA
   phone: 0123-25-5727
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/下旬～2026/03/上旬
+  label: 2026-2027
+  operatingPeriod: 2026/12/27～2027/3 月上旬；12/31～1/3 休業
   hours: 9:00-17:00
   nightSkiingHours: 17:00-20:00
-  note: 夜滑為開設日至 1/31 每日、2 月週末與國定假日，3 月不開設；營業與夜滑會依天候與雪道狀況調整。
+  note: 開場至 1/31 每日夜滑（休業日除外）；2 月週末及國定假日；3 月無夜滑。
   source: https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/hokenhukushibu/kenkosportska/supotsu/2/7966.html
 tickets:
   season: 2025-2026

@@ -38,7 +38,7 @@ season:
   label: 2026-2027
   operatingPeriod: 預定 2026/12/12～2027/3/31（雪季期間每日營運）
   hours: 每日 8:30-16:30
-  note: 營業日期與雪道開放狀況會受積雪、天候影響而調整，出發前請以官方公告確認。
+  note: 營業日期與雪道開放狀況會受積雪、天候影響而調整，出發前請以官方公告確認。Weathernews 營業資訊另列 2026/12/23～2027/3/31；日期差異尚未由官網核實，請依官方最新公告。
   source: https://winter.kurumayama-skypark.com/archives/category/info
 trailMaps:
 - label: 車山高原 SKYPARK 雪道圖

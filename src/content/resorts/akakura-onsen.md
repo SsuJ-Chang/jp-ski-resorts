@@ -40,9 +40,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/12～2027/3/31；開放延期，日期未定
-  hours: 8:30-16:30
-  nightSkiingHours: 16:30-21:00
-  note: 原定 12/12 開放與 12/19 試營運均因積雪不足延期；實際開放日待公告。
+  hours: 8:30-16:30（熊堂第 1 四人纜車至 17:00）
+  nightSkiingHours: 17:00-21:00（12/19～3/14 原計畫）
+  note: 原定 12/12 開放與 12/19 試營運均因積雪不足延期；實際開放日待公告。Weathernews 另列開放日；實際雪道開放以官網最新公告為準。
   source: https://akakura-ski.com/
 trailMaps:
 - label: 赤倉溫泉雪道圖

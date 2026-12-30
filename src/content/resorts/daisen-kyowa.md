@@ -33,10 +33,11 @@ contact:
   phone: 018-893-2050
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2026/12/26～2027/2/28；本季不提供夜滑
-  hours: 平日：9:00〜16:00(週一至週五) / 假日：9:00〜16:00(週末及國定假日)
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://www.kyowasnow.net/ski/rift.html
+  operatingPeriod: 2026/12/30 開放～2027/2/28（預計）
+  hours: 9:00-16:00
+  note: 12/30 開放，停止的是夜滑，日間仍營業。
+  source: https://kyowasnow.net/ski/
+  nightSkiingHours: 本雪季不提供夜滑
 tickets:
   season: 2026-2027
   currency: JPY

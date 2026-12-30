@@ -44,7 +44,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/12/19～2027/4/4
   hours: 8:30-16:30（纜車至 16:00）
-  note: 官方 Mt.T 頁列 2026/12/19-2027/4/4，實際開放與田尻沢コース會受積雪、雪崩風險與天候影響。
+  note: 官方 Mt.T 頁列 2026/12/19-2027/4/4，實際開放與田尻沢コース會受積雪、雪崩風險與天候影響。Weathernews 營業資訊另列 2026/12/27～2027/4/4；日期差異尚未由官網核實，請依官方最新公告。
   source: https://tanigawadake-joch.com/mt-t/
 trailMaps:
 - label: Mt.T 官方 Snowfield Map

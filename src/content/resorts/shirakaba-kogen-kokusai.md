@@ -35,10 +35,10 @@ contact:
   phone: 0267-55-6000
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/12 開幕，因積雪不足延期；2027/3/28 結束預定
-  hours: 待官方公告
-  note: 新開幕日期待官方公告。
-  source: https://whitebirch.co.jp/kokusai/
+  operatingPeriod: 2026/12/26 預定開放～2027/3/28（預計）
+  hours: 8:30-16:30
+  note: 官網曾公告 12/26 預定開場，主雪道目前顯示開放；越野與 Challenge 雪道約 9:00～15:00。
+  source: https://whitebirch.co.jp/winter-season/kokusai/
 tickets:
   season: 2026-2027
   currency: JPY

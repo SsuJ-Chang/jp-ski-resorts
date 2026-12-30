@@ -32,11 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/jR4bJVj7oeqYNErT8
   phone: 0265-44-2311
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/22
-  hours: 全日 8:30〜16:30
-  note: 營業期間與時間會依積雪、天候及場內維護調整；實際開放雪道請以官方公告確認。
-  source: https://mt-heavens.com/pages/winter
+  label: 2026-2027
+  operatingPeriod: 2026/12/26～2027/3/22（營業資訊，實際依雪況）
+  hours: 8:30-16:30
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/34856/
 tickets:
   season: 2025-2026
   currency: JPY

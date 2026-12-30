@@ -37,7 +37,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開幕，延期至 12/25 預定～2027/3/14
   hours: 平日 8:30-16:30；假日 8:00-16:30
-  note: 12/25 預定開幕仍可能依降雪延後；無夜滑。
+  note: 12/25 預定開幕仍可能依降雪延後；無夜滑。Weathernews 另列 2026/12/28～2027/3/14；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://hida-nagareha.com/ski-area/
 tickets:
   season: 2026-2027

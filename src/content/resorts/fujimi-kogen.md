@@ -38,7 +38,7 @@ season:
   operatingPeriod: 2026/12/26（預定開放）～2027/3/22（預定）
   hours: 平日 9:00〜15:50；週末及國定假日 9:00〜16:20
   nightSkiingHours: 2027/1/9-2/20 的每週六 18:00〜20:20
-  note: 原定 12/19 開放，因氣溫偏高延期至 12/26；實際營業依雪況調整。
+  note: 原定 12/19 開放，因氣溫偏高延期至 12/26；實際營業依雪況調整。Weathernews 營業資訊另列 2026/12/28～2027/3/22；日期差異尚未由官網核實，請依官方最新公告。
   source: https://fujimikogen-ski.jp/guide/charge.html
 trailMaps:
   - label: 富士見高原雪道介紹

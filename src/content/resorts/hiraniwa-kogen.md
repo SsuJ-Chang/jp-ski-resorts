@@ -31,9 +31,9 @@ contact:
   phone: 0194-72-2944
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2026/12/19～2027/3/31，實際開放依雪況確認
+  operatingPeriod: 原訂 2026/12/19 開場，積雪不足延期；預計至 2027/3 月下旬
   hours: 9:00-16:00
-  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
+  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。官網開場日尚未確定；住宿滑雪套裝到 3/7 不代表雪場結束。
   source: https://hiraniwa.com/resort/ski/
 tickets:
   season: 2026-2027

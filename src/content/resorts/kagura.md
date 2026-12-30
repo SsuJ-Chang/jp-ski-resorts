@@ -43,11 +43,11 @@ contact:
   phone: 025-788-9221
 season:
   label: 2026-2027
-  operatingPeriod: 神樂、三俣區 2026/11/28～2027/5/16；田代區 2026/12/19～2027/5/5
+  operatingPeriod: 神樂／三俣 2026/12/2 開放、12/7 暫停、12/23 恢復～2027/5/16（預計）；田代 12/26 起營業計畫～2027/5/5
   hours: 8:00～16:30
   nightSkiingHours: 無夜滑
-  note: 神樂、三俣與田代三區的營運日期不同；當日開放纜車與雪道依積雪、天候及安全狀況調整。官方頁面標示 11 月下旬初滑至 5 月下旬春滑，實際各區日期以當季公告為準。
-  source: https://www.princehotels.co.jp/ski/kagura/winter/coursemap/
+  note: 12/30 神樂至田代連絡道開放；各區纜車時間依官方公告。
+  source: https://www.princehotels.co.jp/ski/kagura/informations/2026winter_reopen/
 trailMaps:
 - label: 神樂雪場圖
   language: 日本語

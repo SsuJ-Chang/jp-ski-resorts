@@ -35,11 +35,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/G6PnAuqLCLWoYEpBA
   phone: 0796-45-1545
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/01
-  hours: 平日：8:30〜16:40 假日：8:30〜16:40 夜滑：18:00〜21:30 ※週五・週六限定
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12/28～2027/3 月下旬（營業資訊，實際依雪況）
+  hours: 8:30-16:40；雪遊樂區 10:00-16:00
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36303/
+  nightSkiingHours: 週五、週六 18:00-21:30
 trailMaps:
 - label: Up Kannabe 官方雪道資訊
   language: 日本語

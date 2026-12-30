@@ -37,8 +37,10 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 預計 2026/12/25～2027/3/14
-  note: 實際開放日、營業時間與營業範圍請以官方最新公告為準。
+  note: 實際開放日、營業時間與營業範圍請以官方最新公告為準。營業時段參考 Weathernews 本季資訊；實際依官方公告。夜滑時段參考 Weathernews 本季資訊。
   source: https://weathernews.jp/ski/spot/33110/
+  hours: 9:00-16:00
+  nightSkiingHours: 17:00-22:00（實施日依官方公告）
 snowWeather:
   title: "奧入瀨溪流溫泉雪況天氣"
   provider: Japan-Ski.com

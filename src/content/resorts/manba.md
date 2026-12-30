@@ -37,11 +37,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/rBLnwjma4avePZyz9
   phone: 0796-45-0191
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 2026/12/27～2027/3/7（營業資訊，實際依雪況）
   hours: 第 1 雙人纜車 8:30〜16:45 / 第 2 雙人纜車 8:45〜16:40 / 第 4 雙人纜車 9:00〜16:30 / 雪地電扶梯 9:00〜16:00
-  note: 2025-2026 營業期間摘要；實際開放日與營業時間請以官方公告為準。
-  source: https://www.manba-ski.jp/price/
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/36308/
 trailMaps:
   - label: 神鍋高原萬場官方雪道資訊
     language: 日文

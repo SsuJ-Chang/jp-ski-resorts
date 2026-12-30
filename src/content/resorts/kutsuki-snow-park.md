@@ -34,10 +34,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/1fJfkuBb994PKXw56
   phone: 0740-38-2323
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/23～2026/02/28
-  hours: 平日：9:00〜16:45 假日：8:00〜16:45
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/2 月下旬（營業資訊，實際依雪況）
+  hours: 平日 9:00-16:45；週末及國定假日 8:00-16:45
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36010/
 trailMaps:
 - label: 朽木 Snow Park 官方雪道資訊

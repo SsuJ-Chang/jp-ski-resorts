@@ -35,11 +35,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/fcKxYWsCQKp8bvFL6
   phone: 0859-75-2300
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/3/29
-  hours: 9:00-16:30
-  note: 休暇村奥大山是住宿與設施名稱，實際雪場名稱為鏡ヶ成スキー場；本 entry 作為唯一公開的雪場資料。
-  source: https://www.qkamura.or.jp/daisen/ski/
+  label: 2026-2027
+  operatingPeriod: 2026/12/27～2027/3/28（營業資訊，實際依雪況）
+  hours: 9:00-16:30（11:30-12:30 纜車暫停；包含週六及 12/28～12/31）
+  note: 休暇村奥大山是住宿與設施名稱，實際雪場名稱為鏡ヶ成スキー場；本 entry 作為唯一公開的雪場資料。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/36908/
 trailMaps:
 - label: 鏡ヶ成雪道圖
   language: 日本語

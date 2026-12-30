@@ -37,10 +37,10 @@ contact:
   phone: 0241-64-2121
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/22
+  operatingPeriod: 2027/1/2 預定開放～2027/3/22（原結束計畫）
   hours: 平日：8:30〜16:00 / 假日：8:30〜16:00 / 夜滑：無
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://daikura.net/
+  note: 12/30 官網公告再次延後，開放時間及範圍仍可能因雪況調整。
+  source: https://daikura.net/2026/12/30/2026-2027%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E4%BA%88%E5%AE%9A-%E4%BF%AE%E6%AD%A3/
 tickets:
   season: 2026-2027
   currency: JPY

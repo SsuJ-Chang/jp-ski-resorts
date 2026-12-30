@@ -36,8 +36,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；預計營業至 2027/3/31
-  note: 實際開放日與營業範圍請以官方最新公告為準。
+  note: 實際開放日與營業範圍請以官方最新公告為準。Weathernews 另列 2026/12/27～2027/3/31；與原公告不同，實際開放仍待核對官方最新公告。營業時段參考 Weathernews 本季資訊；實際依官方公告。
   source: https://iwatekogen.jp/
+  hours: 8:30-17:00
 tickets:
   season: 2026-2027
   currency: JPY

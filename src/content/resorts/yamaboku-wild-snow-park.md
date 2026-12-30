@@ -35,10 +35,11 @@ contact:
   phone: 026-274-5959
 season:
   label: 2026-2027
-  operatingPeriod: 2026 年 12 月下旬～2027 年 3 月底預定
-  hours: 平日 9:00〜16:00；假日 8:30〜16:30；夜間 無
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  operatingPeriod: 2026/12/27～2027/3 月底（預計）
+  hours: 平日 9:00-16:00；週末及國定假日 8:30-16:00
+  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。第 2 雙人纜車平日停駛。
   source: https://yamaboku.co.jp/price/
+  nightSkiingHours: 無
 tickets:
   season: 2026-2027
   currency: JPY

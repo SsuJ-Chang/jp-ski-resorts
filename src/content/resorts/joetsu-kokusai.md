@@ -42,10 +42,11 @@ contact:
   phone: 025-782-1028
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/12～2027/4/4（予定）
-  hours: 8:00-21:00（夜間17:00-21:00）
-  note: 營業期間、時間與開放範圍會受積雪與天候影響，請以官方公告為準。
+  operatingPeriod: 2026/12/27～2027/4/4（官方計畫）；當間區 12/29～3/7（年末年初及週末國定假日）
+  hours: 日間 8:00-17:00；夜滑日 17:00-21:00
+  note: 營業期間、時間與開放範圍會受積雪與天候影響，請以官方公告為準。當間區停車場因積雪不足延期，營業依官方最新公告。
   source: https://jkokusai.co.jp/ski/lift/
+  nightSkiingHours: 17:00-21:00（12/29～3/22 預定）
 trailMaps:
 - label: 上越國際雪場圖
   language: 日本語

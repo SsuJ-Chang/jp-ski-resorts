@@ -33,10 +33,11 @@ contact:
   phone: 0264-44-1111
 season:
   label: 2026-2027
-  operatingPeriod: 2026-2027 雪季整季停止營業
-  hours: 平日 8:30〜16:30；假日 8:30〜16:30
-  note: 官方已宣布本雪季不營業；未來恢復營業時間待公告。
-  source: https://weathernews.jp/ski/spot/34854/
+  operatingPeriod: 2026-2027 雪季暫停營業
+  hours: 不適用（停業）
+  note: 木曽御嶽觀光局公告本雪季休場，復業時間待官方公告。
+  source: https://www.kankou-kiso.com/activity/
+  nightSkiingHours: 不適用（停業）
 tickets:
   season: 2025-2026
   currency: JPY

@@ -35,10 +35,10 @@ contact:
   phone: 0164-35-1011
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/19 開放，因降雪不足延期；新開放日待公告，預計營業至 2027/3/7
-  hours: 平日：10:00〜21:00；週六、週日與國定假日：10:00〜16:00；2 月 12 日至 3 月 1 日平日：16:00〜21:00、週六日與國定假日：10:00〜16:00。12 月 31 日營業至 15:00，1 月 1 日與 1 月 2 日休業。
-  note: 營業日期會依積雪、天候與活動調整，出發前請確認官方公告。
-  source: https://www.town.numata.hokkaido.jp/section/kyouiku/gjm1ji0000000b2e.html
+  operatingPeriod: 2027/1/3～2027/3/7（預定）
+  hours: 1/3～2/11 平日 10:00-21:00、週末及國定假日 10:00-16:00；1/15 16:00-21:00；2/12～3/7 平日 16:00-21:00、週末及國定假日 10:00-16:00
+  note: 12/29 官方更新，原定 12/19 開放已延期。
+  source: https://www.town.numata.hokkaido.jp/section/kyouiku/ujj7s30000001mvv.html?channel=main
 tickets:
   season: 2026-2027
   currency: JPY

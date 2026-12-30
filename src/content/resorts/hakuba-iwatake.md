@@ -45,10 +45,10 @@ contact:
   phone: 0261-72-2474
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/18～預定 2027/3/28；滑雪開放日待公告
-  hours: 依每日纜車運行公告；官方票價頁未固定列出冬季纜車時段
-  note: 12/18 起先開放觀光，雪道因積雪不足暫無法滑行；滑雪開放日依官方公告。
-  source: https://iwatake-mountain-resort.com/winter/rates
+  operatingPeriod: 2026/12/27 滑雪道開放～2027/3/28（預計）
+  hours: 當期 8:00-16:00（下山最終 16:10；各纜車不同）
+  note: 冬季觀光開放與滑雪道開放不同；此時段為 12/30 起當期公告。
+  source: https://iwatake-mountain-resort.com/2026/12/26/12%E6%9C%8827%E6%97%A5%EF%BC%88%E6%97%A5%EF%BC%89%EF%BD%9E%E3%80%80%E5%96%B6%E6%A5%AD%E5%86%85%E5%AE%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
 trailMaps:
 - label: 白馬岩岳雪場圖
   language: 日本語

@@ -34,11 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/wVkeEZ63U9B6nBCb6
   phone: 0555-85-2000
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/4/1
-  hours: 平日 8:30-17:00；假日 8:30-17:00
-  nightSkiingHours: 16:00-21:30（特定日期）
-  note: 營業期間與夜間滑雪日期會受天候影響；平日、週末假日與特定日的營業時間不同，請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12 中旬～2027/4 上旬（官方計畫）；備案資料列 12/24～4/4
+  hours: 營業 8:30-17:00；纜車 9:00-16:30
+  nightSkiingHours: 16:00-21:30（12/26～3/7 指定日期）
+  note: 夜滑為週末及國定假日、12/26～30、1/2～3；12/31、1/1 除外。
   source: https://www.fujiten.net/charges/#link04
 trailMaps:
 - label: 富士天雪場圖

@@ -34,11 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/av8S3nqs9DqatWCM7
   phone: 017-764-1110
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/30～2026/03/31
+  label: 2026-2027
+  operatingPeriod: 2026/12/29～2027/3/31（營業資訊，實際依雪況）
   hours: 9:00-21:00
   nightSkiingHours: 16:30-21:00
-  note: 營業期間與時間為公開雪場資料；實際開放日、夜滑與營業範圍請以官方最新公告為準。
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33102/
 trailMaps:
 - label: Moya Hills winter trail map

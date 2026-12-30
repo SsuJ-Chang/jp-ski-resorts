@@ -35,10 +35,11 @@ contact:
   phone: 0182-45-9816
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2026/12/26～2027/3/7
-  hours: 平日：9:00〜16:30 / 假日：9:00〜16:30 / 夜滑：18:00〜21:00 ※週五、週六限定
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  operatingPeriod: 原定 2026/12/26～2027/3/7；開放延期、日期待公告
+  hours: 9:00-16:30
+  note: 因降雪不足延期；夜滑也須以實際開放公告為準。
   source: https://tengamori.com/ski/
+  nightSkiingHours: 原計畫 2027/1/8 起週五、週六及 1/10、2/22 18:00-21:00
 tickets:
   season: 2026-2027
   currency: JPY

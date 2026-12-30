@@ -32,11 +32,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/FQL2THKaHRyHHEed7
   phone: 0740-27-0936
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/02/28
-  hours: 平日：8:00〜17:00 / 假日：8:00〜17:00
-  note: 2025-2026 雪季已結束。
-  source: https://makinokougen.co.jp/pages/275/
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/2 月下旬（營業資訊，實際依雪況）
+  hours: 8:00-17:00
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/36009/
 trailMaps:
 - label: 牧野高原 Family 官方雪道資訊
   language: 日本語

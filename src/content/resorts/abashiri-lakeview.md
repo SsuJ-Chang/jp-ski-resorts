@@ -33,11 +33,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/FBMq4NMnkWcfGHCNA
   phone: 0152-48-2550
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/01/16～2026/03/13
-  hours: 平日：10:00〜21:00 / 假日：9:00〜21:00(週六)/9:00〜17:00(週日) / 夜滑：17:00〜21:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://www.city.abashiri.hokkaido.jp/soshiki/28/1271.html
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/3 月中旬（營業資訊，實際依雪況）
+  hours: 平日 10:00-21:00；週六 9:00-21:00；週日 9:00-17:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/31708/
+  nightSkiingHours: 17:00-21:00（依營業日）
 tickets:
   season: 2025-2026
   currency: JPY

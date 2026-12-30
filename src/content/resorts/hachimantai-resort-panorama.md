@@ -37,7 +37,9 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延至預計 12/26；預計營業至 2027/3/22
   note: 實際開放日與營業範圍請以官方最新公告為準。
-  source: https://www.hachimantai.co.jp/information/42280/
+  source: https://www.hachimantai.co.jp/winter/panorama/status/
+  hours: 8:40-16:00
+  nightSkiingHours: 無
 tickets:
   season: 2026-2027
   currency: JPY

@@ -37,7 +37,7 @@ season:
   operatingPeriod: 預定 2026/12/24～2027/3/22
   hours: 全日 8:30〜16:00
   nightSkiingHours: 預定 2026/12/25 起 18:00〜22:00，結束日與休止日待公告。
-  note: 預定 12/25 開始夜滑；營業日期依積雪與官方公告調整。
+  note: 預定 12/25 開始夜滑；營業日期依積雪與官方公告調整。Weathernews 營業資訊另列 2026/12/30～2027/3/22；日期差異尚未由官網核實，請依官方最新公告。
   source: https://iizunaresort.com/reservation/
 trailMaps:
 - label: 飯綱滑雪度假村雪場圖

@@ -49,11 +49,11 @@ contact:
   phone: 025-783-2222
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/18～2027/4/4（預定）
-  hours: 8:30～17:00
-  nightSkiingHours: 2026/12/26-2027/2/27 每日，之後預定至 3 月中旬的週五、週六 16:00-20:00
-  note: ハツカ石口、北口與ハツカ石區夜滑資訊尚在準備中；營業期間、時間與開放範圍可能依積雪與天候調整。
-  source: https://ishiuchi.or.jp/winter/price/
+  operatingPeriod: 2026/12/27 滑雪道開放～2027/4/4（預計）
+  hours: 8:30-17:00
+  nightSkiingHours: 16:00-20:00（指定日期）
+  note: 12/18 為觀光纜車開始運行及原定開幕；夜滑實施日請查官方營業日曆。
+  source: https://ishiuchi.or.jp/winter/category/news/
 trailMaps:
 - label: 石打丸山雪場圖
   language: 日本語

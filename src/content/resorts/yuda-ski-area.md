@@ -31,10 +31,11 @@ contact:
   phone: 0197-82-2410
 season:
   label: 2026-2027
-  operatingPeriod: 本雪季休業；2026 年 8 月豪雨造成雪道地滑
-  hours: 9:00-16:00
-  note: 依西和賀町公告，2026-2027 雪季停止營業。
-  source: https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kyoikuiinkai_shogaigakushuuka/1/3/1/944.html
+  operatingPeriod: 2026-2027 雪季暫停營業
+  hours: 不適用（停業）
+  note: 豪雨造成地滑，本雪季停止營業；復業時間待官方公告。
+  source: https://www.town.nishiwaga.lg.jp/kanko_bunka_sports/sports/1571.html
+  nightSkiingHours: 不適用（停業）
 snowWeather:
   title: "湯田雪況天氣"
   provider: Weathernews

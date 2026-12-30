@@ -38,8 +38,8 @@ season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 日間 8:30-16:00
-  nightSkiingHours: 16:00-20:00（2026/1/2-2/22 的週六與國定假日前一天）
-  note: 原定 12/19 開放因積雪不足延期；實際開放日期與營業期間請以官方公告為準。
+  nightSkiingHours: 本季夜滑日期待官方公告（前一雪季時段不沿用）
+  note: 原定 12/19 開放因積雪不足延期；實際開放日期與營業期間請以官方公告為準。Weathernews 另列 2026/12/28～2027/3/28；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.yukidaruma-kogen.com/winter/course.html#business-information
 tickets:
   season: 2026-2027

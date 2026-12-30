@@ -35,11 +35,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/NaTQNXS6DSB1aoxQA
   phone: 0237-28-3939
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/31
-  hours: 平日：17:30〜21:00 / 假日：9:00〜21:00 / 夜滑：17:30〜21:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12/30～2027/3/31（營業資訊，實際依雪況）
+  hours: 平日 17:30-21:00；週末及國定假日 9:00-21:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33509/
+  nightSkiingHours: 17:30-21:00
 snowWeather:
   title: "花笠高原 積雪與天氣"
   provider: Japan-Ski.com

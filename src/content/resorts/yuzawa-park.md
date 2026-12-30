@@ -40,10 +40,10 @@ contact:
   phone: 025-787-4111
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
+  operatingPeriod: 2026/12/28 開放～2027/3/31（原結束計畫）
   hours: 請以官方營業時間公告為準
-  note: 原定 12/19 開放因積雪不足延期，實際開放日請以官方公告為準。
-  source: https://www.park-resort.com/ski/price/
+  note: 原定 12/19 開放因積雪不足延期，實際開放日請以官方公告為準。12/27 官方公告隔日開放；實際纜車運行以當日公告為準。
+  source: https://www.park-resort.com/notice/
 trailMaps:
 - label: 湯澤公園雪場圖
   language: 日本語

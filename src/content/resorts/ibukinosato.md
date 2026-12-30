@@ -34,10 +34,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/dtJ3qZqim1K3mT4J8
   phone: 0867-77-2266
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/29～2026/03/02
-  hours: 平日：8:00〜17:00 / 假日：8:00〜17:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12/26～2027/3/22（營業資訊，實際依雪況）
+  hours: 8:00-17:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36610/
 trailMaps:
 - label: IBUKINOSATO 官方雪場資訊

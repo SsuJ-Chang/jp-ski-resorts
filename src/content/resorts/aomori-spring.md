@@ -37,7 +37,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；預計營業至 2027/4/4
   hours: 8:30-15:30
-  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
+  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。Weathernews 另列 2026/12/27～2027/4/4；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://aomorispring.com/ja/ski/lift-passes
 tickets:
   season: 2026-2027

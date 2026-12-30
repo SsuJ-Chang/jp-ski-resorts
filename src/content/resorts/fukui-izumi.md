@@ -34,7 +34,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/28 結束預定
   hours: 平日 8:00-16:30；週末與國定假日 7:00-16:30
-  note: 新開幕日待官方公告。
+  note: 新開幕日待官方公告。Weathernews 另列 2026/12/29～2027/3/28；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://fukuiizumi.com/
 tickets:
   season: 2026-2027

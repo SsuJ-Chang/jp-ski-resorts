@@ -38,9 +38,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/22 結束預定
-  hours: 待官方公告
+  hours: 平日 9:00-16:30；週末及國定假日 8:30-16:30
   nightSkiingHours: 待官方公告
-  note: 開幕日待官方公告；夜滑依指定日期營業。
+  note: 開幕日待官方公告；夜滑依指定日期營業。官網列正常纜車時段，實際開放依最新公告。
   source: https://www.saku-parada.jp/ski/index.php#info
 tickets:
   season: 2026-2027

@@ -34,10 +34,10 @@ contact:
   phone: 0268-69-2232
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/12 開幕，兩度延期至 12/26 預定～2027/3/28
+  operatingPeriod: 2026/12/26～2027/3/28（備案營業資訊；實際以官網為準）
   hours: 平日 8:30〜16:00；週末及國定假日 8:00〜16:30
-  note: 各纜車的最終運轉時間不同，且營業日期與時間會依積雪、天候調整；出發前請以官方公告確認。
-  source: https://blanche-ski.com/winter/today/
+  note: 各纜車的最終運轉時間不同，且營業日期與時間會依積雪、天候調整；出發前請以官方公告確認。原營業計畫為 原訂 2026/12/12 開幕，兩度延期至 12/26 預定～2027/3/28。Weathernews 與 SURF&SNOW 開放資訊列上述日期，實際開放仍以官網最新公告為準。
+  source: https://weathernews.jp/ski/spot/34844/
 trailMaps:
 - label: Blanche 高山雪場圖
   language: 日本語

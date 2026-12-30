@@ -35,7 +35,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/18～2027/3/22；開放延期，日期未定
   hours: 平日 8:30-16:30；假日 8:30-16:30
-  note: 原定 12/18 開放因積雪不足延期，實際開放日待公告。
+  note: 原定 12/18 開放因積雪不足延期，實際開放日待公告。Weathernews 另列 2026/12/29～2027/3/22；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://weathernews.jp/ski/spot/35429/
 tickets:
   season: 2026-2027

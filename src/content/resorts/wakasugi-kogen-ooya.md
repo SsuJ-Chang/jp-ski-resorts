@@ -37,11 +37,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/kzeBA7e3MvRusq538
   phone: 079-669-1576
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/08
+  label: 2026-2027
+  operatingPeriod: 2026/12/26～2027/3 月中旬（營業資訊，實際依雪況）
   hours: 票券販售及租借：8:00〜17:00 / 1 號纜車（週末及假日）：9:00〜16:40 / 2、3 號纜車：8:30〜16:40
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
-  source: https://ooyaski.com/ski/lift-tickets/
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/36325/
 trailMaps:
   - label: 若杉高原大屋官方雪道資訊
     language: 日文
