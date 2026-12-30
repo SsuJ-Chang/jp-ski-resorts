@@ -40,16 +40,17 @@ a:visited {
 }
 
 .site-header {
+  --header-gutter: max(16px, calc((100% - 1120px) / 2));
   position: sticky;
   top: 0;
   z-index: 10;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: min(1120px, calc(100% - 32px));
+  width: 100%;
   min-height: 64px;
-  margin: 0 auto;
-  backdrop-filter: blur(14px);
+  padding-inline: var(--header-gutter);
+  background: #d7ded8;
 }
 
 .site-header__brand {
@@ -2454,8 +2455,8 @@ h1 {
   }
 
   .site-header {
+    --header-gutter: max(12px, calc((100% - 680px) / 2));
     gap: 12px;
-    width: min(680px, calc(100% - 24px));
   }
 
   .site-header__brand {
@@ -2518,7 +2519,7 @@ h1 {
   .site-header__nav {
     position: absolute;
     top: calc(100% + 8px);
-    right: 0;
+    right: var(--header-gutter);
     display: none;
     width: min(420px, calc(100vw - 24px));
     padding: 10px;

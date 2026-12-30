@@ -66,6 +66,10 @@ html[data-theme='blue-night'] body {
   color: var(--night-text);
 }
 
+html[data-theme='blue-night'] .site-header {
+  background: var(--night-bg);
+}
+
 html[data-theme='blue-night'] body :is(.site-header__nav a, .site-header__popular-trigger) {
   color: var(--night-text);
   text-decoration-color: var(--night-border);

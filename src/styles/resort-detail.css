@@ -162,16 +162,6 @@
   text-decoration: none;
 }
 
-/* Give the sticky site header a subtle frosted backing on resort detail pages
- * so scrolled cards do not visually collide with header links. */
-.site-header {
-  background: rgba(215, 222, 216, 0.78);
-}
-
-html[data-theme='blue-night'] body .site-header {
-  background: color-mix(in srgb, var(--night-bg) 82%, transparent);
-}
-
 /* Plain block wrapper ensures sticky .resort-section-nav travels across the
  * full height of all resort sections instead of being bounded by a grid row. */
 .resort-detail-body {
