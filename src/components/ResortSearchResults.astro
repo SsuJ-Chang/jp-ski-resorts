@@ -32,7 +32,7 @@ const toSearchText = (parts: Array<string | undefined>) =>
 ---
 
 <div class="resort-list-summary" aria-live="polite">
-  <span data-resort-result-count>{resorts.length} 座雪場</span>
+  <span data-resort-result-count aria-live="polite">{resorts.length} 座雪場</span>
 </div>
 
 <section class="resort-grid" aria-label={ariaLabel} data-resort-results data-source-area={sourceArea}>

@@ -65,13 +65,10 @@ const buildFilterUrl = (
   filterParams: string[],
   options: FilterOptionInput[],
 ) => {
-  const currentParams = new URLSearchParams(window.location.search)
-  const nextParams = new URLSearchParams()
-  const currentSearchQuery = currentParams.get('q')
-
-  if (currentSearchQuery) nextParams.set('q', currentSearchQuery)
+  const nextParams = new URLSearchParams(window.location.search)
 
   for (const param of filterParams) {
+    nextParams.delete(param)
     const optionsByParam = getOptionsByParam(options, param)
     const selectedOptions = optionsByParam.filter((option) => option.checked)
 
@@ -83,7 +80,7 @@ const buildFilterUrl = (
   }
 
   const queryString = nextParams.toString()
-  return queryString ? `${basePath}?${queryString}` : basePath
+  return `${basePath}${queryString ? `?${queryString}` : ''}${window.location.hash}`
 }
 
 const hydrateSelectedOptions = (
@@ -104,19 +101,31 @@ const hydrateSelectedOptions = (
 const initListingFilter = (block: HTMLElement) => {
   const basePath = block.dataset.filterBasePath ?? window.location.pathname
   const menus = Array.from(block.querySelectorAll<HTMLDetailsElement>('[data-filter-menu]'))
-  const forms = Array.from(block.querySelectorAll<HTMLFormElement>('[data-filter-form]'))
   const labels = Array.from(block.querySelectorAll<FilterLabel>('[data-filter-label]'))
   const clearButtons = Array.from(block.querySelectorAll<HTMLButtonElement>('[data-filter-clear]'))
   const options = Array.from(block.querySelectorAll<FilterOptionInput>('[data-filter-option]'))
   const filterParams = getFilterParams(options)
 
-  hydrateSelectedOptions(filterParams, options)
-  updateLabels(filterParams, labels, options)
+  const syncFromUrl = () => {
+    hydrateSelectedOptions(filterParams, options)
+    updateLabels(filterParams, labels, options)
+  }
+
+  const applySelection = () => {
+    updateLabels(filterParams, labels, options)
+    const nextUrl = buildFilterUrl(basePath, filterParams, options)
+    const currentUrl = window.location.pathname + window.location.search + window.location.hash
+    if (nextUrl === currentUrl) return
+
+    window.history.pushState(window.history.state, '', nextUrl)
+    window.dispatchEvent(new Event('resort-filters:change'))
+  }
+
+  syncFromUrl()
+  window.addEventListener('popstate', syncFromUrl)
 
   for (const option of options) {
-    option.addEventListener('change', () =>
-      updateLabel(option.dataset.filterParam ?? '', labels, options),
-    )
+    option.addEventListener('change', applySelection)
   }
 
   for (const clearButton of clearButtons) {
@@ -127,14 +136,7 @@ const initListingFilter = (block: HTMLElement) => {
         option.checked = false
       }
 
-      updateLabel(param, labels, options)
-    })
-  }
-
-  for (const form of forms) {
-    form.addEventListener('submit', (event) => {
-      event.preventDefault()
-      window.location.assign(buildFilterUrl(basePath, filterParams, options))
+      applySelection()
     })
   }
 

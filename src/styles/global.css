@@ -1624,7 +1624,7 @@ h1 {
   top: calc(100% + 8px);
   left: 0;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr);
   gap: 10px;
   width: min(560px, calc(100vw - 32px));
   max-height: min(520px, calc(100vh - 180px));
@@ -1636,8 +1636,7 @@ h1 {
   box-shadow: 0 18px 48px rgba(23, 33, 31, 0.16);
 }
 
-.filter-menu__header,
-.filter-menu__footer {
+.filter-menu__header {
   display: flex;
   gap: 12px;
   justify-content: space-between;
@@ -1689,17 +1688,7 @@ h1 {
   accent-color: #1d5d64;
 }
 
-.filter-menu__footer {
-  position: sticky;
-  right: 0;
-  bottom: 0;
-  padding-top: 8px;
-  border-top: 1px solid rgba(23, 33, 31, 0.1);
-  background: #fff;
-}
-
-.button-link,
-.button-primary {
+.button-link {
   min-height: 34px;
   padding: 6px 12px;
   border-radius: 8px;
@@ -1707,24 +1696,13 @@ h1 {
   font-size: 0.88rem;
   font-weight: 900;
   cursor: pointer;
-}
-
-.button-link {
   border: 0;
   background: transparent;
   color: #526660;
 }
 
-.button-primary {
-  border: 1px solid #1d5d64;
-  background: #1d5d64;
-  color: #fff;
-}
-
 .button-link:hover,
-.button-link:focus-visible,
-.button-primary:hover,
-.button-primary:focus-visible {
+.button-link:focus-visible {
   outline: 2px solid rgba(29, 93, 100, 0.22);
   outline-offset: 2px;
 }

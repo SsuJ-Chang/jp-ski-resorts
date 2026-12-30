@@ -301,7 +301,7 @@ html[data-theme='blue-night'] body {
 html[data-theme='blue-night'] body :is(
   .info-panel, .footer-page-card, .resort-card, .ski-area-card,
   .course-card, .course-level-section, .empty-state, .filter-menu__panel,
-  .filter-menu__footer, .prefecture-link-card,
+  .prefecture-link-card,
   .ski-area-position-map, .ski-area-position-map__node
 ) {
   border-color: var(--night-border);
@@ -392,7 +392,7 @@ html[data-theme='blue-night'] body :is(.footer-page-card__link, .contact-link) {
 }
 
 html[data-theme='blue-night'] body :is(
-  .filter-menu__button, .filter-menu__panel, .filter-menu__footer
+  .filter-menu__button, .filter-menu__panel
 ) {
   color: var(--night-text);
 }
@@ -409,18 +409,8 @@ html[data-theme='blue-night'] body .filter-option input {
   accent-color: var(--night-accent);
 }
 
-html[data-theme='blue-night'] body .filter-menu__footer {
-  border-top-color: var(--night-border);
-}
-
 html[data-theme='blue-night'] body .button-link {
-  color: var(--night-muted);
-}
-
-html[data-theme='blue-night'] body .button-primary {
-  border-color: var(--night-accent);
-  background: var(--night-accent);
-  color: var(--night-bg);
+  color: var(--night-accent);
 }
 
 html[data-theme='blue-night'] body :is(.course-level-header, .course-video-links) {
