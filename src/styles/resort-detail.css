@@ -1,12 +1,20 @@
 /* Resort detail page styles: extracted from global.css and dark-theme.css so
  * shared bundles stay lean while preserving existing light & blue-night palettes. */
 
+.resort-page {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .detail-hero {
   display: flex;
   justify-content: space-between;
   gap: 32px;
   align-items: flex-end;
   padding-top: 8px;
+}
+
+.detail-hero > div {
+  min-width: 0;
 }
 
 .detail-breadcrumb {
@@ -36,10 +44,12 @@
 
 .detail-hero__names {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 6px;
   margin: 18px 0 0;
   color: #334643;
   font-size: 1.08rem;
+  overflow-wrap: anywhere;
 }
 
 .detail-hero__names span {
@@ -173,31 +183,21 @@ html[data-theme='blue-night'] body .site-header {
   position: sticky;
   top: var(--site-header-height, 64px);
   z-index: 8;
-  margin: 0 -4px 20px;
-  padding-inline: 4px;
-  border-bottom: 1px solid rgba(23, 33, 31, 0.14);
-  background: rgba(247, 248, 243, 0.86);
-  backdrop-filter: blur(14px);
+  margin: 0 0 20px;
+  background: var(--page-background);
+  background-size: var(--resort-nav-background-size, auto);
+  background-position: var(--resort-nav-background-position, 0 0);
+  background-repeat: no-repeat;
 }
 
 .resort-section-nav[hidden] {
   display: none;
 }
 
-.resort-section-nav__scroller {
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-}
-
-.resort-section-nav__scroller::-webkit-scrollbar {
-  display: none;
-}
-
 .resort-section-nav__list {
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
-  min-width: max-content;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -268,6 +268,30 @@ html[data-theme='blue-night'] body .site-header {
 
 .resort-detail-section {
   scroll-margin-top: calc(var(--site-header-height, 64px) + var(--resort-nav-height, 48px) + 16px);
+}
+
+.resort-detail-section .resort-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+  line-height: 1.35;
+}
+
+.resort-section-heading svg {
+  flex: none;
+  width: 1.05em;
+  height: 1.05em;
+  color: #1d5d64;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+html[data-theme='blue-night'] .resort-section-heading svg {
+  color: var(--night-accent);
 }
 
 .resort-overview-stack {
@@ -1016,74 +1040,130 @@ html[data-theme='blue-night'] body .site-header {
   color: #1d5d64;
 }
 
-.weather-summary {
-  display: grid;
-  grid-template-columns: minmax(0, 180px);
-  gap: 12px;
-  margin-bottom: 12px;
+#weather {
+  --weather-text: #17211f;
+  --weather-muted: #526660;
+  --weather-low: #2f6fb3;
+  --weather-today: rgb(29 93 100 / 9%);
 }
 
-.weather-summary div {
-  display: grid;
-  gap: 5px;
-  padding: 12px 14px;
-  border: 1px solid rgba(23, 33, 31, 0.1);
-  border-radius: 8px;
-  background: rgba(245, 247, 244, 0.76);
+html[data-theme='blue-night'] body #weather {
+  --weather-text: var(--night-text);
+  --weather-muted: var(--night-muted);
+  --weather-low: var(--night-accent);
+  --weather-today: var(--night-surface-raised);
 }
 
-.weather-summary span {
-  color: #526660;
-  font-size: 0.82rem;
+.weather-depth {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 12px 0 20px;
+}
+
+.weather-depth .weather-icon,
+.weather-depth .weather-icon svg {
+  width: 42px;
+  height: 42px;
+}
+
+.weather-depth__label {
+  display: block;
+  color: var(--weather-muted);
+  font-size: 0.9rem;
   font-weight: 700;
 }
 
-.weather-summary strong {
+.weather-depth__value {
   display: block;
-  width: 100%;
-  color: #17211f;
-  text-align: center;
+  color: var(--weather-text);
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  line-height: 1.2;
 }
 
-.weather-table-wrap {
-  width: 100%;
+.weather-depth__value small {
+  font-size: 0.5em;
+}
+
+.weather-forecast-scroll {
   overflow-x: auto;
+  scroll-snap-type: x proximity;
 }
 
-.weather-table {
-  width: 100%;
-  min-width: 620px;
-  border-collapse: collapse;
-  table-layout: fixed;
+.weather-forecast-scroll:focus-visible {
+  outline: 2px solid var(--weather-low);
+  outline-offset: 3px;
 }
 
-.weather-table th,
-.weather-table td {
-  height: 42px;
-  padding: 8px 6px;
-  border: 1px solid rgba(23, 33, 31, 0.1);
-  background: rgba(245, 247, 244, 0.76);
-  color: #17211f;
-  font-size: 0.9rem;
+.weather-forecast {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(3.75rem, 1fr);
+  grid-template-rows: repeat(4, auto);
+  gap: 10px clamp(2px, 0.45vw, 4px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.weather-day {
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  justify-items: center;
+  align-items: center;
+  padding: 12px 2px;
+  border-radius: 8px;
+  color: var(--weather-text);
   text-align: center;
-  vertical-align: middle;
+  scroll-snap-align: start;
 }
 
-.weather-table th {
-  color: #526660;
-  font-size: 0.82rem;
-  font-weight: 800;
+.weather-day:has([aria-current='date']) {
+  background: var(--weather-today);
 }
 
-.weather-cell {
+.weather-day__date {
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.weather-day__date small {
+  display: block;
+  color: var(--weather-muted);
+  font-weight: 500;
+}
+
+.weather-day__condition {
   display: grid;
   justify-items: center;
   gap: 4px;
+  font-size: clamp(0.75rem, 1.65vw, 0.82rem);
+  line-height: 1.3;
 }
 
-.weather-cell__label {
-  font-size: 0.8rem;
-  line-height: 1.25;
+.weather-day__temperatures,
+.weather-day__snow {
+  display: flex;
+  align-items: center;
+  gap: clamp(2px, 0.45vw, 4px);
+  white-space: nowrap;
+  font-size: clamp(0.75rem, 1.65vw, 0.85rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.weather-day__temperatures {
+  font-weight: 700;
+}
+
+.weather-day__low {
+  color: var(--weather-low);
+}
+
+.weather-day__snow .weather-icon,
+.weather-day__snow .weather-icon svg {
+  width: 15px;
+  height: 15px;
 }
 
 .weather-icon {
@@ -1127,7 +1207,6 @@ html[data-theme='blue-night'] body .site-header {
 /* Blue-night theme overrides using existing --night-* tokens. */
 html[data-theme='blue-night'] body :is(
   .access-card, .ticket-card,
-  .weather-summary div, .weather-table th, .weather-table td,
   .external-guide-card
 ) {
   border-color: var(--night-border);
@@ -1136,17 +1215,23 @@ html[data-theme='blue-night'] body :is(
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.13);
 }
 
-html[data-theme='blue-night'] body :is(
-  .access-card, .ticket-card, .weather-summary div,
-  .weather-table th, .weather-table td
-) {
+html[data-theme='blue-night'] body :is(.access-card, .ticket-card) {
   border-color: var(--night-border-strong);
   background: var(--night-surface-raised);
 }
 
-html[data-theme='blue-night'] body .resort-section-nav {
-  border-bottom-color: var(--night-border);
-  background: color-mix(in srgb, var(--night-bg) 82%, transparent);
+.resort-section-nav__snow {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+html[data-theme='blue-night'][data-snow='on'] .resort-section-nav__snow {
+  display: block;
 }
 
 html[data-theme='blue-night'] body .resort-section-nav__link {
@@ -1182,8 +1267,7 @@ html[data-theme='blue-night'] body .resort-kpi-strip__icon {
 html[data-theme='blue-night'] body :is(
   .content-body, .resort-kv-list dd, .access-steps, .detail-hero__names,
   .resort-kpi-strip__value,
-  .access-card h3, .ticket-card__prices li, .weather-summary strong,
-  .weather-table td
+  .access-card h3, .ticket-card__prices li
 ) {
   color: var(--night-text);
 }
@@ -1194,8 +1278,8 @@ html[data-theme='blue-night'] body :is(
   .resort-kpi-strip__suffix, .resort-kpi-strip__subtext,
   .resort-kv-list dt, .panel-note, .resource-list span,
   .resource-provider, .access-card__origin, .access-card__note,
-  .ticket-card ul, .ticket-card small, .weather-summary span,
-  .weather-table th, .weather-updated, .elevation-mountain__drop
+  .ticket-card ul, .ticket-card small,
+  .weather-updated, .elevation-mountain__drop
 ) {
   color: var(--night-muted);
 }
@@ -1256,10 +1340,6 @@ html[data-theme='blue-night'] body .access-steps li:not(:last-child)::after {
   background: var(--night-border);
 }
 
-html[data-theme='blue-night'] body :is(.weather-table th, .weather-table td) {
-  border-color: var(--night-border);
-}
-
 html[data-theme='blue-night'] body .weather-icon__sun {
   stroke: var(--night-warm);
 }
@@ -1304,12 +1384,12 @@ html[data-theme='blue-night'] body .elevation-mountain__ridge {
 @media (max-width: 820px) {
   .detail-hero {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 20px;
   }
 
   .resort-overview-grid,
-  .ticket-grid,
-  .weather-summary {
+  .ticket-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1335,9 +1415,18 @@ html[data-theme='blue-night'] body .elevation-mountain__ridge {
 }
 
 @media (max-width: 600px) {
+  .resort-section-nav__list {
+    gap: 0 2px;
+  }
+
   .resort-section-nav__link {
-    padding: 10px 13px;
+    min-height: 44px;
+    padding: 8px clamp(4px, 1.5vw, 9px);
     font-size: 0.88rem;
+  }
+
+  .resort-section-nav__link::after {
+    inset-inline: 4px;
   }
 
   .resort-kpi-strip {

@@ -2,7 +2,7 @@
 import type { WeatherIconKey } from '../../utils/resortDetail'
 
 type Props = {
-  iconKey: WeatherIconKey
+  iconKey: WeatherIconKey | 'snowflake'
 }
 
 const { iconKey } = Astro.props
@@ -10,6 +10,12 @@ const { iconKey } = Astro.props
 
 <span class={`weather-icon weather-icon--${iconKey}`} aria-hidden="true">
   <svg viewBox="0 0 24 24" focusable="false">
+    {iconKey === 'snowflake' && (
+      <path
+        class="weather-icon__snow"
+        d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3m-6 16 3-3 3 3M3.57 10.6l4.1-1.1-1.1-4.1m10.86 13.2-1.1-4.1 4.1-1.1M6.57 18.6l1.1-4.1-4.1-1.1m16.86-2.8-4.1-1.1 1.1-4.1"
+      />
+    )}
     {iconKey === 'sun' && (
       <>
         <circle cx="12" cy="12" r="4.2" class="weather-icon__sun" />

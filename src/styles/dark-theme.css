@@ -58,10 +58,11 @@ html[data-theme='blue-night'] {
 }
 
 html[data-theme='blue-night'] body {
-  background:
+  --page-background:
     radial-gradient(ellipse 56% 44% at 81% 52%, var(--night-glow), transparent 100%),
     radial-gradient(ellipse 46% 50% at 4% 96%, color-mix(in srgb, var(--night-glow) 48%, transparent), transparent 100%),
-    linear-gradient(145deg, var(--night-bg), color-mix(in srgb, var(--night-surface) 30%, var(--night-bg)));
+    linear-gradient(145deg, var(--night-bg), color-mix(in srgb, var(--night-surface) 30%, var(--night-bg))) var(--night-bg);
+  background: var(--page-background);
   color: var(--night-text);
 }
 

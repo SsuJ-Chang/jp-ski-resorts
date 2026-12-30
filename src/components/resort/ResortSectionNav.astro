@@ -15,25 +15,24 @@ const { sections, label = '雪場頁面章節導覽' } = Astro.props
 {
   sections.length > 1 && (
     <nav class="resort-section-nav" aria-label={label} data-resort-section-nav>
-      <div class="resort-section-nav__scroller" data-resort-section-nav-scroller>
-        <ul class="resort-section-nav__list">
-          {sections.map((section, index) => (
-            <li class="resort-section-nav__item" data-nav-item-for={section.id}>
-              <a
-                class:list={[
-                  'resort-section-nav__link',
-                  index === 0 && 'resort-section-nav__link--active',
-                ]}
-                href={`#${section.id}`}
-                data-section-nav-link={section.id}
-                aria-current={index === 0 ? 'location' : undefined}
-              >
-                {section.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
+      <ul class="resort-section-nav__list">
+        {sections.map((section, index) => (
+          <li class="resort-section-nav__item" data-nav-item-for={section.id}>
+            <a
+              class:list={[
+                'resort-section-nav__link',
+                index === 0 && 'resort-section-nav__link--active',
+              ]}
+              href={`#${section.id}`}
+              data-section-nav-link={section.id}
+              aria-current={index === 0 ? 'location' : undefined}
+            >
+              {section.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <canvas class="resort-section-nav__snow" data-resort-nav-snow aria-hidden="true"></canvas>
     </nav>
   )
 }
@@ -43,14 +42,21 @@ const { sections, label = '雪場頁面章節導覽' } = Astro.props
     const nav = document.querySelector<HTMLElement>('[data-resort-section-nav]')
     if (!nav || nav.dataset.initialized === 'true') return
 
-    const scroller = nav.querySelector<HTMLElement>('[data-resort-section-nav-scroller]')
     const links = Array.from(nav.querySelectorAll<HTMLAnchorElement>('[data-section-nav-link]'))
     if (links.length === 0) return
 
     nav.dataset.initialized = 'true'
     const header = document.querySelector<HTMLElement>('.site-header')
     const rootStyle = document.documentElement.style
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+    const syncBackground = () => {
+      if (nav.hidden) return
+      const page = document.body.getBoundingClientRect()
+      const bar = nav.getBoundingClientRect()
+      // Paint the same gradient at its full page size and offset it to the sticky bar.
+      nav.style.setProperty('--resort-nav-background-size', `${page.width}px ${page.height}px`)
+      nav.style.setProperty('--resort-nav-background-position', `${page.left - bar.left}px ${page.top - bar.top}px`)
+    }
 
     const syncStickyOffsets = () => {
       if (header) {
@@ -59,6 +65,7 @@ const { sections, label = '雪場頁面章節導覽' } = Astro.props
       }
       const navHeight = Math.ceil(nav.getBoundingClientRect().height)
       if (navHeight > 0) rootStyle.setProperty('--resort-nav-height', `${navHeight}px`)
+      syncBackground()
     }
 
     syncStickyOffsets()
@@ -66,6 +73,7 @@ const { sections, label = '雪場頁面章節導覽' } = Astro.props
       const resizeObserver = new ResizeObserver(syncStickyOffsets)
       if (header) resizeObserver.observe(header)
       resizeObserver.observe(nav)
+      resizeObserver.observe(document.body)
     } else {
       window.addEventListener('resize', syncStickyOffsets, { passive: true })
     }
@@ -84,7 +92,7 @@ const { sections, label = '雪場頁面章節導覽' } = Astro.props
         .filter((entry): entry is NonNullable<typeof entry> => entry !== null)
 
     let activeId = links[0].dataset.sectionNavLink ?? ''
-    const setActive = (id: string, { scrollLink = true } = {}) => {
+    const setActive = (id: string) => {
       if (!id || id === activeId) return
       activeId = id
 
@@ -93,14 +101,6 @@ const { sections, label = '雪場頁面章節導覽' } = Astro.props
         link.classList.toggle('resort-section-nav__link--active', isCurrent)
         if (isCurrent) {
           link.setAttribute('aria-current', 'location')
-          if (scrollLink && scroller && scroller.scrollWidth > scroller.clientWidth) {
-            const targetLeft =
-              link.offsetLeft - (scroller.clientWidth - link.offsetWidth) / 2
-            scroller.scrollTo({
-              left: Math.max(0, targetLeft),
-              behavior: reducedMotion ? 'auto' : 'smooth',
-            })
-          }
         } else {
           link.removeAttribute('aria-current')
         }
@@ -111,6 +111,7 @@ const { sections, label = '雪場頁面章節導覽' } = Astro.props
     let isClickLocked = false
     const syncActiveFromScroll = () => {
       rafId = 0
+      syncBackground()
       if (isClickLocked) return
       const entries = getVisibleEntries()
       if (entries.length === 0) return
@@ -138,7 +139,7 @@ const { sections, label = '雪場頁面章節導覽' } = Astro.props
     }
 
     const requestSync = () => {
-      if (rafId || isClickLocked) return
+      if (rafId) return
       rafId = window.requestAnimationFrame(syncActiveFromScroll)
     }
 

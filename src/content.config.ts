@@ -101,6 +101,7 @@ const snowWeatherSchema = z.object({
         weather: z.string(),
         low: textOrNumberSchema,
         high: textOrNumberSchema,
+        snowfallCm: z.number().nonnegative().optional(),
       }),
     )
     .optional(),

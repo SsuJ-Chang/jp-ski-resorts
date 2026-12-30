@@ -104,36 +104,42 @@ snowWeather:
   provider: Weathernews
   url: https://weathernews.jp/ski/spot/00000/
   snowDepth: 200 cm
-  updatedAt: 2026/4/30 09:00:00
+  updatedAt: 2026/12/27 09:00:00
   forecast:
     - date: 12/27(日)
       weather: 雪
       low: -5°C
       high: 4°C
+      snowfallCm: 4
     - date: 12/28(一)
       weather: 大雪
       low: -8°C
       high: 0°C
+      snowfallCm: 12.5
     - date: 12/29(二)
       weather: 大雪
       low: -9°C
       high: -2°C
+      snowfallCm: 15
     - date: 12/30(三)
       weather: 雪
       low: -5°C
       high: 0°C
+      snowfallCm: 6
     - date: 12/31(四)
       weather: 陰
       low: -3°C
       high: 3°C
+      snowfallCm: 0
     - date: 1/1(五)
       weather: 雨
       low: -4°C
       high: 1°C
     - date: 1/2(六)
       weather: 晴
-      low: 8°C
+      low: -8°C
       high: 3°C
+      snowfallCm: 0
   note: 範例資料。正式資料請手動更新或改成待補。
 location:
   latitude: 36.700000
@@ -258,6 +264,12 @@ externalContent:
 
 範例滑雪場位於日本中部山區，具有初學者友善的緩坡、中級者可巡航的長距離雪道，以及進階玩家可挑戰的非壓雪區。此段是 Markdown body，可作為雪場頁面的概要說明。
 ```
+## 每日預估降雪量
+
+- 在 `snowWeather.forecast` 對應日期填入 `snowfallCm: 4`，網頁會顯示 `4 cm`。欄位填非負數，可用小數，單位由網頁加上。
+- 有明確的 0 公分預報時填 `snowfallCm: 0`。來源沒有提供數值時，省略該欄位，網頁會顯示 `—`。
+- `snowDepth` 填觀測到的積雪深度，`snowfallCm` 填當天預報的新降雪量。日期只寫月日時，頁面會用 `updatedAt` 判斷年份。
+
 ## `rjOpinion` Markdown 範例
 
 可以直接寫成：

@@ -7,6 +7,7 @@ import RjOpinion from '../../components/RjOpinion.astro'
 import ResortKeyValueList from '../../components/resort/ResortKeyValueList.astro'
 import ResortKpiStrip, { type ResortKpiItem } from '../../components/resort/ResortKpiStrip.astro'
 import ResortSectionNav, { type ResortSectionNavItem } from '../../components/resort/ResortSectionNav.astro'
+import ResortSectionHeading from '../../components/resort/ResortSectionHeading.astro'
 import ResortWeatherIcon from '../../components/resort/ResortWeatherIcon.astro'
 import { regions } from '../../data/regions'
 import { tagLabels } from '../../data/tags'
@@ -19,6 +20,7 @@ import {
   getAccessTimeLabel,
   getMaxSlopeLabel,
   getWeatherIconKey,
+  getForecastCalendarDate,
   isDisplayableSnowDepth,
 } from '../../utils/resortDetail'
 
@@ -128,6 +130,8 @@ const hasBasicInfo = Boolean(resort.data.contact || officialLinks.length > 0)
 const snowWeather = resort.data.snowWeather
 const snowWeatherForecast = snowWeather?.forecast ?? []
 const hasSnowDepth = isDisplayableSnowDepth(snowWeather?.snowDepth)
+const snowDepth = snowWeather?.snowDepth?.trim()
+const snowDepthParts = snowDepth?.match(/^(\d+(?:\.\d+)?)\s*(cm|公分)$/i)
 const hasWeatherForecast = snowWeatherForecast.length > 0
 const shouldShowSnowWeather = Boolean(snowWeather && (hasSnowDepth || hasWeatherForecast))
 
@@ -342,7 +346,7 @@ const resortStructuredData = [
   showHeaderSearch
 >
   <main
-    class="site-shell page-stack"
+    class="site-shell page-stack resort-page"
     data-analytics-view="resort"
     data-resort-slug={resort.id}
     data-resort-region={resort.data.region}
@@ -472,7 +476,7 @@ const resortStructuredData = [
       <div class="resort-detail-layout">
       <section id="overview" class="resort-detail-section resort-overview-stack" aria-labelledby="overview-heading">
         <article class="info-panel detail-panel">
-          <h2 id="overview-heading">概要</h2>
+          <ResortSectionHeading section="overview">概要</ResortSectionHeading>
           <div class="content-body">
             <Content />
           </div>
@@ -613,7 +617,7 @@ const resortStructuredData = [
       {shouldShowTerrain && (
         <section id="terrain" class="info-panel detail-panel resort-detail-section" aria-labelledby="terrain-heading">
           <div class="section-heading-row">
-            <h2 id="terrain-heading">地形雪道</h2>
+            <ResortSectionHeading section="terrain">地形雪道</ResortSectionHeading>
             {resort.data.courses?.courseInfoPage && (
               <a
                 href={resort.data.courses.courseInfoPage}
@@ -728,7 +732,7 @@ const resortStructuredData = [
       {hasAccessInfo && (
         <section id="access" class="info-panel detail-panel resort-detail-section" aria-labelledby="access-heading">
           <div class="section-heading-row">
-            <h2 id="access-heading">交通</h2>
+            <ResortSectionHeading section="access">交通</ResortSectionHeading>
             {resort.data.links.access && (
               <a
                 href={resort.data.links.access}
@@ -794,7 +798,7 @@ const resortStructuredData = [
           data-has-ticket-plans={hasTicketPlans ? 'true' : 'false'}
         >
           <div class="section-heading-row">
-            <h2 id="tickets-heading">票券</h2>
+            <ResortSectionHeading section="tickets">票券</ResortSectionHeading>
             {resort.data.tickets.source && (
               <a
                 href={resort.data.tickets.source}
@@ -857,46 +861,51 @@ const resortStructuredData = [
 
       {snowWeather && shouldShowSnowWeather && (
         <section id="weather" class="info-panel detail-panel resort-detail-section" aria-labelledby="weather-heading">
-          <h2 id="weather-heading">天氣</h2>
+          <ResortSectionHeading section="weather">天氣</ResortSectionHeading>
           {hasSnowDepth && (
-            <div class="weather-summary">
+            <div class="weather-depth">
+              <ResortWeatherIcon iconKey="snowflake" />
               <div>
-                <span>積雪量</span>
-                <strong>{snowWeather.snowDepth}</strong>
+                <span class="weather-depth__label">積雪量</span>
+                <strong class="weather-depth__value">
+                  {snowDepthParts ? <>{snowDepthParts[1]} <small>{snowDepthParts[2]}</small></> : snowDepth}
+                </strong>
               </div>
             </div>
           )}
           {hasWeatherForecast && (
-            <div class="weather-table-wrap" aria-label={`${resort.data.name.zhTw} 一週天氣`}>
-              <table class="weather-table">
-                <tbody>
-                  <tr>
-                    {snowWeatherForecast.map((day) => (
-                      <th scope="col">{day.date}</th>
-                    ))}
-                  </tr>
-                  <tr>
-                    {snowWeatherForecast.map((day) => (
-                      <td>
-                        <div class="weather-cell">
-                          <ResortWeatherIcon iconKey={getWeatherIconKey(day.weather)} />
-                          <span class="weather-cell__label">{day.weather}</span>
-                        </div>
-                      </td>
-                    ))}
-                  </tr>
-                  <tr>
-                    {snowWeatherForecast.map((day) => (
-                      <td>{day.high}</td>
-                    ))}
-                  </tr>
-                  <tr>
-                    {snowWeatherForecast.map((day) => (
-                      <td>{day.low}</td>
-                    ))}
-                  </tr>
-                </tbody>
-              </table>
+            <div class="weather-forecast-scroll" role="region" aria-label="每日天氣預報" tabindex="0">
+              <ul class="weather-forecast" role="list">
+                {snowWeatherForecast.map((day) => {
+                  const calendarDate = getForecastCalendarDate(day.date, snowWeather.updatedAt)
+                  const DateLabel = calendarDate ? 'time' : 'span'
+                  const [, dateLabel, weekday] = day.date.match(/^(.+?)\s*([（(].+[）)])$/) ?? []
+                  return (
+                    <li class="weather-day">
+                      <DateLabel class="weather-day__date" datetime={calendarDate} data-forecast-date={calendarDate}>
+                        {dateLabel ?? day.date}
+                        {weekday && <small>{weekday}</small>}
+                      </DateLabel>
+                      <div class="weather-day__condition">
+                        <ResortWeatherIcon iconKey={getWeatherIconKey(day.weather)} />
+                        <span>{day.weather}</span>
+                      </div>
+                      <div class="weather-day__temperatures">
+                        <span><span class="sr-only">最高溫 </span>{String(day.high).replace(/°C$/i, '°')}</span>
+                        <span aria-hidden="true">/</span>
+                        <span class="weather-day__low"><span class="sr-only">最低溫 </span>{String(day.low).replace(/°C$/i, '°')}</span>
+                      </div>
+                      <div class="weather-day__snow">
+                        <ResortWeatherIcon iconKey="snowflake" />
+                        <span class="sr-only">預估降雪量 </span>
+                        {day.snowfallCm === undefined ? (
+                          <><span aria-hidden="true">—</span><span class="sr-only">無資料</span></>
+                        ) : <span>{day.snowfallCm} cm</span>}
+                      </div>
+                    </li>
+                  )
+                })}
+              </ul>
             </div>
           )}
           {snowWeather.updatedAt && <p class="weather-updated">更新時間：{snowWeather.updatedAt}</p>}
@@ -918,7 +927,7 @@ const resortStructuredData = [
 
       {shouldShowLodging && (
         <section id="lodging" class="info-panel detail-panel resort-detail-section" aria-labelledby="lodging-heading">
-          <h2 id="lodging-heading">住宿</h2>
+          <ResortSectionHeading section="lodging">住宿</ResortSectionHeading>
           {hasLodgingRecommendations && (
             <ul class="link-list link-list--with-notes">
               {resort.data.lodgingRecommendations?.map((lodging) => (
@@ -956,7 +965,7 @@ const resortStructuredData = [
 
       {hasExternalContent && (
         <section id="more" class="info-panel detail-panel resort-detail-section" aria-labelledby="more-heading">
-          <h2 id="more-heading">其他</h2>
+          <ResortSectionHeading section="more">其他</ResortSectionHeading>
           {resort.data.externalContent?.blogs && resort.data.externalContent.blogs.length > 0 && (
             <CollapsibleLinkList
               title="遊記"
@@ -1028,6 +1037,29 @@ const resortStructuredData = [
   )}
 
   <script>
+    const japanDate = new Intl.DateTimeFormat('sv-SE', {
+      timeZone: 'Asia/Tokyo',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    })
+
+    function highlightTodayForecast() {
+      const today = japanDate.format(new Date())
+      document.querySelectorAll<HTMLElement>('[data-forecast-date]').forEach((date) => {
+        if (date.dataset.forecastDate === today) {
+          date.setAttribute('aria-current', 'date')
+        } else {
+          date.removeAttribute('aria-current')
+        }
+      })
+    }
+
+    highlightTodayForecast()
+    document.addEventListener('astro:page-load', highlightTodayForecast)
+    document.addEventListener('visibilitychange', highlightTodayForecast)
+    window.addEventListener('pageshow', highlightTodayForecast)
+
     const todayInTaiwan = new Intl.DateTimeFormat('sv-SE', {
       timeZone: 'Asia/Taipei',
       year: 'numeric',

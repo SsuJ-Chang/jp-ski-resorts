@@ -11,6 +11,8 @@ type Flake = {
 const canvas = document.querySelector<HTMLCanvasElement>('[data-snowfall]')
 const toggle = document.querySelector<HTMLButtonElement>('[data-snow-toggle]')
 const context = canvas?.getContext('2d')
+const navCanvas = document.querySelector<HTMLCanvasElement>('[data-resort-nav-snow]')
+const navContext = navCanvas?.getContext('2d')
 
 if (canvas && toggle && context) {
   const root = document.documentElement
@@ -209,6 +211,22 @@ if (canvas && toggle && context) {
     context.restore()
   }
 
+  const drawNavFlakes = () => {
+    if (!navCanvas || !navContext) return
+    const bounds = navCanvas.getBoundingClientRect()
+    if (!bounds.width || !bounds.height || bounds.bottom <= 0 || bounds.top >= height) return
+
+    const scaleX = canvas.width / width
+    const scaleY = canvas.height / height
+    const targetWidth = Math.round(bounds.width * scaleX)
+    const targetHeight = Math.round(bounds.height * scaleY)
+    if (navCanvas.width !== targetWidth) navCanvas.width = targetWidth
+    if (navCanvas.height !== targetHeight) navCanvas.height = targetHeight
+
+    navContext.clearRect(0, 0, targetWidth, targetHeight)
+    navContext.drawImage(canvas, -bounds.left * scaleX, -bounds.top * scaleY)
+  }
+
   const draw = (now: number) => {
     context.clearRect(0, 0, width, height)
     flakes.forEach((flake) => {
@@ -217,6 +235,8 @@ if (canvas && toggle && context) {
       context.fillStyle = `rgba(${flakeSettings.colorRgb}, ${flake.opacity})`
       context.fill()
     })
+    // Copy only the falling flakes. The pile stays on the background canvas.
+    drawNavFlakes()
     const pileOpacity = resetStarted
       ? 1 - Math.min((now - resetStarted) / resetSettings.fadeDurationMs, 1)
       : 1
@@ -287,6 +307,7 @@ if (canvas && toggle && context) {
     if (frameId) window.cancelAnimationFrame(frameId)
     frameId = 0
     context.clearRect(0, 0, width, height)
+    if (navCanvas && navContext) navContext.clearRect(0, 0, navCanvas.width, navCanvas.height)
   }
 
   const sync = () => {

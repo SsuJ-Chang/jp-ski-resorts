@@ -31,6 +31,32 @@ export const isDisplayableSnowDepth = (value?: string): boolean => {
   )
 }
 
+export const getForecastCalendarDate = (date: string, updatedAt?: string): string | undefined => {
+  const fullDate = date.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?!\d)/)
+  const shortDate = date.match(/^(\d{1,2})\/(\d{1,2})(?!\d)/)
+  const updatedDate = updatedAt?.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?!\d)/)
+  const formatDate = (year: number, month: number, day: number): string | undefined => {
+    const value = new Date(Date.UTC(year, month - 1, day))
+    if (value.getUTCMonth() !== month - 1 || value.getUTCDate() !== day) return undefined
+    return value.toISOString().slice(0, 10)
+  }
+
+  if (fullDate) return formatDate(Number(fullDate[1]), Number(fullDate[2]), Number(fullDate[3]))
+  if (!shortDate || !updatedDate) return undefined
+
+  const [, year, month, day] = updatedDate.map(Number)
+  const updatedDay = Date.UTC(year, month - 1, day)
+  const forecastMonth = Number(shortDate[1])
+  const forecastDay = Number(shortDate[2])
+
+  // Existing forecasts omit the year, so resolve December/January using the snapshot date.
+  const forecastYear = [year, year - 1, year + 1].reduce((nearest, candidate) => {
+    const distance = (value: number) => Math.abs(Date.UTC(value, forecastMonth - 1, forecastDay) - updatedDay)
+    return distance(candidate) < distance(nearest) ? candidate : nearest
+  })
+  return formatDate(forecastYear, forecastMonth, forecastDay)
+}
+
 export const getAccessTimeLabel = (estimatedTime?: string): string =>
   estimatedTime?.split(/[，,、；;]/)[0]?.trim() ?? ''
 
