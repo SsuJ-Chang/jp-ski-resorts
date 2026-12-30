@@ -34,7 +34,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/18 開幕，因積雪不足延期；2027/3/7 結束預定
   hours: 8:00-16:30；週六 8:00-21:00
-  note: 新開幕日待官方公告。
+  note: 新開幕日待官方公告。Weathernews 另列 2026/12/28～2027/3/7；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://iox-arosa.jp/
   nightSkiingHours: 週六 16:30-21:00
 tickets:
@@ -54,13 +54,48 @@ tickets:
         - 兒童：¥2,000
         - 長者：一般日 ¥3,500／特定日 ¥4,000
 snowWeather:
-  title: IOX-AROSA雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35510/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "IOX-AROSA雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/iox-arosa/weather
+  snowDepth: 70 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -6°C
+      high: 3°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -7°C
+      high: 9°C
+    - date: 1/1(五)
+      weather: 雨夾雪
+      low: -5°C
+      high: 4°C
+      snowfallCm: 12
+    - date: 1/2(六)
+      weather: 大雪
+      low: -4°C
+      high: 1°C
+      snowfallCm: 35
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -2°C
+      high: 1°C
+      snowfallCm: 14
+    - date: 1/4(一)
+      weather: 雨夾雪
+      low: 0°C
+      high: 3°C
+      snowfallCm: 9
+    - date: 1/5(二)
+      weather: 雨夾雪
+      low: -2°C
+      high: 2°C
+      snowfallCm: 15
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/35510/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場山麓（350 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 7
   beginnerRatio: 30

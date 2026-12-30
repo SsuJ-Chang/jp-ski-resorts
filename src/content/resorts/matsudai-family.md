@@ -36,8 +36,8 @@ season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 平日 10:00-16:45；假日 9:00-16:45
-  nightSkiingHours: 18:00-20:45（預定自 2026/1/5 起）
-  note: 原定 12/19 開放因雪量不足延期，12/21 起營業狀況將依降雪另行公告。
+  nightSkiingHours: 本季夜滑日期待官方公告（前一雪季時段不沿用）
+  note: 原定 12/19 開放因雪量不足延期，12/21 起營業狀況將依降雪另行公告。Weathernews 另列 2026/12/27～2027/3/28；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://ski.matsudai.jp/%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%BB%E8%A8%AD%E5%82%99/
 tickets:
   season: 2026-2027
@@ -72,13 +72,48 @@ tickets:
         - 小中學生及長者：¥15,000
       note: 3 人以上家庭或 10 人以上團體可享優惠票價，成人 ¥20,000、小中學生及長者 ¥10,000。
 snowWeather:
-  title: 松代家庭滑雪場雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35491/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "松代家庭滑雪場雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/matsudai-family/weather
+  snowDepth: 60 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -4°C
+      high: 3°C
+      snowfallCm: 14
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -3°C
+      high: 10°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -3°C
+      high: 7°C
+      snowfallCm: 12
+    - date: 1/2(六)
+      weather: 大雪
+      low: -3°C
+      high: 0°C
+      snowfallCm: 32
+    - date: 1/3(日)
+      weather: 雪
+      low: -5°C
+      high: 0°C
+      snowfallCm: 26
+    - date: 1/4(一)
+      weather: 小雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 9
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -11°C
+      high: 2°C
+      snowfallCm: 4
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0810we.htm）。天氣為雪場山麓（195 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 3
   courseInfoPage: https://ski.matsudai.jp/%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%BB%E8%A8%AD%E5%82%99/

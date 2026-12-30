@@ -39,7 +39,8 @@ season:
   label: 2026-2027
   hours: 8:30-16:30
   note: NINJA Lift 最後運行至 16:30，REWILD Lift 最後運行至 16:00。官方公告下個雪季將恢復使用峰の原高原スキー場名稱；實際營業日期、時間與開放雪道會依天候、積雪及道路狀況調整。
-  source: https://rewild-ninja-snow-highland.com/info/
+  source: https://weathernews.jp/ski/spot/34838/
+  operatingPeriod: 2026/12/26～2027/3/28（備案營業資訊，實際依官方公告）
 tickets:
   season: 2026-2027
   currency: JPY
@@ -71,6 +72,50 @@ tickets:
     - name: 5 回券
       priceLines:
         - ¥2,500
+snowWeather:
+  title: "REWILD NINJA SNOW HIGHLAND雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/rewild-ninja-snow-highland/weather
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 霧
+      low: -14°C
+      high: -4°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -12°C
+      high: 3°C
+      snowfallCm: 2
+    - date: 1/1(五)
+      weather: 短暫降雪
+      low: -11°C
+      high: 1°C
+      snowfallCm: 20
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -11°C
+      high: -5°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -11°C
+      high: -4°C
+      snowfallCm: 2
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -8°C
+      high: -1°C
+      snowfallCm: 4
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -9°C
+      high: -2°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0865we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 10
   beginnerRatio: 30

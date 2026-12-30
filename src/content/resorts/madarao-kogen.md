@@ -42,7 +42,7 @@ season:
   operatingPeriod: 2026/12/12～2027/03/28
   hours: 日間 8:30-16:30；夜滑 16:30-21:00（指定營業日）
   nightSkiingHours: 16:30-21:00（指定營業日）
-  note: 夜滑日期與纜車運行時間依當季公告；目前票價頁為 2026-2027 雪季資訊。
+  note: 夜滑日期與纜車運行時間依當季公告；目前票價頁為 2026-2027 雪季資訊。Weathernews 營業資訊另列 2026/12/26～2027/3/28；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.madarao.jp/ski/price
 trailMaps:
 - label: 斑尾高原雪道圖
@@ -148,13 +148,49 @@ tickets:
         - 一般（2026/12/1～2027/1/31）：小學生 ¥45,000
       note: 可使用燒額山、奧志賀與斑尾高原三個雪場的全山纜車；成人為 19～59 歲，中高校生為 13～18 歲，長者為 60 歲以上。中高校生與長者兌換季票時需出示年齡或學生證明。官方頁面另註早割優惠至 11/3。
 snowWeather:
-  title: 斑尾高原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34805/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "斑尾高原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/madarao/weather
+  snowDepth: 53 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -7°C
+      high: -1°C
+      snowfallCm: 11
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -7°C
+      high: 6°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 大雪
+      low: -8°C
+      high: 3°C
+      snowfallCm: 34
+    - date: 1/2(六)
+      weather: 雪
+      low: -8°C
+      high: -2°C
+      snowfallCm: 20
+    - date: 1/3(日)
+      weather: 短暫降雪
+      low: -7°C
+      high: -2°C
+      snowfallCm: 20
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -8°C
+      high: 2°C
+      snowfallCm: 13
+    - date: 1/5(二)
+      weather: 短暫降雪
+      low: -8°C
+      high: 1°C
+      snowfallCm: 19
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0202we.htm）。天氣為雪場山麓（910 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 32
   beginnerRatio: 30

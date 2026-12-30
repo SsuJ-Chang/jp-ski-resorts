@@ -45,7 +45,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/11/20～2027/5/5
   hours: 一般季：9:00〜17:00（12/31、1/1 營業至 15:00）；春滑季：9:00〜16:00
-  note: 一般季為 2026/11/20〜2027/3/31，春滑季為 2027/4/1〜5/5；營業時間可能因雪況等因素調整。
+  note: 一般季為 2026/11/20〜2027/3/31，春滑季為 2027/4/1〜5/5；營業時間可能因雪況等因素調整。Weathernews 營業資訊另列 2026/11/22～2027/5/5；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.sapporo-kokusai.jp/tw/slopes/#time
 tickets:
   season: 2026-2027
@@ -86,41 +86,49 @@ tickets:
         - 一般季：¥6,500 / 網頁購買：¥6,200
         - 春滑季：¥6,000 / 網頁購買：¥5,700
 snowWeather:
-  title: 札幌國際雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31403/
-  snowDepth: 170 cm
-  updatedAt: 2026/12/12 12:09:29
+  title: "札幌國際雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/sapporo-kokusai/weather
+  snowDepth: 230 cm
+  updatedAt: 2026/12/29 23:25:53
   forecast:
-    - date: 12/12(六)
-      weather: 陰偶有雪
-      low: -8°C
-      high: -4°C
-    - date: 12/13(日)
-      weather: 陰
-      low: -9°C
-      high: -5°C
-    - date: 12/14(一)
-      weather: 陰轉雪
-      low: -9°C
-      high: -6°C
-    - date: 12/15(二)
-      weather: 陰
-      low: -8°C
-      high: -2°C
-    - date: 12/16(三)
-      weather: 晴時多雲
-      low: -6°C
-      high: 1°C
-    - date: 12/17(四)
-      weather: 陰
-      low: -7°C
-      high: 2°C
-    - date: 12/18(五)
-      weather: 陰短暫雪
-      low: -5°C
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -15°C
+      high: -10°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 小雪
+      low: -15°C
+      high: -1°C
+      snowfallCm: 4
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -13°C
       high: 0°C
-  note: 查詢時雪道全面開放。天氣為雪場山麓預報，資料為查詢時的快照。
+      snowfallCm: 10
+    - date: 1/2(六)
+      weather: 小雪
+      low: -13°C
+      high: -10°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 陰
+      low: -12°C
+      high: -9°C
+      snowfallCm: 1
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -11°C
+      high: -9°C
+      snowfallCm: 2
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -13°C
+      high: -9°C
+      snowfallCm: 2
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/31403/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場山麓（630 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 7
   beginnerRatio: 30

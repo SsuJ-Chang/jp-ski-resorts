@@ -39,9 +39,10 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/12 開放，因積雪不足延期；預計營業至 2027/3/31
-  hours: 平日：8:30〜17:00 / 假日：8:30〜17:00 / 夜滑：17:00〜22:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  hours: 8:30-17:00（四人纜車依日落時間調整）
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。官網常規期間 12/12～3/31；開場曾延期，Weathernews 列 12/26，實際以官網最新公告為準。
   source: https://jxj.co.jp/gelande/
+  nightSkiingHours: 17:00-21:00（12/19～3/7 計畫）
 tickets:
   season: 2026-2027
   currency: JPY
@@ -68,13 +69,48 @@ tickets:
         - 成人 / 國中生 / 長者：¥3,500
         - 小學生以下：免費
 snowWeather:
-  title: 黑伏高原 Snow Park Jungle Jungle 積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33514/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "黑伏高原 Snow Park Jungle Jungle 積雪與天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/kurobushi-kogen-snow-park-jangle-jungle/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -11°C
+      high: -3°C
+      snowfallCm: 4
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -11°C
+      high: 3°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -8°C
+      high: 2°C
+      snowfallCm: 15
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -7°C
+      high: -4°C
+      snowfallCm: 7
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -8°C
+      high: -5°C
+      snowfallCm: 7
+    - date: 1/4(一)
+      weather: 小雪
+      low: -8°C
+      high: -4°C
+      snowfallCm: 10
+    - date: 1/5(二)
+      weather: 小雪
+      low: -12°C
+      high: -4°C
+      snowfallCm: 6
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0203we.htm）。天氣為雪場山麓（700 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 5
   beginnerRatio: 30

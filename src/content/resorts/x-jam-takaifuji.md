@@ -37,10 +37,11 @@ contact:
   phone: 0269-33-6252
 season:
   label: 2026-2027
-  operatingPeriod: 預定 2026/12/26～2027/3/28
-  hours: 待官方公告
-  note: 原定 12/23 開放因積雪不足延期至預定 12/26，實際營業請以官方公告為準。
+  operatingPeriod: 2026/12/23～2027/3/28（官方計畫）
+  hours: 8:15-16:20（最後下纜車時間）
+  note: 原定 12/23 開放因積雪不足延期至預定 12/26，實際營業請以官方公告為準。實際積雪與開放依官網；備案列 12/28 起營業。
   source: https://x-jam.jp/liftpass/
+  nightSkiingHours: 無
 trailMaps:
 - label: X-JAM 高井富士 & 夜間瀨溫泉雪道圖
   language: 日本語
@@ -77,13 +78,49 @@ tickets:
       priceLines:
         - 成人、長者、G 長者 ¥3,000、國小生 ¥1,000
 snowWeather:
-  title: X-JAM 高井富士雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34862/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "X-JAM 高井富士雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/x-jam-takaifuji/weather
+  snowDepth: 10 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -9°C
+      high: 0°C
+      snowfallCm: 5
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -6°C
+      high: 6°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 強雨夾雪
+      low: -6°C
+      high: 4°C
+      snowfallCm: 16
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -6°C
+      high: 0°C
+      snowfallCm: 10
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -7°C
+      high: -1°C
+      snowfallCm: 11
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -4°C
+      high: 2°C
+      snowfallCm: 2
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -7°C
+      high: 2°C
+      snowfallCm: 1
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/34862/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場山麓（700 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 13
   beginnerRatio: 50

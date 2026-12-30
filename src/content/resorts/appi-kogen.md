@@ -39,8 +39,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 2026/12/12 開放，預計最長營業至 2027/5/5
-  note: 實際營業日期與範圍請以官方最新公告為準。
+  note: 實際營業日期與範圍請以官方最新公告為準。營業時段參考 Weathernews 本季資訊；實際依官方公告。
   source: https://www.appi.co.jp/news/operations-of-appi-resort-from-12-dec-2026/
+  hours: 平日 8:30-17:00；週末及國定假日 8:30-20:00
 trailMaps:
 - label: 安比高原雪道圖
   language: 日英文
@@ -84,13 +85,49 @@ tickets:
         - 成人：¥33,500
       note: 每日限量 30 張，含快速通道、Black Pass Lounge、餐廳優先通道、西森山 Snow Cat 無限次與 Fast Track 優先入山。
 snowWeather:
-  title: 安比高原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33301/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "安比高原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/appi-kogen/weather
+  snowDepth: 80 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -10°C
+      high: -6°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -13°C
+      high: 0°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 小雪
+      low: -10°C
+      high: 2°C
+      snowfallCm: 12
+    - date: 1/2(六)
+      weather: 小雪
+      low: -10°C
+      high: -7°C
+      snowfallCm: 7
+    - date: 1/3(日)
+      weather: 小雪
+      low: -9°C
+      high: -7°C
+      snowfallCm: 6
+    - date: 1/4(一)
+      weather: 小雪
+      low: -8°C
+      high: -4°C
+      snowfallCm: 6
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -14°C
+      high: -4°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0226we.htm）。天氣為雪場山麓（620 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 21
   beginnerRatio: 30

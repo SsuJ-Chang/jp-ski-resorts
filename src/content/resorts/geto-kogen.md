@@ -39,8 +39,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 2026/11/28 開放，預計營業至 2027/5/5；暫停後預計 2026/12/20 恢復部分滑行
-  note: 實際開放日、營業時間與營業範圍請以官方最新公告為準。
+  note: 實際開放日、營業時間與營業範圍請以官方最新公告為準。營業時段參考 Weathernews 本季資訊；實際依官方公告。
   source: https://www.getokogen.com/winter/index.html
+  hours: 8:30-16:30
 tickets:
   season: 2025-2026
   currency: JPY
@@ -141,13 +142,48 @@ tickets:
         - 小學生：¥1,000
       note: 廂型纜車 1 往返，限觀光用途。
 snowWeather:
-  title: 夏油高原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33315/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "夏油高原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/geto-kogen/weather
+  snowDepth: 125 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -9°C
+      high: -5°C
+      snowfallCm: 3
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -10°C
+      high: 2°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -9°C
+      high: 2°C
+      snowfallCm: 12
+    - date: 1/2(六)
+      weather: 小雪
+      low: -9°C
+      high: -7°C
+      snowfallCm: 9
+    - date: 1/3(日)
+      weather: 小雪
+      low: -9°C
+      high: -6°C
+      snowfallCm: 12
+    - date: 1/4(一)
+      weather: 小雪
+      low: -8°C
+      high: -3°C
+      snowfallCm: 5
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -11°C
+      high: -6°C
+      snowfallCm: 9
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0270we.htm）。天氣為雪場山麓（640 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 14
   beginnerRatio: 30

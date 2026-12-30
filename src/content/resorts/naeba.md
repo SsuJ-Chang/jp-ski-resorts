@@ -43,11 +43,11 @@ contact:
   phone: 025-789-4117
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/18～2027/4/4
+  operatingPeriod: 2026/12/22 開放～2027/4/4（預計）
   hours: 8:00～17:00；夜間營業期間至 20:30
   nightSkiingHours: 夜間營業期間至 20:30
-  note: 一般營業時間為 8:00～17:00，夜間營業期間全日延長至 20:30；各纜車與雪道開放狀況依當日公告調整。
-  source: https://www.princehotels.co.jp/ski/naeba/winter/lift/
+  note: 一般營業時間為 8:00～17:00，夜間營業期間全日延長至 20:30；各纜車與雪道開放狀況依當日公告調整。新潟縣官方觀光資訊列 12/22 滑雪開放，業者原規劃 12/18；每日纜車及夜滑依業者最新公告。
+  source: https://niigata-kankou.or.jp/spot/detail_10680.html
 trailMaps:
 - label: 苗場雪場圖
   language: 日本語
@@ -113,13 +113,49 @@ tickets:
         - 小學生以下：免費
       note: 僅限 Seibu Prince Global Rewards（SEIBU PRINCE CLUB）會員。
 snowWeather:
-  title: 苗場雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35405/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "苗場雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/naeba/weather
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -6°C
+      high: -3°C
+      snowfallCm: 9
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -5°C
+      high: 3°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 大雪
+      low: -8°C
+      high: 4°C
+      snowfallCm: 28
+    - date: 1/2(六)
+      weather: 雪
+      low: -8°C
+      high: -4°C
+      snowfallCm: 15
+    - date: 1/3(日)
+      weather: 雪
+      low: -7°C
+      high: -5°C
+      snowfallCm: 14
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -6°C
+      high: 2°C
+      snowfallCm: 4
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -10°C
+      high: 0°C
+      snowfallCm: 2
+  note: "積雪採越後湯澤觀光協會 12/29 08:02 公布值。天氣為雪場山麓（900 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 24
   beginnerRatio: 42

@@ -34,18 +34,55 @@ contact:
     googleMaps: https://maps.app.goo.gl/riWeNFRsxiQXEAvS9
   phone: 017-738-0343
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/05/03
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/5 月上旬（營業資訊，實際依雪況）
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33105/
+  hours: 9:00-16:00；冬季至 2/28 約 15:20 結束
 snowWeather:
-  title: 八甲田雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33105/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "八甲田雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/hakkoda/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -10°C
+      high: -7°C
+      snowfallCm: 7
+    - date: 12/31(四)
+      weather: 小雪
+      low: -10°C
+      high: 1°C
+      snowfallCm: 4
+    - date: 1/1(五)
+      weather: 雪
+      low: -11°C
+      high: 0°C
+      snowfallCm: 23
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -11°C
+      high: -9°C
+      snowfallCm: 9
+    - date: 1/3(日)
+      weather: 短暫降雪
+      low: -11°C
+      high: -8°C
+      snowfallCm: 9
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -10°C
+      high: -6°C
+      snowfallCm: 5
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -11°C
+      high: -6°C
+      snowfallCm: 3
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（675 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   beginnerRatio: 20

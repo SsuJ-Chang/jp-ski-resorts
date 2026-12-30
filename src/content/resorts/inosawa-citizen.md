@@ -34,17 +34,47 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 2025-2026 雪季結束後停止營業，2026-2027 雪季不開放
-  hours: 平日：10:00〜16:00 / 假日：10:00〜16:00 / 夜滑：無
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  hours: 不適用（停業）
+  note: 既有官方營運公告列前一雪季結束後停止營業，2026-2027 雪季不開放。
   source: https://www.asahikawa-dpc.co.jp/4ski/skiindex.html
+  nightSkiingHours: 不適用（停業）
 snowWeather:
-  title: 伊之澤市民 積雪與天氣
+  title: "伊之澤市民 積雪與天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31210/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  url: https://weathernews.jp/onebox/43.748313/142.333524/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 間歇性降雪
+      low: -11°C
+      high: -7°C
+    - date: 12/31(四)
+      weather: 陰轉雪
+      low: -15°C
+      high: -2°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -6°C
+      high: 1°C
+    - date: 1/2(六)
+      weather: 陰有雪
+      low: -11°C
+      high: -5°C
+    - date: 1/3(日)
+      weather: 陰有雪
+      low: -13°C
+      high: -6°C
+    - date: 1/4(一)
+      weather: 陰有雪
+      low: -10°C
+      high: -5°C
+    - date: 1/5(二)
+      weather: 陰有雪
+      low: -10°C
+      high: -6°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 1
   beginnerRatio: 90

@@ -38,10 +38,11 @@ contact:
   phone: 0278-58-7777
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/12～2027/4/4；開放延期，日期未定
-  hours: 平日：8:30〜16:45 假日：8:30〜16:45 夜滑：16:30〜20:00(12/31、1/3、1/10、1/11、1/17、1/24、1/31、2/7、2/14、2/21、2/22、2/28）
-  note: 原定 12/12 開放因積雪不足延期；實際開放日請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/34207/
+  operatingPeriod: 原訂 2026/12/12～2027/4/4；備案列 12/26 起營業
+  hours: 8:30-16:45（末班 16:30）
+  note: 原定 12/12 開放因積雪不足延期；實際開放日請以官方公告為準。官網列常規日期；夜滑為上述 11 日，實際依雪況。
+  source: https://www.oze-iwakura.co.jp/ski/price/hours/
+  nightSkiingHours: 16:30-20:00（12/31、1/2、1/9、1/10、1/16、1/23、1/30、2/6、2/13、2/20、2/27）
 trailMaps:
 - label: White World 尾瀨岩鞍官方雪道資訊
   language: 日本語
@@ -82,13 +83,49 @@ tickets:
       priceLines:
         - 共通：¥24,500
 snowWeather:
-  title: White World 尾瀨岩鞍雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34207/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "White World 尾瀨岩鞍雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/white-world-oze-iwakura/weather
+  snowDepth: 25 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -9°C
+      high: -3°C
+      snowfallCm: 4
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -7°C
+      high: 3°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 大雪
+      low: -8°C
+      high: 4°C
+      snowfallCm: 18
+    - date: 1/2(六)
+      weather: 小雪
+      low: -8°C
+      high: -4°C
+      snowfallCm: 4
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -10°C
+      high: -4°C
+      snowfallCm: 3
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -10°C
+      high: 1°C
+      snowfallCm: 1
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -9°C
+      high: 1°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0059we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 18
   courseInfoPage: https://www.oze-iwakura.co.jp/ski/slopeguide/

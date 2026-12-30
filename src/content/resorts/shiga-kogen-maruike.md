@@ -38,9 +38,10 @@ contact:
   phone: 0269-34-2147
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/19～2027/3/31，實際開放日待確認
-  hours: 8:30-16:30 左右，依官方即時狀態頁為準
-  source: https://shigakogen.co.jp/winter/lift-price/
+  operatingPeriod: 2026/12/19～2027/3/31（官方計畫）
+  hours: 8:30-16:30
+  source: https://shigakogen.co.jp/lift-price/
+  note: 官方中央區營業計畫，實際開放及各纜車運行情況依最新公告。
 trailMaps:
 - label: 志賀高原全山雪場圖
   language: English
@@ -128,13 +129,42 @@ tickets:
         - 兒童：¥3,400
       note: 中高生與長者適用成人票價；未就學兒童由付費成人陪同時，每位成人可免費攜帶 1 名。
 snowWeather:
-  title: 志賀高原丸池雪況天氣
-  provider: Official
-  url: https://shigakogen.co.jp/winter/snow-slope/maruike-ski/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 官方即時狀態頁提供各區天氣、積雪、纜車與雪道開放狀態；此資料不作為即時同步。
+  title: "志賀高原丸池雪況天氣"
+  provider: Weathernews
+  url: https://weathernews.jp/onebox/36.716698/138.488873/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 雪轉陰
+      low: -9°C
+      high: -5°C
+    - date: 12/31(四)
+      weather: 晴時有雪
+      low: -8°C
+      high: 0°C
+    - date: 1/1(五)
+      weather: 大雪時陰
+      low: -11°C
+      high: -4°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -13°C
+      high: -5°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -11°C
+      high: -6°C
+    - date: 1/4(一)
+      weather: 陰短暫雪或雨
+      low: -13°C
+      high: -3°C
+    - date: 1/5(二)
+      weather: 陰時有雪
+      low: -11°C
+      high: -4°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 20
   intermediateRatio: 40

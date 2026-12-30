@@ -30,10 +30,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/G5YHq4awqBmnPaYdA
   phone: 025-525-4295
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/24～2026/3/8
-  hours: 平日 9:00-16:30；假日 9:00-16:30
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  label: 2026-2027
+  operatingPeriod: 本季營業期間待官方公告
+  hours: 本季營業時間待確認（舊時段 9:00-16:30）
+  note: 前一筆資料（2025-2026）：2026/1/24～2026/3/8。本季確切期間尚未取得，不沿用舊雪季日期。 舊時段僅供參考，非本季確認資訊。
   source: https://weathernews.jp/ski/spot/35427/
 tickets:
   season: 2025-2026
@@ -50,13 +50,42 @@ tickets:
         - 成人：¥210
         - 兒童：¥160
 snowWeather:
-  title: 金谷山雪況預報
+  title: "金谷山雪況預報"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35427/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  url: https://weathernews.jp/onebox/37.104173/138.224926/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 雪轉陰
+      low: 0°C
+      high: 3°C
+    - date: 12/31(四)
+      weather: 晴時有雨
+      low: 0°C
+      high: 9°C
+    - date: 1/1(五)
+      weather: 雨轉大雪
+      low: 0°C
+      high: 5°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -1°C
+      high: 5°C
+    - date: 1/3(日)
+      weather: 陰時有雪或雨
+      low: 0°C
+      high: 3°C
+    - date: 1/4(一)
+      weather: 陰時有雨
+      low: 0°C
+      high: 7°C
+    - date: 1/5(二)
+      weather: 陰有雨或雪
+      low: 1°C
+      high: 5°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 100
   intermediateRatio: 0

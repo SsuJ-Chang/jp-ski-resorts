@@ -31,11 +31,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/5xoP2qUYc3okeb199
   phone: 0265-47-1111
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/19～2026/3/25
-  hours: 平日 8:30〜16:30；週末及國定假日、年末年初 8:15〜16:30
-  note: 2025-2026 雪季公開資訊；營業期間與時間會依積雪、天候及場內維護調整，出發前請以官方公告確認。
-  source: https://surfsnow.jp/guide/htm/r0253gc1.htm
+  label: 2026-2027
+  operatingPeriod: 2026/12/29～2027/3/25（營業資訊，實際依雪況）
+  hours: 平日 8:30-16:30；週末及國定假日 8:15-16:30
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/34829/
 trailMaps:
 - label: 治部坂高原雪道圖
   language: 日本語
@@ -74,13 +74,48 @@ tickets:
       priceLines:
         - 含動感步道：¥500
 snowWeather:
-  title: 治部坂高原雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34829/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "治部坂高原雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/jibuzaka-kogen/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -10°C
+      high: 1°C
+    - date: 12/31(四)
+      weather: 短暫小雪
+      low: -5°C
+      high: 5°C
+      snowfallCm: 8
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -12°C
+      high: 1°C
+      snowfallCm: 7
+    - date: 1/2(六)
+      weather: 小雪
+      low: -11°C
+      high: -5°C
+      snowfallCm: 8
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -13°C
+      high: -4°C
+      snowfallCm: 2
+    - date: 1/4(一)
+      weather: 陰
+      low: -9°C
+      high: -2°C
+      snowfallCm: 1
+    - date: 1/5(二)
+      weather: 小雪
+      low: -13°C
+      high: -3°C
+      snowfallCm: 1
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0253we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 4
   beginnerRatio: 70

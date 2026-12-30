@@ -40,10 +40,10 @@ contact:
   phone: 025-787-4111
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/19～2027/3/31；開放延期，日期未定
+  operatingPeriod: 2026/12/28 開放～2027/3/31（原結束計畫）
   hours: 請以官方營業時間公告為準
-  note: 原定 12/19 開放因積雪不足延期，實際開放日請以官方公告為準。
-  source: https://www.park-resort.com/ski/price/
+  note: 原定 12/19 開放因積雪不足延期，實際開放日請以官方公告為準。12/27 官方公告隔日開放；實際纜車運行以當日公告為準。
+  source: https://www.park-resort.com/notice/
 trailMaps:
 - label: 湯澤公園雪場圖
   language: 日本語
@@ -110,13 +110,48 @@ tickets:
         - 兒童：¥17,000
         - 雙人：¥55,000
 snowWeather:
-  title: 湯澤公園雪況天氣
-  provider: Official / Weathernews
-  url: https://www.park-resort.com/ski/gelande/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "湯澤公園雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/yuzawa-park/weather
+  snowDepth: 10 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -7°C
+      high: 0°C
+      snowfallCm: 19
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -5°C
+      high: 6°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -4°C
+      high: 6°C
+      snowfallCm: 23
+    - date: 1/2(六)
+      weather: 雪
+      low: -4°C
+      high: 0°C
+      snowfallCm: 21
+    - date: 1/3(日)
+      weather: 小雪
+      low: -3°C
+      high: -1°C
+      snowfallCm: 16
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -4°C
+      high: 4°C
+      snowfallCm: 4
+    - date: 1/5(二)
+      weather: 小雨夾雪
+      low: -2°C
+      high: 4°C
+      snowfallCm: 3
+  note: "積雪採越後湯澤觀光協會 12/29 08:18 公布值。天氣為雪場山麓（440 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 40
   intermediateRatio: 40

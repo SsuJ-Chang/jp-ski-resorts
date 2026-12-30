@@ -45,9 +45,9 @@ contact:
   phone: 025-784-3326
 season:
   label: 2026-2027
-  operatingPeriod: 高原區 2026/12/18～2027/4/4；山麓區預定 2026/12/26～2027/3/28
-  hours: 高原纜車 8:40～16:40，上行末班 16:20、下行末班 16:50；山麓區家庭雙人纜椅 8:30～16:50
-  note: 高原纜車通常於每小時 00、20、40 分上下行同時運行。營運範圍可能因天候與積雪調整。
+  operatingPeriod: 高原區 2026/12/18～2027/4/4；山麓區 12/25～2027/3/28（官方計畫）
+  hours: 高原箱型纜車 8:40-17:00（上行最終 16:20、下行最終 17:00）；山麓家庭雙人纜車 8:30-16:50
+  note: 高原纜車通常於每小時 00、20、40 分上下行同時運行。營運範圍可能因天候與積雪調整。實際滑雪道開放依雪況及官網公告。
   source: https://www.yuzawakogen.com/winter/tickets/
 trailMaps:
 - label: 湯澤高原雪場圖
@@ -122,13 +122,48 @@ tickets:
         - 3/1 起：成人 ¥29,000、兒童 ¥13,000、銀髮 ¥19,000
         - 幼兒全季票 ¥12,000（4～6 歲未就學兒童）
 snowWeather:
-  title: 湯澤高原雪況天氣
-  provider: Official / Weathernews
-  url: https://www.yuzawakogen.com/winter/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "湯澤高原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/yuzawa-kogen/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -3°C
+      high: 1°C
+      snowfallCm: 15
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -1°C
+      high: 8°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -4°C
+      high: 6°C
+      snowfallCm: 30
+    - date: 1/2(六)
+      weather: 雪
+      low: -4°C
+      high: 0°C
+      snowfallCm: 18
+    - date: 1/3(日)
+      weather: 雪
+      low: -4°C
+      high: -1°C
+      snowfallCm: 18
+    - date: 1/4(一)
+      weather: 短暫小雨夾雪
+      low: -3°C
+      high: 5°C
+      snowfallCm: 6
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 3
+  note: "積雪採越後湯澤觀光協會 12/29 07:26 公布值。天氣為雪場山麓（370 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 62
   intermediateRatio: 13

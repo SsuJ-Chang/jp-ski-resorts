@@ -49,10 +49,10 @@ contact:
   phone: 050-1807-3243
 season:
   label: 2026-2027
-  operatingPeriod: 觀光營業 2026/12/12～12/18，滑雪場營業 2026/12/19～2027/5/5；4/6 起為春季營業，僅中央區域開放
-  hours: 票務櫃台 7:30-17:10；Ski Center 8:00-17:00；廂型纜車與 Barouche 8:30-16:30
-  note: 2026-2027 雪季南區全面暫停營業；4/18-5/6 為觀光營業，雪道滑行於 4/17 結束。
-  source: https://gala.co.jp/winter/hours-pricing/
+  operatingPeriod: 2026/12/27 滑雪道開放～2027/5/5（預計）
+  hours: 雪道 8:00-16:30；4/5 起 8:30-16:00
+  note: 冬季觀光自 12/12 起，滑雪道自 12/27 開放；實際營業及纜車時間依官網。
+  source: https://gala.co.jp/winter/information/openinfo/?wovn=zh-CHT
 trailMaps:
 - label: GALA湯澤雪場圖
   language: 日本語
@@ -108,13 +108,48 @@ tickets:
         - 小學生：¥3,500
         - 小學生：線上 ¥3,000
 snowWeather:
-  title: GALA湯澤雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35430/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣為靜態展示資料，出發前請確認當季營運公告與最新天氣資訊。
+  title: "GALA湯澤雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/gala-yuzawa/weather
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -4°C
+      high: 2°C
+      snowfallCm: 16
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -5°C
+      high: 8°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -3°C
+      high: 5°C
+      snowfallCm: 29
+    - date: 1/2(六)
+      weather: 雪
+      low: -4°C
+      high: 0°C
+      snowfallCm: 21
+    - date: 1/3(日)
+      weather: 強陣雪
+      low: -3°C
+      high: 0°C
+      snowfallCm: 30
+    - date: 1/4(一)
+      weather: 小雪
+      low: -4°C
+      high: 3°C
+      snowfallCm: 5
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -7°C
+      high: 3°C
+      snowfallCm: 6
+  note: "積雪採越後湯澤觀光協會 12/29 05:35 公布值。天氣為雪場山麓（358 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 16
   beginnerRatio: 35

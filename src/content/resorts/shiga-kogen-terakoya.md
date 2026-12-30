@@ -38,9 +38,10 @@ contact:
   phone: 0269-34-2231
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/19～2027/5/5，實際開放日待確認
-  hours: 9:10-15:50 左右，依官方即時狀態頁為準
-  source: https://shigakogen.co.jp/winter/lift-price/
+  operatingPeriod: 2026/12/19～2027/5/5（4 月起週末及 4/29～5/5）（官方計畫）
+  hours: 9:10-15:50
+  source: https://shigakogen.co.jp/lift-price/
+  note: 官方中央區營業計畫，實際開放及各纜車運行情況依最新公告。
 trailMaps:
 - label: 志賀高原全山雪場圖
   language: English
@@ -127,13 +128,42 @@ tickets:
         - 兒童：¥3,400
       note: 中高生與長者適用成人票價；未就學兒童由付費成人陪同時，每位成人可免費攜帶 1 名。
 snowWeather:
-  title: 志賀高原寺小屋雪況天氣
-  provider: Official
-  url: https://shigakogen.co.jp/winter/snow-slope/terakoya-ski/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 官方即時狀態頁提供各區天氣、積雪、纜車與雪道開放狀態；此資料不作為即時同步。
+  title: "志賀高原寺小屋雪況天氣"
+  provider: Weathernews
+  url: https://weathernews.jp/onebox/36.726809/138.530624/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 雪轉陰
+      low: -12°C
+      high: -8°C
+    - date: 12/31(四)
+      weather: 晴時有雪
+      low: -11°C
+      high: -3°C
+    - date: 1/1(五)
+      weather: 大雪時陰
+      low: -14°C
+      high: -7°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -16°C
+      high: -8°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -14°C
+      high: -9°C
+    - date: 1/4(一)
+      weather: 陰短暫雪或雨
+      low: -16°C
+      high: -6°C
+    - date: 1/5(二)
+      weather: 陰時有雪
+      low: -14°C
+      high: -7°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 30
   intermediateRatio: 40

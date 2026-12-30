@@ -30,10 +30,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/bXiwr3CAKjgNMw6q7
   phone: 0767-57-0022
 season:
-  label: 2025-2026
-  operatingPeriod: 營業期間依積雪與官方公告調整
-  note: 官方頁面未列固定雪季日期；出發前請以官方設施頁、電話或 公開雪況資訊確認。
-  source: https://www.city.nanao.lg.jp/syougai/shisetsu/korosa.html
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/2 月下旬（營業資訊，實際依雪況）
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/35611/
+  hours: 9:00-16:00
 tickets:
   season: 2025-2026
   currency: JPY
@@ -61,13 +62,42 @@ tickets:
         - 成人：¥1,000
         - 國中生以下：¥500
 snowWeather:
-  title: 七尾 Korosa 雪況天氣
+  title: "七尾 Korosa 雪況天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35611/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況顯示沿用建站期間的靜態佔位資料；出發前請以雪場當季公告與最新天氣資訊為準。
+  url: https://weathernews.jp/onebox/36.975374/136.959630/
+  snowDepth: 20 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 陰時有雪
+      low: -1°C
+      high: 4°C
+    - date: 12/31(四)
+      weather: 晴轉雨
+      low: -1°C
+      high: 9°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -3°C
+      high: 3°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -4°C
+      high: 2°C
+    - date: 1/3(日)
+      weather: 陰短暫雪或雨
+      low: -3°C
+      high: 1°C
+    - date: 1/4(一)
+      weather: 陰有雨或雪
+      low: -1°C
+      high: 5°C
+    - date: 1/5(二)
+      weather: 陰時有雪或雨
+      low: -1°C
+      high: 4°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/35611/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 33
   intermediateRatio: 33

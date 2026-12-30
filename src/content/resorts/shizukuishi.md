@@ -38,7 +38,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/12/19～2027/3/22
   hours: 8:30～16:30 或日落
-  note: 2026-2027 雪季預定於 12/19 開始營業；一般營業時間為 8:30～16:30 或日落，實際營業期間與開放範圍依天候、日照、雪道狀況及官方公告調整。
+  note: 2026-2027 雪季預定於 12/19 開始營業；一般營業時間為 8:30～16:30 或日落，實際營業期間與開放範圍依天候、日照、雪道狀況及官方公告調整。Weathernews 營業資訊另列 2026/12/26～2027/3/22；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.princehotels.co.jp/ski/shizukuishi/winter/coursemap/
 tickets:
   season: 2026-2027
@@ -80,13 +80,49 @@ tickets:
         - 往返：¥2,000
       note: 小學生以下免費。
 snowWeather:
-  title: 雫石雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33302/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "雫石雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/shizukuishi/weather
+  snowDepth: 55 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -9°C
+      high: -5°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 陰
+      low: -11°C
+      high: 0°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 小雪
+      low: -10°C
+      high: 2°C
+      snowfallCm: 10
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -10°C
+      high: -7°C
+      snowfallCm: 4
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -10°C
+      high: -7°C
+      snowfallCm: 3
+    - date: 1/4(一)
+      weather: 小雪
+      low: -10°C
+      high: -5°C
+      snowfallCm: 9
+    - date: 1/5(二)
+      weather: 雪
+      low: -11°C
+      high: -7°C
+      snowfallCm: 13
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0122we.htm）。天氣為雪場山麓（430 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 20
   beginnerRatio: 30

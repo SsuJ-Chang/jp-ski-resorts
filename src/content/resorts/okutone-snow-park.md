@@ -34,10 +34,11 @@ contact:
   phone: 0278-72-8101
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/12～2027/3/31；開放延期，日期未定
-  hours: 平日：8:00〜17:00 假日：8:00〜17:00 夜滑：16:00〜22:00
-  note: 原定 12/12 開放因積雪不足延期，實際開放日待公告。
+  operatingPeriod: 2026/12/30 試營運～2027/3/31（預計）
+  hours: 平日 8:30-17:00；週末及國定假日 6:00-17:00
+  note: 原定 12/12 開放因積雪不足延期，官網 12/30 確認試營運；常規時間及夜滑日期依雪況調整。
   source: https://okutone.jp/gelande/
+  nightSkiingHours: 12/26～3/13（原計畫）；平日 16:00-21:00，週五、週六及國定假日前一天至 23:00
 trailMaps:
 - label: 奧利根 Snow Park 官方雪道資訊
   language: 日本語
@@ -84,13 +85,48 @@ tickets:
         - 成人：¥70,000
         - 長者：¥60,000
 snowWeather:
-  title: 奧利根 Snow Park 雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34225/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "奧利根 Snow Park 雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/okutone-snow-park/weather
+  snowDepth: 10 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -9°C
+      high: -2°C
+      snowfallCm: 10
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -7°C
+      high: 3°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -5°C
+      high: 6°C
+      snowfallCm: 15
+    - date: 1/2(六)
+      weather: 小雪
+      low: -4°C
+      high: -1°C
+      snowfallCm: 6
+    - date: 1/3(日)
+      weather: 小雪
+      low: -7°C
+      high: -2°C
+      snowfallCm: 6
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -7°C
+      high: 4°C
+      snowfallCm: 1
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -5°C
+      high: 5°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0074we.htm）。天氣為雪場山麓（680 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 9
   courseInfoPage: https://okutone.jp/gelande/

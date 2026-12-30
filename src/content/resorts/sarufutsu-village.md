@@ -34,19 +34,49 @@ contact:
     googleMaps: https://maps.app.goo.gl/zUyuMveTTWEpJzNw7
   phone: 01635-2-3540
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/下旬～2026/02/下旬
-  hours: 平日：週一至週四 13:00〜16:00、週五 13:00〜21:00 / 假日：週六 10:00〜21:00、週日 10:00〜16:00 / 夜滑：週五、週六 17:30〜21:00
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/2 月下旬（營業資訊，實際依雪況）
+  hours: 週一至週四 13:00-16:00；週五 13:00-21:00；週六 10:00-21:00；週日 10:00-16:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/31104/
+  nightSkiingHours: 週五、週六 17:30-21:00
 snowWeather:
-  title: 猿拂村營 積雪與天氣
+  title: "猿拂村營 積雪與天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31104/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  url: https://weathernews.jp/onebox/45.337053/142.107439/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 間歇性降雪
+      low: -11°C
+      high: -8°C
+    - date: 12/31(四)
+      weather: 陰轉雪
+      low: -14°C
+      high: -3°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -5°C
+      high: 1°C
+    - date: 1/2(六)
+      weather: 陰有雪
+      low: -8°C
+      high: -5°C
+    - date: 1/3(日)
+      weather: 陰有雪
+      low: -10°C
+      high: -6°C
+    - date: 1/4(一)
+      weather: 陰有雪
+      low: -11°C
+      high: -6°C
+    - date: 1/5(二)
+      weather: 陰
+      low: -11°C
+      high: -7°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 1
   beginnerRatio: 100

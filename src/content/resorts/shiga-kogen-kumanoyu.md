@@ -36,9 +36,10 @@ contact:
   phone: 0269-34-2166
 season:
   label: 2026-2027
-  operatingPeriod: 2026/11/21 開始部分營業，預定至 2027 年 5 月上旬
+  operatingPeriod: 2026/11/21 開放～2027/5/9（預計）
   hours: 8:30-16:30 左右，依官方即時狀態頁為準
-  source: https://www.kumanoyu.co.jp/lift/index.html#ticket
+  source: https://kumanoyu.co.jp/lift/
+  note: 分纜車運行與夜滑以官方公告為準。
 trailMaps:
 - label: 志賀高原全山雪場圖
   language: English
@@ -141,13 +142,42 @@ tickets:
         - 夜間券（18:30-21:00）：成人3,000日圓 / 兒童1,500日圓
         - 早朝券（6:00-8:30）：成人2,500日圓 / 中高校生與長者2,300日圓 / 兒童1,700日圓
 snowWeather:
-  title: 熊之湯雪況天氣
-  provider: Official
-  url: https://www.shigakogen.gr.jp/english/lift_information/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 官方即時狀態頁提供各區天氣、積雪、纜車與雪道開放狀態；此資料不作為即時同步。
+  title: "熊之湯雪況天氣"
+  provider: Weathernews
+  url: https://weathernews.jp/onebox/36.683657/138.495787/
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 雪轉陰
+      low: -11°C
+      high: -6°C
+    - date: 12/31(四)
+      weather: 晴轉雪
+      low: -10°C
+      high: -1°C
+    - date: 1/1(五)
+      weather: 大雪時陰
+      low: -16°C
+      high: -6°C
+    - date: 1/2(六)
+      weather: 陰
+      low: -19°C
+      high: -6°C
+    - date: 1/3(日)
+      weather: 陰有雪
+      low: -15°C
+      high: -7°C
+    - date: 1/4(一)
+      weather: 陰
+      low: -15°C
+      high: -2°C
+    - date: 1/5(二)
+      weather: 陰
+      low: -14°C
+      high: -5°C
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0294we.htm）。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 30
   intermediateRatio: 40

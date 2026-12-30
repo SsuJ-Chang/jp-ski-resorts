@@ -40,10 +40,11 @@ contact:
   phone: 0269-34-2241
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/4 開始部分營業，預定至 2027/5/5
-  note: 曾因雪況暫停，12/18 起恢復部分營業；4 月起多為週末及指定日營業。
+  operatingPeriod: 2026/12/4 部分開放；常規計畫 12/5～2027/5/5
+  note: 官方中央區營業計畫，實際開放及各纜車運行情況依最新公告。 夜滑為年末年初、週三至週六及 1/10、3/21 的指定日期。
   hours: 8:30-16:30
-  source: https://shigakogen-ski.or.jp/winter/ticket/
+  source: https://shigakogen.co.jp/lift-price/
+  nightSkiingHours: 12/24～3/21 指定日期 18:30-21:00（3 月平日至 20:45）
 trailMaps:
 - label: 志賀高原全山雪場圖
   language: English
@@ -130,41 +131,42 @@ tickets:
         - 兒童：¥3,400
       note: 中高生與長者適用成人票價；未就學兒童由付費成人陪同時，每位成人可免費攜帶 1 名。
 snowWeather:
-  title: 志賀高原一之瀨家庭雪況天氣
+  title: "志賀高原一之瀨家庭雪況天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34820/
-  snowDepth: 17 cm
-  updatedAt: 2026/12/12 12:09:29
+  url: https://weathernews.jp/onebox/36.737564/138.514236/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/12(六)
-      weather: 陰偶有雪
-      low: -5°C
-      high: 1°C
-    - date: 12/13(日)
-      weather: 陰
-      low: -6°C
-      high: 0°C
-    - date: 12/14(一)
+    - date: 12/30(三)
       weather: 雪轉陰
-      low: -6°C
-      high: 0°C
-    - date: 12/15(二)
-      weather: 陰
-      low: -10°C
-      high: -3°C
-    - date: 12/16(三)
-      weather: 陰時多雲
+      low: -11°C
+      high: -7°C
+    - date: 12/31(四)
+      weather: 晴時有雪
       low: -10°C
       high: -2°C
-    - date: 12/17(四)
-      weather: 陰短暫雪
-      low: -11°C
-      high: -1°C
-    - date: 12/18(五)
-      weather: 陰
-      low: -5°C
-      high: 1°C
-  note: 積雪採志賀高原官方 12/12 公布值。營業狀態請參考志賀高原當日的纜車資訊。天氣為雪場山麓預報，資料為查詢時的快照。
+    - date: 1/1(五)
+      weather: 大雪時陰
+      low: -13°C
+      high: -6°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -15°C
+      high: -7°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -13°C
+      high: -8°C
+    - date: 1/4(一)
+      weather: 陰短暫雪或雨
+      low: -15°C
+      high: -5°C
+    - date: 1/5(二)
+      weather: 陰時有雪
+      low: -13°C
+      high: -6°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 40
   intermediateRatio: 30

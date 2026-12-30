@@ -35,7 +35,7 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開幕，因積雪不足延期；2027/3/22 結束預定
   hours: 平日 8:30-16:30，週末與假日 8:00-16:30，依天候與雪況調整
-  note: 新開幕日待官方公告。
+  note: 新開幕日待官方公告。Weathernews 另列 2026/12/29～2027/3/22；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.sam-hakusan.com/white/seymour/course/
 trailMaps:
 - label: 白山 Seymour 雪道資訊
@@ -79,13 +79,48 @@ tickets:
         - 成人／兒童：¥3,000
       note: 僅限指定初學者纜車。
 snowWeather:
-  title: 白山千丈溫泉 Seymour 雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35601/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況顯示沿用建站期間的靜態佔位資料；出發前請以官方即時狀態與最新雪況資訊為準。
+  title: "白山千丈溫泉 Seymour 雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/hakusan-seymour/weather
+  snowDepth: 80 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -5°C
+      high: 4°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -2°C
+      high: 10°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -4°C
+      high: 6°C
+      snowfallCm: 25
+    - date: 1/2(六)
+      weather: 雪
+      low: -3°C
+      high: 1°C
+      snowfallCm: 26
+    - date: 1/3(日)
+      weather: 小雪
+      low: -1°C
+      high: 2°C
+      snowfallCm: 11
+    - date: 1/4(一)
+      weather: 雨
+      low: 1°C
+      high: 4°C
+      snowfallCm: 3
+    - date: 1/5(二)
+      weather: 雪
+      low: -1°C
+      high: 3°C
+      snowfallCm: 10
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0267we.htm）。天氣為雪場山麓（300 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 22
   intermediateRatio: 33

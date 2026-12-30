@@ -32,11 +32,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/zYxGoMXuUhSUBJ6T9
   phone: 0790-73-0324
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/30～2026/03/01
-  hours: 播州戶倉第 1 雙人纜車 8:30〜17:00 / 高丸三人纜車 8:30〜16:30 / 見晴雙人纜車 9:00〜16:00
-  note: 2025-2026 營業期間摘要；實際開放日與營業時間請以官方公告為準。
-  source: https://ooyaski.com/bantoku/price/
+  label: 2026-2027
+  operatingPeriod: 2027/1/2 目標開放～2027/3 月上旬（預定）
+  hours: 週末及國定假日 8:30-17:00（各纜車不同）；平日不營業
+  note: 年末因積雪不足延後；平日僅兒童區或預約包場。
+  source: https://banshu-tokura.com/price/
+  nightSkiingHours: 無
 trailMaps:
   - label: 播州戶倉粉雪與地形資訊
     language: 日文
@@ -84,12 +85,45 @@ tickets:
       note: 可通用於若杉高原大屋與播州戶倉兩座滑雪場，並包含停車費。
 snowWeather:
   title: 播州戶倉雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36311/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/banshu-tokura-snow-park/weather
+  snowDepth: 10 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 陰
+      low: -2°C
+      high: 3°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -2°C
+      high: 6°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -4°C
+      high: 4°C
+      snowfallCm: 16
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -4°C
+      high: 0°C
+      snowfallCm: 2
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -6°C
+      high: -1°C
+      snowfallCm: 3
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -6°C
+      high: 2°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -7°C
+      high: 2°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36311/，未標示測量時點）。天氣為雪場山麓（600 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   courseInfoPage: https://ooyaski.com/bantoku/%e3%83%91%e3%82%a6%e3%83%80%e3%83%bc%e3%83%bb%e5%9c%b0%e5%bd%a2%e3%82%92%e9%81%8a%e3%81%b3%e3%81%a4%e3%81%8f%e3%81%9d%e3%81%86/
   summary: 播州戶倉在新雪後會保留較多非壓雪粉雪區，並以起伏豐富的地形供滑雪者體驗；雪場另提供每日雪道整備狀況圖。

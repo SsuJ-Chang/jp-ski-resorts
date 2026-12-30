@@ -31,9 +31,9 @@ contact:
   phone: 0194-72-2944
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2026/12/19～2027/3/31，實際開放依雪況確認
+  operatingPeriod: 原訂 2026/12/19 開場，積雪不足延期；預計至 2027/3 月下旬
   hours: 9:00-16:00
-  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。
+  note: 營業期間與時間為公開雪場資料；實際開放日、營業範圍與票價請以官方最新公告為準。官網開場日尚未確定；住宿滑雪套裝到 3/7 不代表雪場結束。
   source: https://hiraniwa.com/resort/ski/
 tickets:
   season: 2026-2027
@@ -62,13 +62,48 @@ tickets:
         - 成人：¥22,000
         - 學生 / 60 歲以上：¥11,000
 snowWeather:
-  title: 平庭高原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33321/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "平庭高原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/hiraniwa-kogen/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -10°C
+      high: -5°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 陰
+      low: -9°C
+      high: 1°C
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -11°C
+      high: 1°C
+      snowfallCm: 5
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -11°C
+      high: -7°C
+      snowfallCm: 2
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -10°C
+      high: -7°C
+      snowfallCm: 1
+    - date: 1/4(一)
+      weather: 小雪
+      low: -8°C
+      high: -5°C
+      snowfallCm: 3
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -10°C
+      high: -6°C
+      snowfallCm: 5
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（700 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 10
   beginnerRatio: 50

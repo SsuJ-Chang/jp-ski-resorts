@@ -32,11 +32,12 @@ contact:
     googleMaps: https://maps.google.co.jp/maps?q=34.498547,132.143767
   phone: 0829-40-3000
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/12～2026/03/08
-  hours: 平日：8:00〜17:00 （週二定休） 假日：8:00〜17:00 夜滑：17:00〜21:00
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12/18～2027/3/14（營業資訊，實際依雪況）
+  hours: 平日 8:30-16:30（週二休業）；假日 8:00-17:00
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36720/
+  nightSkiingHours: 17:00-21:00
 trailMaps:
   - label: 女鹿平溫泉官方雪道資訊
     language: 日本語
@@ -76,12 +77,46 @@ tickets:
       note: 上述纜車券價格包含入場費；僅玩雪橇等活動需支付 ¥600 入場費；平日下午券不適用年末年初期間。
 snowWeather:
   title: 女鹿平溫泉雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36720/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/megahira/weather
+  snowDepth: 80 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -5°C
+      high: 6°C
+    - date: 12/31(四)
+      weather: 雨
+      low: 2°C
+      high: 6°C
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -4°C
+      high: 4°C
+      snowfallCm: 7
+    - date: 1/2(六)
+      weather: 小雪
+      low: -4°C
+      high: 0°C
+      snowfallCm: 12
+    - date: 1/3(日)
+      weather: 小雪
+      low: -3°C
+      high: 0°C
+      snowfallCm: 4
+    - date: 1/4(一)
+      weather: 雨夾雪
+      low: -1°C
+      high: 3°C
+      snowfallCm: 2
+    - date: 1/5(二)
+      weather: 小雪
+      low: -5°C
+      high: 0°C
+      snowfallCm: 4
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36720/，未標示測量時點）。天氣為雪場山麓（593 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 11
   courseInfoPage: https://www.megahira.co.jp/ski/map/

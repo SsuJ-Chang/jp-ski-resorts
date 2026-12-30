@@ -34,10 +34,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/LuEpoMNDNH8eRRY7A
   phone: 0796-92-1005
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/02/28
-  hours: 平日：9:00〜16:40 / 假日：8:00〜16:40
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12/28～2027/3/7（營業資訊，實際依雪況）
+  hours: 平日 9:00-16:40；週末及國定假日 8:00-16:40
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36319/
 trailMaps:
   - label: 但馬牧場公園官方雪道資訊
@@ -101,12 +101,46 @@ tickets:
       note: 營業期間不限次數搭乘。
 snowWeather:
   title: 但馬牧場公園積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36319/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/tajima-farm-park/weather
+  snowDepth: 50 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 小雨夾雪
+      low: -1°C
+      high: 4°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -4°C
+      high: 9°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -3°C
+      high: 4°C
+      snowfallCm: 19
+    - date: 1/2(六)
+      weather: 雪
+      low: -3°C
+      high: 1°C
+      snowfallCm: 20
+    - date: 1/3(日)
+      weather: 雪
+      low: -3°C
+      high: 0°C
+      snowfallCm: 20
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -2°C
+      high: 4°C
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -4°C
+      high: 2°C
+      snowfallCm: 2
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36319/，未標示測量時點）。天氣為雪場山麓（360 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 4
   courseInfoPage: https://www.bokujyo.com/winter/slope.html

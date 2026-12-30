@@ -26,10 +26,10 @@ contact:
   phone: 0269-82-4150
 season:
   label: 2026-2027
-  operatingPeriod: 預定 2026/12/30 開放，結束日期待確認
-  hours: 平日 8:30〜16:30；假日 同上；夜間 無
-  note: 原訂 12/20 開放，最新公告改為 12/30；實際營業依積雪與官方公告調整。
-  source: https://weathernews.jp/ski/spot/44805/
+  operatingPeriod: 2027/1/9 預定開放；結束日期待公告
+  hours: 8:30-16:30（一般營業）
+  note: 原訂 12/20 開放，後延至 12/30；官網現在更新為 1/9 預定開場，實際依積雪。
+  source: https://kijima.snowpark.jp/snow/
 tickets:
   season: 2026-2027
   currency: JPY
@@ -58,13 +58,48 @@ tickets:
         - 小學生：¥25,000
       note: 使用旗門練習場者另須購買旗門季票（¥10,000）。
 snowWeather:
-  title: The Kijima Snow Park雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/44805/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "The Kijima Snow Park雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/the-kijima-snow-park/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -8°C
+      high: 1°C
+      snowfallCm: 3
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -4°C
+      high: 7°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -5°C
+      high: 5°C
+      snowfallCm: 25
+    - date: 1/2(六)
+      weather: 短暫降雪
+      low: -6°C
+      high: 1°C
+      snowfallCm: 14
+    - date: 1/3(日)
+      weather: 短暫降雪
+      low: -8°C
+      high: -1°C
+      snowfallCm: 16
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -6°C
+      high: 3°C
+      snowfallCm: 4
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 2
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（620 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 40
   intermediateRatio: 40

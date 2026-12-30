@@ -35,10 +35,11 @@ contact:
   phone: 0182-45-9816
 season:
   label: 2026-2027
-  operatingPeriod: 預計 2026/12/26～2027/3/7
-  hours: 平日：9:00〜16:30 / 假日：9:00〜16:30 / 夜滑：18:00〜21:00 ※週五、週六限定
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  operatingPeriod: 原定 2026/12/26～2027/3/7；開放延期、日期待公告
+  hours: 9:00-16:30
+  note: 因降雪不足延期；夜滑也須以實際開放公告為準。
   source: https://tengamori.com/ski/
+  nightSkiingHours: 原計畫 2027/1/8 起週五、週六及 1/10、2/22 18:00-21:00
 tickets:
   season: 2026-2027
   currency: JPY
@@ -67,13 +68,48 @@ tickets:
         - 成人：¥1,700
         - 兒童：¥1,100
 snowWeather:
-  title: 天下森積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33221/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "天下森積雪與天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/tengamori/weather
+  snowDepth: 28 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -6°C
+      high: -2°C
+      snowfallCm: 7
+    - date: 12/31(四)
+      weather: 陰
+      low: -6°C
+      high: 6°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -6°C
+      high: 4°C
+      snowfallCm: 12
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -5°C
+      high: -3°C
+      snowfallCm: 5
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -5°C
+      high: -3°C
+      snowfallCm: 6
+    - date: 1/4(一)
+      weather: 小雪
+      low: -4°C
+      high: -1°C
+      snowfallCm: 14
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -11°C
+      high: -2°C
+      snowfallCm: 13
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/33221/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場山麓（275 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   beginnerRatio: 50

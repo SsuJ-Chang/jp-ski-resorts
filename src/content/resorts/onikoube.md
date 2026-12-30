@@ -37,10 +37,11 @@ contact:
   phone: 0229-86-2111
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/18 開放，因積雪不足延期；結束日期待確認
-  hours: 平日：9:00〜16:30（12/12〜12/26迄は16：00終了） / 假日：9:00〜16:30（12/13〜12/26迄は16：00終了） / 夜滑：2025-2026シーズン 無夜滑營業
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  operatingPeriod: 2026/12/30 官網確認營業；結束日期待確認
+  hours: 9:00-16:30（常規，依公告）
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。原定 12/18 開放，因雪況延期；官網 12/30 列當日營業，Weathernews 另列 12/29～3/22。
   source: https://www.onikoube.com/snow/
+  nightSkiingHours: 本雪季無夜滑（備案資訊）
 tickets:
   season: 2026-2027
   currency: JPY
@@ -66,13 +67,48 @@ tickets:
       priceLines:
         - 全年齡：¥4,000
 snowWeather:
-  title: Onikoube 積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33401/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "Onikoube 積雪與天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/onikoube/weather
+  snowDepth: 25 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -8°C
+      high: -2°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -8°C
+      high: 3°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -7°C
+      high: 3°C
+      snowfallCm: 8
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -7°C
+      high: -4°C
+      snowfallCm: 7
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -6°C
+      high: -3°C
+      snowfallCm: 7
+    - date: 1/4(一)
+      weather: 小雪
+      low: -6°C
+      high: -2°C
+      snowfallCm: 7
+    - date: 1/5(二)
+      weather: 小雪
+      low: -8°C
+      high: -2°C
+      snowfallCm: 7
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/33401/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場山麓（340 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 8
   beginnerRatio: 30

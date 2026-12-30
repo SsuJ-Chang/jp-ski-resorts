@@ -33,10 +33,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/183c3hUZ45Gdhyxt6
   phone: 0575-73-2206
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/1/5～2026/3/15，實際依官方公告調整
-  hours: 8:30-16:00
-  note: 官方飯店英文首頁列出 2026 年營業期間；TAKASU MOUNTAINS 區域頁仍保留 2024-2025 摘要資訊。
+  label: 2026-2027
+  operatingPeriod: 本季營業期間待官方公告
+  hours: 本季營業時間待確認（舊時段 8:30-16:00）
+  note: 前一筆資料（2025-2026）：2026/1/5～2026/3/15，實際依官方公告調整。本季確切期間尚未取得，不沿用舊雪季日期。 舊時段僅供參考，非本季確認資訊。
   source: https://www.gujyokogen-hotel.com/en/
 trailMaps:
 - label: TAKASU MOUNTAINS 區域雪場介紹
@@ -81,11 +81,40 @@ tickets:
 snowWeather:
   title: 郡上高原雪況天氣
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35227/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況顯示沿用建站期間的靜態佔位資料；出發前請以飯店官方公告為準。
+  url: https://weathernews.jp/onebox/35.975263/136.940536/
+  snowDepth: 80 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時有雪
+      low: -8°C
+      high: 0°C
+    - date: 12/31(四)
+      weather: 晴轉大雪
+      low: -9°C
+      high: 0°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -7°C
+      high: 0°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -9°C
+      high: -4°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -7°C
+      high: -3°C
+    - date: 1/4(一)
+      weather: 陰時有雪
+      low: -7°C
+      high: -1°C
+    - date: 1/5(二)
+      weather: 陰時有雪
+      low: -6°C
+      high: -1°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/35227/，未標示測量時點）。天氣為雪場座標點位預報，天氣圖示依 Weathernews 官方預報代碼轉譯；來源未提供可核對的逐日降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 3
   beginnerRatio: 80

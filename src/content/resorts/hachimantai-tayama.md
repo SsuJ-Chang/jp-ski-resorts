@@ -57,13 +57,42 @@ tickets:
         - 成人：¥20,950
         - 兒童 / 50 歲以上：¥10,470
 snowWeather:
-  title: 八幡平市田山雪況天氣
+  title: "八幡平市田山雪況天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33303/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  url: https://weathernews.jp/onebox/40.134812/140.951830/
+  snowDepth: 10 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 陰時有雪
+      low: -7°C
+      high: -3°C
+    - date: 12/31(四)
+      weather: 陰
+      low: -11°C
+      high: 0°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -6°C
+      high: 1°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -9°C
+      high: -4°C
+    - date: 1/3(日)
+      weather: 陰有雪
+      low: -8°C
+      high: -4°C
+    - date: 1/4(一)
+      weather: 陰時有雪
+      low: -7°C
+      high: -2°C
+    - date: 1/5(二)
+      weather: 陰有雪
+      low: -6°C
+      high: -3°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/33303/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   beginnerRatio: 20

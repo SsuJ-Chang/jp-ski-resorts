@@ -43,11 +43,11 @@ contact:
   phone: 025-788-9221
 season:
   label: 2026-2027
-  operatingPeriod: 神樂、三俣區 2026/11/28～2027/5/16；田代區 2026/12/19～2027/5/5
+  operatingPeriod: 神樂／三俣 2026/12/2 開放、12/7 暫停、12/23 恢復～2027/5/16（預計）；田代 12/26 起營業計畫～2027/5/5
   hours: 8:00～16:30
   nightSkiingHours: 無夜滑
-  note: 神樂、三俣與田代三區的營運日期不同；當日開放纜車與雪道依積雪、天候及安全狀況調整。官方頁面標示 11 月下旬初滑至 5 月下旬春滑，實際各區日期以當季公告為準。
-  source: https://www.princehotels.co.jp/ski/kagura/winter/coursemap/
+  note: 12/30 神樂至田代連絡道開放；各區纜車時間依官方公告。
+  source: https://www.princehotels.co.jp/ski/kagura/informations/2026winter_reopen/
 trailMaps:
 - label: 神樂雪場圖
   language: 日本語
@@ -96,13 +96,48 @@ tickets:
         - 小學生以下免費
       note: 2026/12/18～2027/4/5 適用苗場、神樂、三俣、田代四區；Dragondola 預定於 2026/12/26～2027/3/22 運行期間可搭乘。
 snowWeather:
-  title: 神樂雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35473/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "神樂雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/kagura/weather
+  snowDepth: 80 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -5°C
+      high: -1°C
+      snowfallCm: 16
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -3°C
+      high: 6°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -6°C
+      high: 5°C
+      snowfallCm: 32
+    - date: 1/2(六)
+      weather: 雪
+      low: -6°C
+      high: -2°C
+      snowfallCm: 18
+    - date: 1/3(日)
+      weather: 雪
+      low: -6°C
+      high: -3°C
+      snowfallCm: 18
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 8
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -6°C
+      high: 1°C
+      snowfallCm: 4
+  note: "積雪採越後湯澤觀光協會 12/29 06:51 三俣區公布值。天氣為雪場山麓（620 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 30
   beginnerRatio: 37

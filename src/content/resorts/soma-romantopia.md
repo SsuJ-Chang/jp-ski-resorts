@@ -31,20 +31,55 @@ contact:
     googleMaps: https://maps.app.goo.gl/FQ49q2mn5omQVCaKA
   phone: 0172-84-2020
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/28～2026/03/08
-  hours: 平日 10:00-17:00；假日 9:00-17:00
-  nightSkiingHours: 17:00-21:00（週一、三、五、六）
-  note: 營業期間與時間為公開雪場資料；夜滑日與接駁安排請以官方最新公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/3/14（營業資訊，實際依雪況）
+  hours: 平日 10:00-17:00；週末、國定假日及寒假 9:00-17:00
+  nightSkiingHours: 週一、三、五、六 17:00-21:00
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/33113/
 snowWeather:
-  title: Soma Romantopia 雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33113/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "Soma Romantopia 雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/soma-romantopia/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -5°C
+      high: -2°C
+      snowfallCm: 3
+    - date: 12/31(四)
+      weather: 雨
+      low: -7°C
+      high: 3°C
+    - date: 1/1(五)
+      weather: 短暫降雪
+      low: -6°C
+      high: 3°C
+      snowfallCm: 13
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -6°C
+      high: -3°C
+      snowfallCm: 5
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -6°C
+      high: -3°C
+      snowfallCm: 5
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -5°C
+      high: -1°C
+      snowfallCm: 2
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -8°C
+      high: -1°C
+      snowfallCm: 1
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（83 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   beginnerRatio: 50

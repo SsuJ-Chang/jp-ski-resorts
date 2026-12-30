@@ -40,10 +40,10 @@ contact:
   phone: 0261-82-2236
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/12～2027/3/29（官方預定）
+  operatingPeriod: 2026/12/26 開放～2027/3/29（預計）
   hours: 日間 8:30-16:30；特定日夜滑 17:00-21:00
-  note: 官方預定 2026/12/12 開季至 2027/3/29；夜滑期間為 12/26-1/2、1/10，以及 1 月與 2 月的週六，營業內容可能依天候與運行狀況調整。
-  source: https://www.hgp.co.jp/cortina/ski/charge/
+  note: 原定 12/12，官方公告 12/26 開放。
+  source: https://www.hgp.co.jp/cortina/ski/gelande
 trailMaps:
 - label: 白馬Cortina雪場圖
   language: 日本語
@@ -96,13 +96,49 @@ tickets:
         - 長者（60 歲以上）：¥52,670
       note: 2027/1/31 前未使用可申請取消，退款為通常季票價格的 80%。
 snowWeather:
-  title: 白馬Cortina雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34846/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "白馬Cortina雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/hakuba-cortina/weather
+  snowDepth: 120 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -10°C
+      high: -1°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -7°C
+      high: 7°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 大雪
+      low: -9°C
+      high: 4°C
+      snowfallCm: 45
+    - date: 1/2(六)
+      weather: 雪
+      low: -9°C
+      high: -3°C
+      snowfallCm: 28
+    - date: 1/3(日)
+      weather: 雪
+      low: -6°C
+      high: -3°C
+      snowfallCm: 20
+    - date: 1/4(一)
+      weather: 小雪
+      low: -5°C
+      high: 2°C
+      snowfallCm: 15
+    - date: 1/5(二)
+      weather: 雪
+      low: -5°C
+      high: 0°C
+      snowfallCm: 15
+  note: "積雪採白馬區域官方 12/29 22:09 公布值。天氣為雪場山麓（872 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 50
   intermediateRatio: 33

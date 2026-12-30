@@ -29,10 +29,10 @@ contact:
     googleMaps: https://maps.app.goo.gl/2FenWqwjVMxj34mB6
   phone: 0857-56-0024
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/15
-  hours: 假日：9:00〜16:00（積雪時的週末假日營業）
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12 月下旬～2027/3/15（營業資訊，實際依雪況）
+  hours: 僅有積雪的週末及國定假日 9:00-16:00
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36913/
 trailMaps:
 - label: 安藏公園官方設施資訊
@@ -53,12 +53,44 @@ tickets:
         - 長者：¥500
 snowWeather:
   title: 安藏公園雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36913/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/azo-park/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -1°C
+      high: 6°C
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: 1°C
+      high: 9°C
+    - date: 1/1(五)
+      weather: 短暫降雪
+      low: -2°C
+      high: 6°C
+      snowfallCm: 10
+    - date: 1/2(六)
+      weather: 短暫小雨夾雪
+      low: -2°C
+      high: 3°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -4°C
+      high: 3°C
+      snowfallCm: 2
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -3°C
+      high: 7°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -4°C
+      high: 4°C
+  note: "目前積雪未取得可核對的雪場公告值，原有 Weathernews 連結亦無可用數值。天氣為雪場山麓（200 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 1
   courseInfoPage: https://azou-forest-park.com/facility#leisure

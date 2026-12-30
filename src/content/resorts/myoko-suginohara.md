@@ -37,10 +37,10 @@ contact:
   phone: 0255-86-6211
 season:
   label: 2026-2027
-  operatingPeriod: 預定 2026/12/26～2027/3/28
+  operatingPeriod: 2026/12/27～2027/3/28（備案營業資訊；實際以官網為準）
   hours: 8:30～16:00
-  note: 原定 12/19 開放因積雪不足延期至預定 12/26；實際營業請以官方公告為準。
-  source: https://www.princehotels.co.jp/ski/myoko/winter/coursemap/
+  note: 原定 12/19 開放因積雪不足延期至預定 12/26；實際營業請以官方公告為準。原營業計畫為 預定 2026/12/26～2027/3/28。Weathernews 與 SURF&SNOW 開放資訊列上述日期，實際開放仍以官網最新公告為準。
+  source: https://weathernews.jp/ski/spot/35423/
 trailMaps:
 - label: 杉之原雪道圖
   language: 日本語
@@ -81,13 +81,49 @@ tickets:
         - 2 點（高速纜車）：成人 ¥2,200 / 長者、國高中生 ¥2,000
         - 1 點（纜車）：成人 ¥1,100 / 長者、國高中生 ¥1,000
 snowWeather:
-  title: 杉之原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35423/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "杉之原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/myoko-suginohara/weather
+  snowDepth: 65 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -7°C
+      high: -2°C
+      snowfallCm: 9
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -4°C
+      high: 6°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 大雪
+      low: -9°C
+      high: 3°C
+      snowfallCm: 37
+    - date: 1/2(六)
+      weather: 小雪
+      low: -9°C
+      high: -3°C
+      snowfallCm: 17
+    - date: 1/3(日)
+      weather: 雪
+      low: -7°C
+      high: -4°C
+      snowfallCm: 19
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -8°C
+      high: 1°C
+      snowfallCm: 3
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -8°C
+      high: 0°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0132we.htm）。天氣為雪場山麓（731 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 16
   beginnerRatio: 40

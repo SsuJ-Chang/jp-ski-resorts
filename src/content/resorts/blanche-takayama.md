@@ -34,10 +34,10 @@ contact:
   phone: 0268-69-2232
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/12 開幕，兩度延期至 12/26 預定～2027/3/28
+  operatingPeriod: 2026/12/26～2027/3/28（備案營業資訊；實際以官網為準）
   hours: 平日 8:30〜16:00；週末及國定假日 8:00〜16:30
-  note: 各纜車的最終運轉時間不同，且營業日期與時間會依積雪、天候調整；出發前請以官方公告確認。
-  source: https://blanche-ski.com/winter/today/
+  note: 各纜車的最終運轉時間不同，且營業日期與時間會依積雪、天候調整；出發前請以官方公告確認。原營業計畫為 原訂 2026/12/12 開幕，兩度延期至 12/26 預定～2027/3/28。Weathernews 與 SURF&SNOW 開放資訊列上述日期，實際開放仍以官網最新公告為準。
+  source: https://weathernews.jp/ski/spot/34844/
 trailMaps:
 - label: Blanche 高山雪場圖
   language: 日本語
@@ -92,13 +92,48 @@ tickets:
         - Gold：¥50,000
         - 小學生：¥40,000
 snowWeather:
-  title: Blanche 高山雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34844/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "Blanche 高山雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/blanche-takayama/weather
+  snowDepth: 60 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -13°C
+      high: 0°C
+    - date: 12/31(四)
+      weather: 短暫小雪
+      low: -7°C
+      high: 3°C
+      snowfallCm: 3
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -10°C
+      high: 2°C
+      snowfallCm: 4
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -9°C
+      high: -4°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -8°C
+      high: -3°C
+      snowfallCm: 1
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -7°C
+      high: -2°C
+      snowfallCm: 1
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -7°C
+      high: -1°C
+      snowfallCm: 1
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0077we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 9
   beginnerRatio: 20

@@ -39,9 +39,9 @@ contact:
   phone: 0269-34-2225
 season:
   label: 2026-2027
-  operatingPeriod: 原預定 2026/12/12～2027/5/5；開放延期，日期未定
-  hours: 平日 8:30-16:00；週末與國定假日 8:00-16:00
-  note: 原定 12/12 開放因降雪與安全狀況延期，開放日待公告。
+  operatingPeriod: 2026/12/28～2027/5/5（官方公告）
+  hours: 8:30-15:45
+  note: 原定 12/12 開場延期，官網更新為 12/28～5/5；實際依雪況。
   source: https://okushigakogenresort.com/winter/ski/
 trailMaps:
 - label: 奧志賀高原雪場圖
@@ -157,13 +157,42 @@ tickets:
         - 一般（2026/12/1～2027/1/31）：小學生 ¥45,000
       note: 可使用燒額山、奧志賀與斑尾高原三個雪場的全山纜車；成人為 19～59 歲，中高校生為 13～18 歲，長者為 60 歲以上。中高校生與長者兌換季票時需出示年齡或學生證明。官方頁面另註早割優惠至 11/3。
 snowWeather:
-  title: 奧志賀高原雪況天氣
-  provider: Official
-  url: https://www.shigakogen.gr.jp/english/lift_information/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 官方即時狀態頁提供各區天氣、積雪、纜車與雪道開放狀態；此資料不作為即時同步。
+  title: "奧志賀高原雪況天氣"
+  provider: Weathernews
+  url: https://weathernews.jp/onebox/36.766300/138.514571/
+  snowDepth: 20 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 雪轉陰
+      low: -12°C
+      high: -8°C
+    - date: 12/31(四)
+      weather: 晴時有雪
+      low: -10°C
+      high: -3°C
+    - date: 1/1(五)
+      weather: 大雪時陰
+      low: -14°C
+      high: -7°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -16°C
+      high: -8°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -14°C
+      high: -9°C
+    - date: 1/4(一)
+      weather: 陰短暫雪或雨
+      low: -16°C
+      high: -6°C
+    - date: 1/5(二)
+      weather: 陰時有雪
+      low: -14°C
+      high: -7°C
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0160we.htm）。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 20
   intermediateRatio: 60

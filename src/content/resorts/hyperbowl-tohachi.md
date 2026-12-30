@@ -37,19 +37,53 @@ contact:
     googleMaps: https://www.google.com/maps/search/?api=1&query=35.386003,134.566542
   phone: 079-667-8201
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/08
-  hours: 平日：8:30〜16:40 / 假日：8:30〜16:40 / 夜滑：無
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  label: 2026-2027
+  operatingPeriod: 2026/12/28～2027/3/22（營業資訊，實際依雪況）
+  hours: 8:30-16:40
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36307/
+  nightSkiingHours: 無
 snowWeather:
   title: Hyper Bowl 東鉢 積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36307/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/hyper-bowl-tohachi/weather
+  snowDepth: 45 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 陰
+      low: -2°C
+      high: 3°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -3°C
+      high: 6°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -6°C
+      high: 3°C
+      snowfallCm: 24
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -6°C
+      high: 0°C
+      snowfallCm: 6
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -5°C
+      high: 1°C
+      snowfallCm: 4
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -6°C
+      high: 4°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -8°C
+      high: 2°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36307/，未標示測量時點）。天氣為雪場山麓（550 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 tickets:
   season: 2025-2026
   currency: JPY

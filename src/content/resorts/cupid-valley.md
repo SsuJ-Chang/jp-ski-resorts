@@ -38,8 +38,8 @@ season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/19～2027/3/28；開放延期，日期未定
   hours: 日間 8:30-16:00
-  nightSkiingHours: 16:00-20:00（2026/1/2-2/22 的週六與國定假日前一天）
-  note: 原定 12/19 開放因積雪不足延期；實際開放日期與營業期間請以官方公告為準。
+  nightSkiingHours: 本季夜滑日期待官方公告（前一雪季時段不沿用）
+  note: 原定 12/19 開放因積雪不足延期；實際開放日期與營業期間請以官方公告為準。Weathernews 另列 2026/12/28～2027/3/28；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.yukidaruma-kogen.com/winter/course.html#business-information
 tickets:
   season: 2026-2027
@@ -80,13 +80,49 @@ tickets:
         - 續滑夜滑券：¥500
       note: 續滑夜滑券限當日已購買 1 日券、午後券或 5 小時券者。
 snowWeather:
-  title: Cupid Valley雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35456/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "Cupid Valley雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/cupid-valley/weather
+  snowDepth: 60 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -6°C
+      high: 1°C
+      snowfallCm: 16
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -4°C
+      high: 8°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 強雨夾雪
+      low: -4°C
+      high: 5°C
+      snowfallCm: 14
+    - date: 1/2(六)
+      weather: 大雪
+      low: -4°C
+      high: -1°C
+      snowfallCm: 30
+    - date: 1/3(日)
+      weather: 雪
+      low: -8°C
+      high: -1°C
+      snowfallCm: 24
+    - date: 1/4(一)
+      weather: 短暫雨夾雪
+      low: -9°C
+      high: 4°C
+      snowfallCm: 10
+    - date: 1/5(二)
+      weather: 短暫小雨夾雪
+      low: -4°C
+      high: 2°C
+      snowfallCm: 8
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0150we.htm）。天氣為雪場山麓（430 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 12
   courseInfoPage: https://www.yukidaruma-kogen.com/winter/course.html#business-information

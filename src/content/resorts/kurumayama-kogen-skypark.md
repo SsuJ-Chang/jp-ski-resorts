@@ -38,7 +38,7 @@ season:
   label: 2026-2027
   operatingPeriod: 預定 2026/12/12～2027/3/31（雪季期間每日營運）
   hours: 每日 8:30-16:30
-  note: 營業日期與雪道開放狀況會受積雪、天候影響而調整，出發前請以官方公告確認。
+  note: 營業日期與雪道開放狀況會受積雪、天候影響而調整，出發前請以官方公告確認。Weathernews 營業資訊另列 2026/12/23～2027/3/31；日期差異尚未由官網核實，請依官方最新公告。
   source: https://winter.kurumayama-skypark.com/archives/category/info
 trailMaps:
 - label: 車山高原 SKYPARK 雪道圖
@@ -74,13 +74,48 @@ tickets:
         - 早鳥 ¥2,100
         - 預售 ¥2,250
 snowWeather:
-  title: 車山高原 SKYPARK雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34812/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "車山高原 SKYPARK雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/kurumayama-kogen/weather
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -14°C
+      high: -1°C
+    - date: 12/31(四)
+      weather: 短暫小雪
+      low: -8°C
+      high: 2°C
+      snowfallCm: 3
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -11°C
+      high: 1°C
+      snowfallCm: 3
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -10°C
+      high: -5°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -9°C
+      high: -4°C
+      snowfallCm: 1
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -8°C
+      high: -3°C
+      snowfallCm: 1
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -8°C
+      high: -2°C
+      snowfallCm: 1
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0066we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 6
   courseInfoPage: https://winter.kurumayama-skypark.com/gelende

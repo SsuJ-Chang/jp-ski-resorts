@@ -33,18 +33,48 @@ contact:
   phone: 0165-28-3140
 season:
   label: 2026-2027
-  operatingPeriod: 已於 2026/6/30 廢止，2026-2027 雪季不營業
-  hours: 平日：13:00〜21:00、3月1日から16:00〜21:00、週一定假日（國定假日除外） / 假日：9:00〜17:00（週六、週日、國定假日） / 夜滑：16:00〜21:00（週末及國定假日17:00止）、週一定假日（國定假日除外）
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://www.city.shibetsu.lg.jp/soshikikarasagasu/gasshukunosato_supotsusuishinka/shiminsupotsukakari/610.html
+  operatingPeriod: 2026/6/30 廢止；2026-2027 雪季不營業
+  hours: 不適用（停業）
+  note: 士別市公告本雪場已廢止，滑雪場設施整合至日向雪場。
+  source: https://www.city.shibetsu.lg.jp/kosodatesaito/sankasuru/supotsushisetsu/4496.html
+  nightSkiingHours: 不適用（停業）
 snowWeather:
-  title: 朝日 積雪與天氣
+  title: "朝日 積雪與天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31218/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  url: https://weathernews.jp/onebox/44.119992/142.598721/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 間歇性降雪
+      low: -13°C
+      high: -8°C
+    - date: 12/31(四)
+      weather: 陰轉雪
+      low: -15°C
+      high: -3°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -7°C
+      high: 0°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -12°C
+      high: -6°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -13°C
+      high: -7°C
+    - date: 1/4(一)
+      weather: 陰時有雪
+      low: -11°C
+      high: -6°C
+    - date: 1/5(二)
+      weather: 陰時有雪
+      low: -12°C
+      high: -7°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   beginnerRatio: 20

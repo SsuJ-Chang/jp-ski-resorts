@@ -34,11 +34,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/b3Db84m2yDDyPYxQ8
   phone: 0790-76-3555
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/14～2026/03/29
-  hours: 平日：8:30〜17:00 假日：8:00〜17:00 夜滑：17:30〜21:00or17:30〜22:30
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12/28～2027/3 月下旬（營業資訊，實際依雪況）
+  hours: 平日 8:30-17:00；假日 8:00-17:00
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
   source: https://weathernews.jp/ski/spot/36304/
+  nightSkiingHours: 17:30-21:00 或 17:30-22:30（依日期）
 trailMaps:
 - label: 千種高原官方雪道資訊
   language: 日本語
@@ -83,12 +84,44 @@ tickets:
         - 長者：¥5,500
 snowWeather:
   title: 千種高原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36304/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/chikusa-kogen/weather
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -4°C
+      high: 3°C
+    - date: 12/31(四)
+      weather: 雨
+      low: -4°C
+      high: 3°C
+      snowfallCm: 3
+    - date: 1/1(五)
+      weather: 雪
+      low: -6°C
+      high: 2°C
+      snowfallCm: 8
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -6°C
+      high: -1°C
+      snowfallCm: 1
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -9°C
+      high: -2°C
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -9°C
+      high: 0°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -8°C
+      high: 0°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36304/，未標示測量時點）。天氣為雪場山麓（900 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 8
   courseInfoPage: https://www.chikusakogen.com/gelande/#course

@@ -36,11 +36,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/5YwnV3AzvypPmG6MA
   phone: 0790-34-1900
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/27～2026/03/15
-  hours: 依票種及夜滑營業日而異，最早 8:00 開始，最晚營業至 21:00。
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
-  source: https://mineyama-kogen-resort.com/price/#navspwallet
+  label: 2026-2027
+  operatingPeriod: 2026/12/28～2027/3 月中旬（營業資訊，實際依雪況）
+  hours: 週一至週五 8:30-17:00；週六 8:00-17:00；週日 8:00-18:00
+  note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
+  source: https://weathernews.jp/ski/spot/36313/
+  nightSkiingHours: 17:00-20:00（依營業日）
 trailMaps:
   - label: 峰山高原 WHITE PEAK 官方雪道資訊
     language: 日文
@@ -124,12 +125,43 @@ tickets:
       note: 小學未入學兒童搭乘纜車僅需支付 IC 卡押金 ¥500，歸還卡片時退還。
 snowWeather:
   title: 峰山高原 WHITE PEAK 雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36313/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/mineyama-kogen-resort-white-peak/weather
+  snowDepth: 20 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -4°C
+      high: 4°C
+    - date: 12/31(四)
+      weather: 小雨夾雪
+      low: -2°C
+      high: 3°C
+      snowfallCm: 5
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -6°C
+      high: 2°C
+      snowfallCm: 5
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -6°C
+      high: 0°C
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -7°C
+      high: 0°C
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -7°C
+      high: 1°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -8°C
+      high: 0°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36313/，未標示測量時點）。天氣為雪場山麓（930 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 3
   courseInfoPage: https://mineyama-kogen-resort.com/course/

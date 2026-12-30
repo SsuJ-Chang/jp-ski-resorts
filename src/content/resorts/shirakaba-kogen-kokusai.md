@@ -35,10 +35,10 @@ contact:
   phone: 0267-55-6000
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/12 開幕，因積雪不足延期；2027/3/28 結束預定
-  hours: 待官方公告
-  note: 新開幕日期待官方公告。
-  source: https://whitebirch.co.jp/kokusai/
+  operatingPeriod: 2026/12/26 預定開放～2027/3/28（預計）
+  hours: 8:30-16:30
+  note: 官網曾公告 12/26 預定開場，主雪道目前顯示開放；越野與 Challenge 雪道約 9:00～15:00。
+  source: https://whitebirch.co.jp/winter-season/kokusai/
 tickets:
   season: 2026-2027
   currency: JPY
@@ -91,13 +91,47 @@ tickets:
         - Senior：¥79,500
       note: 自 2in1 開放日至當季營業結束可使用。
 snowWeather:
-  title: 白樺高原國際雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34877/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "白樺高原國際雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/shirakaba-kogen-kokusai/weather
+  snowDepth: 60 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -14°C
+      high: -1°C
+    - date: 12/31(四)
+      weather: 短暫小雪
+      low: -8°C
+      high: 2°C
+      snowfallCm: 2
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -16°C
+      high: 0°C
+      snowfallCm: 9
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -15°C
+      high: -6°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -11°C
+      high: -5°C
+      snowfallCm: 1
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -11°C
+      high: -3°C
+      snowfallCm: 1
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -14°C
+      high: -3°C
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0843we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 6
   courseInfoPage: https://whitebirch.co.jp/kokusai/

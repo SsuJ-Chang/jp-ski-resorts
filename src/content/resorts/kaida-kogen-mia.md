@@ -33,10 +33,11 @@ contact:
   phone: 0264-44-1111
 season:
   label: 2026-2027
-  operatingPeriod: 2026-2027 雪季整季停止營業
-  hours: 平日 8:30〜16:30；假日 8:30〜16:30
-  note: 官方已宣布本雪季不營業；未來恢復營業時間待公告。
-  source: https://weathernews.jp/ski/spot/34854/
+  operatingPeriod: 2026-2027 雪季暫停營業
+  hours: 不適用（停業）
+  note: 木曽御嶽觀光局公告本雪季休場，復業時間待官方公告。
+  source: https://www.kankou-kiso.com/activity/
+  nightSkiingHours: 不適用（停業）
 tickets:
   season: 2025-2026
   currency: JPY
@@ -58,13 +59,42 @@ tickets:
         - 兒童：¥600
         - 長者：¥1,500
 snowWeather:
-  title: 信州開田高原 MIA 雪況預報
+  title: "信州開田高原 MIA 雪況預報"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34854/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  url: https://weathernews.jp/onebox/35.930495/137.530073/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -12°C
+      high: -4°C
+    - date: 12/31(四)
+      weather: 晴轉大雪
+      low: -13°C
+      high: 0°C
+    - date: 1/1(五)
+      weather: 間歇性降雪
+      low: -12°C
+      high: -2°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -15°C
+      high: -5°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -11°C
+      high: -5°C
+    - date: 1/4(一)
+      weather: 陰時有雪
+      low: -11°C
+      high: -3°C
+    - date: 1/5(二)
+      weather: 陰有雪
+      low: -10°C
+      high: -4°C
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 6
   beginnerRatio: 40

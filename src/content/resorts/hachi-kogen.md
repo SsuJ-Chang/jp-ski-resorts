@@ -102,12 +102,45 @@ tickets:
       note: 於 HACHI 與 HACHI 北兩事務所販售。
 snowWeather:
   title: HACHI 高原積雪天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36310/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/hachi-kogen/weather
+  snowDepth: 60 cm
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -3°C
+      high: 1°C
+      snowfallCm: 3
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -4°C
+      high: 5°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -5°C
+      high: 3°C
+      snowfallCm: 23
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -5°C
+      high: -1°C
+      snowfallCm: 6
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -5°C
+      high: -1°C
+      snowfallCm: 4
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -3°C
+      high: 3°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -8°C
+      high: 1°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36310/，未標示測量時點）。天氣為雪場山麓（732 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 12
   beginnerRatio: 67

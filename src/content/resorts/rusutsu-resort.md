@@ -45,7 +45,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/11/28～2027/3/31
   hours: 平日：9:00〜20:00 ※季票始めと3/31は17:00止 假日：9:00〜20:00 ※季票始めと3/31は17:00止 夜滑：16:00〜20:00
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
+  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。Weathernews 營業資訊另列 2026/12/1～2027/3/31；日期差異尚未由官網核實，請依官方最新公告。
   source: https://rusutsu.com/winter-lift-tickets/
   nightSkiingHours: 16:00〜20:00
 tickets:
@@ -93,41 +93,48 @@ tickets:
         - 長者／青少年：¥700
         - 兒童：¥500
 snowWeather:
-  title: 留壽都渡假村雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31601/
-  snowDepth: 35 cm
-  updatedAt: 2026/12/12 12:09:29
+  title: "留壽都渡假村雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/rusutsu/weather
+  snowDepth: 50 cm
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/12(六)
-      weather: 陰
-      low: -7°C
-      high: -2°C
-    - date: 12/13(日)
-      weather: 陰
-      low: -7°C
-      high: -4°C
-    - date: 12/14(一)
-      weather: 陰
-      low: -8°C
-      high: -5°C
-    - date: 12/15(二)
-      weather: 陰時多雲
-      low: -10°C
-      high: -1°C
-    - date: 12/16(三)
-      weather: 陰時多雲
-      low: -7°C
-      high: 2°C
-    - date: 12/17(四)
-      weather: 陰
-      low: -6°C
-      high: 4°C
-    - date: 12/18(五)
-      weather: 陰短暫雪
-      low: -5°C
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -14°C
+      high: -8°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 小雪
+      low: -15°C
       high: 1°C
-  note: 查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
+      snowfallCm: 6
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -11°C
+      high: 1°C
+      snowfallCm: 7
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -11°C
+      high: -8°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 小雪
+      low: -10°C
+      high: -7°C
+      snowfallCm: 3
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -10°C
+      high: -7°C
+      snowfallCm: 1
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -13°C
+      high: -8°C
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0331we.htm）。天氣為雪場山麓（400 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 37
   beginnerRatio: 27

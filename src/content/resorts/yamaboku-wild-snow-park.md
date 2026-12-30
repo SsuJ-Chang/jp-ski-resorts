@@ -35,10 +35,11 @@ contact:
   phone: 026-274-5959
 season:
   label: 2026-2027
-  operatingPeriod: 2026 年 12 月下旬～2027 年 3 月底預定
-  hours: 平日 9:00〜16:00；假日 8:30〜16:30；夜間 無
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  operatingPeriod: 2026/12/27～2027/3 月底（預計）
+  hours: 平日 9:00-16:00；週末及國定假日 8:30-16:00
+  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。第 2 雙人纜車平日停駛。
   source: https://yamaboku.co.jp/price/
+  nightSkiingHours: 無
 tickets:
   season: 2026-2027
   currency: JPY
@@ -87,13 +88,49 @@ tickets:
       priceLines:
         - 平日：¥1,500 / 土日祝：¥3,000，另需 1 日券或半日券
 snowWeather:
-  title: YAMABOKU Wild Snow Park雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34885/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "YAMABOKU Wild Snow Park雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/yamaboku-wild-snow-park/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -15°C
+      high: -6°C
+      snowfallCm: 4
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -11°C
+      high: 1°C
+      snowfallCm: 2
+    - date: 1/1(五)
+      weather: 大雪
+      low: -11°C
+      high: 1°C
+      snowfallCm: 21
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -12°C
+      high: -5°C
+      snowfallCm: 5
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -13°C
+      high: -7°C
+      snowfallCm: 5
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -10°C
+      high: -2°C
+      snowfallCm: 2
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -11°C
+      high: -2°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0949we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 19
   beginnerRatio: 25

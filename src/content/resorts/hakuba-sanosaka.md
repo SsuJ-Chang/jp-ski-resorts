@@ -39,11 +39,11 @@ contact:
   phone: 0261-75-2452
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/18～2027/3/22
+  operatingPeriod: 2026/12/23 部分開放～2027/3/22（預計）
   hours: 日間纜車營業時段待官方公布
   nightSkiingHours: 2026/12/29-2027/2/28，17:30-21:30；週五、週六至 22:30
-  note: 官方目前公布 2026-27 冬季預定營業期間；夜滑自 2026/12/29 起於 Carving Slope 開放，使用第 6 Pair Lift，實際營業可能受積雪、天候與整備影響。
-  source: https://sanosaka.jp/lift/
+  note: 初期第 2 四人纜車 9:00-15:30，並非全年常規；各纜車依最新公告。
+  source: https://sanosaka.jp/12%E6%9C%8823%E6%97%A5%EF%BC%88%E6%B0%B4%EF%BC%89%E3%81%8B%E3%82%89%E3%81%AE%E9%99%90%E5%AE%9A%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E5%96%B6%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/
 trailMaps:
 - label: 白馬佐野坂雪場圖
   language: 日本語
@@ -140,13 +140,48 @@ tickets:
         - 小學生：¥8,000
       note: 夜滑期間使用；雪場開放後開始販售。
 snowWeather:
-  title: 白馬佐野坂雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34850/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "白馬佐野坂雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/hakuba-sanosaka/weather
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -8°C
+      high: 1°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -6°C
+      high: 7°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -10°C
+      high: 4°C
+      snowfallCm: 35
+    - date: 1/2(六)
+      weather: 雪
+      low: -11°C
+      high: -4°C
+      snowfallCm: 29
+    - date: 1/3(日)
+      weather: 小雪
+      low: -5°C
+      high: -1°C
+      snowfallCm: 12
+    - date: 1/4(一)
+      weather: 雪
+      low: -3°C
+      high: 3°C
+      snowfallCm: 14
+    - date: 1/5(二)
+      weather: 雪
+      low: -7°C
+      high: -1°C
+      snowfallCm: 18
+  note: "積雪採白馬區域官方 12/29 22:08 公布值。天氣為雪場山麓（740 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 10
   beginnerRatio: 40

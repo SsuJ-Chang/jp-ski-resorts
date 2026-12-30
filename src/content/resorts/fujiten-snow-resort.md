@@ -34,11 +34,11 @@ contact:
     googleMaps: https://maps.app.goo.gl/wVkeEZ63U9B6nBCb6
   phone: 0555-85-2000
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/13～2026/4/1
-  hours: 平日 8:30-17:00；假日 8:30-17:00
-  nightSkiingHours: 16:00-21:30（特定日期）
-  note: 營業期間與夜間滑雪日期會受天候影響；平日、週末假日與特定日的營業時間不同，請以官方公告為準。
+  label: 2026-2027
+  operatingPeriod: 2026/12 中旬～2027/4 上旬（官方計畫）；備案資料列 12/24～4/4
+  hours: 營業 8:30-17:00；纜車 9:00-16:30
+  nightSkiingHours: 16:00-21:30（12/26～3/7 指定日期）
+  note: 夜滑為週末及國定假日、12/26～30、1/2～3；12/31、1/1 除外。
   source: https://www.fujiten.net/charges/#link04
 trailMaps:
 - label: 富士天雪場圖
@@ -89,13 +89,44 @@ tickets:
       priceLines:
         - 大人 ¥6,500 / Junior ¥5,500 / Senior ¥6,000（13:00-21:00）
 snowWeather:
-  title: Fujiten Snow Resort雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34901/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "Fujiten Snow Resort雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/fujiten/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -8°C
+      high: 0°C
+    - date: 12/31(四)
+      weather: 短暫小雨夾雪
+      low: -4°C
+      high: 3°C
+      snowfallCm: 3
+    - date: 1/1(五)
+      weather: 大致晴朗
+      low: -13°C
+      high: 6°C
+      snowfallCm: 1
+    - date: 1/2(六)
+      weather: 晴時多雲
+      low: -13°C
+      high: 0°C
+    - date: 1/3(日)
+      weather: 晴
+      low: -11°C
+      high: -1°C
+    - date: 1/4(一)
+      weather: 大致晴朗
+      low: -10°C
+      high: 1°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -10°C
+      high: 2°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/34901/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 7
   beginnerRatio: 40

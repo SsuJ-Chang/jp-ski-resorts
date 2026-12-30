@@ -45,11 +45,11 @@ contact:
   phone: 050-1809-2606
 season:
   label: 2026-2027
-  operatingPeriod: 2026/12/1～2027/5/7
+  operatingPeriod: 2026/12/1～2027/5/5（官方雪季預定）
   hours: 8:00-17:00
   nightSkiingHours: 無夜滑
-  note: 官方雪道頁標示滑走可能日至 2027/5/7，實際開放雪道、纜車與春季營業會依積雪、天候及設備狀況調整；2026-2027 雪季取消夜滑。
-  source: https://www.tsugaike.gr.jp/snow/price
+  note: 12/30～1/3 部分纜車提早至 7:45；各纜車實際營運依官網。
+  source: https://www.tsugaike.gr.jp/blog/0017611/
 trailMaps:
 - label: 栂池高原雪場圖
   language: 日本語
@@ -154,41 +154,49 @@ tickets:
         - 小學生：¥6,300
       note: 需連續 2 日使用，需出示身心障礙手冊等證明；不提供 WEB 票。
 snowWeather:
-  title: 栂池高原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34808/
-  snowDepth: 78 cm
-  updatedAt: 2026/12/12 12:09:29
+  title: "栂池高原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/tsugaike/weather
+  snowDepth: 120 cm
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/12(六)
-      weather: 陰短暫雪
-      low: 1°C
-      high: 9°C
-    - date: 12/13(日)
-      weather: 陰轉短暫雪
-      low: -3°C
-      high: 4°C
-    - date: 12/14(一)
-      weather: 雪
-      low: 1°C
-      high: 3°C
-    - date: 12/15(二)
-      weather: 陰
-      low: -3°C
-      high: 3°C
-    - date: 12/16(三)
-      weather: 陰時多雲
-      low: -3°C
-      high: 4°C
-    - date: 12/17(四)
-      weather: 陰短暫雪
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -7°C
+      high: 2°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 短暫小雨
       low: -4°C
       high: 6°C
-    - date: 12/18(五)
-      weather: 陰
-      low: 1°C
-      high: 8°C
-  note: 積雪採 Hakuba Valley 12/12 公布值。查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 大雪
+      low: -7°C
+      high: 4°C
+      snowfallCm: 29
+    - date: 1/2(六)
+      weather: 雪
+      low: -7°C
+      high: -1°C
+      snowfallCm: 27
+    - date: 1/3(日)
+      weather: 小雪
+      low: -6°C
+      high: -2°C
+      snowfallCm: 12
+    - date: 1/4(一)
+      weather: 雪
+      low: -5°C
+      high: 1°C
+      snowfallCm: 17
+    - date: 1/5(二)
+      weather: 雪
+      low: -5°C
+      high: 1°C
+      snowfallCm: 18
+  note: "積雪採白馬區域官方 12/29 22:08 栂之森公布值。天氣為雪場山麓（800 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 10
   beginnerRatio: 50

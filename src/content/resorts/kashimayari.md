@@ -41,9 +41,9 @@ contact:
   phone: 0261-23-1231
 season:
   label: 2026-2027
-  operatingPeriod: 2026-12-12～2027-03-22
-  hours: 08:30-16:00
-  note: 平日與週末假日的纜車運行時間均為 08:30-16:00；實際開放雪道與纜車仍依當日公告為準。
+  operatingPeriod: 2026/12/12～2027/3/22（官方計畫）
+  hours: 8:30-16:00
+  note: 平日與週末假日的纜車運行時間均為 08:30-16:00；實際開放雪道與纜車仍依當日公告為準。實際依雪況及官方公告；設施與雪遊樂區另有營業時間。
   source: https://www.kashimayari.net/snow/tickets/
 trailMaps:
 - label: 鹿島槍雪場圖
@@ -86,13 +86,49 @@ tickets:
         - 兒童：¥2,200
       note: 購票時須出示身心障礙手冊或療育手冊。
 snowWeather:
-  title: 鹿島槍雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34851/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "鹿島槍雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/hakuba-kashimayari/weather
+  snowDepth: 50 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -8°C
+      high: 1°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -6°C
+      high: 6°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 大雪
+      low: -11°C
+      high: 3°C
+      snowfallCm: 36
+    - date: 1/2(六)
+      weather: 雪
+      low: -12°C
+      high: -4°C
+      snowfallCm: 29
+    - date: 1/3(日)
+      weather: 小雪
+      low: -5°C
+      high: -2°C
+      snowfallCm: 12
+    - date: 1/4(一)
+      weather: 雪
+      low: -4°C
+      high: 2°C
+      snowfallCm: 18
+    - date: 1/5(二)
+      weather: 雪
+      low: -8°C
+      high: -1°C
+      snowfallCm: 18
+  note: "積雪採白馬區域官方 12/29 07:25 公布值。天氣為雪場山麓（830 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 33
   intermediateRatio: 50

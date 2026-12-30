@@ -84,13 +84,46 @@ tickets:
         - 兒童：¥35,000
       note: 特早割期間可各年齡區分折 ¥10,000，早割期間可各年齡區分折 ¥5,000；詳情請以官方申請書與公告為準。
 snowWeather:
-  title: 八千穗高原雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34843/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "八千穗高原雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/yachiho-kogen/weather
+  snowDepth: 50 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴
+      low: -14°C
+      high: -2°C
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -9°C
+      high: 2°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 短暫小雪
+      low: -17°C
+      high: 0°C
+      snowfallCm: 8
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -17°C
+      high: -6°C
+      snowfallCm: 2
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -14°C
+      high: -4°C
+      snowfallCm: 1
+    - date: 1/4(一)
+      weather: 陰
+      low: -14°C
+      high: -2°C
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -16°C
+      high: -3°C
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0840we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 8
   beginnerRatio: 40

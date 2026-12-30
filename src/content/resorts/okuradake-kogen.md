@@ -35,9 +35,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/20 開幕，因積雪不足延期；2027/3/21 結束預定
-  hours: 營業開始日至 2 月底為週二至週六 8:30-21:00、週日 8:30-17:00；3 月起若有積雪則 16:00-21:00
+  hours: 開場日至 2 月底：週二至週六 8:30-21:00、週日 8:30-17:00（週一為國定假日時至 21:00）；3 月起有積雪時 17:00-21:00
   nightSkiingHours: 週二至週六夜間營業至 21:00，實際依官方營業日曆與雪況調整
-  note: 週一休業；若週一為假日，隔週二休業。實際開放日請以官方營業日曆為準。
+  note: 週一休業；國定假日為週一時順延至週二。實際開場依公告。
   source: https://komatsu-ccf.com/sports/ookuradake_kogen_ski_resort/guide/
 tickets:
   season: 官方公布票價（雪季未標示）
@@ -64,13 +64,48 @@ trailMaps:
   url: https://komatsu-ccf.com/sports/ookuradake_kogen_ski_resort/guide/
   sourceLabel: 小松市まちづくり市民財団
 snowWeather:
-  title: 大倉岳高原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35605/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況顯示沿用建站期間的靜態佔位資料；出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "大倉岳高原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/okuradake-kogen/weather
+  snowDepth: 60 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -4°C
+      high: 5°C
+      snowfallCm: 4
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -4°C
+      high: 10°C
+    - date: 1/1(五)
+      weather: 雨夾雪
+      low: -3°C
+      high: 5°C
+      snowfallCm: 6
+    - date: 1/2(六)
+      weather: 雨夾雪
+      low: -2°C
+      high: 2°C
+      snowfallCm: 17
+    - date: 1/3(日)
+      weather: 雪
+      low: -2°C
+      high: 2°C
+      snowfallCm: 14
+    - date: 1/4(一)
+      weather: 雨
+      low: 0°C
+      high: 4°C
+      snowfallCm: 10
+    - date: 1/5(二)
+      weather: 雨夾雪
+      low: -1°C
+      high: 3°C
+      snowfallCm: 18
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/35605/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場山麓（275 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 50
   intermediateRatio: 25

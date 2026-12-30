@@ -48,13 +48,48 @@ tickets:
         - 成人：平日 ¥2,000、週末假日及年末年始 ¥2,500
         - 兒童、長者：平日 ¥1,500、週末假日及年末年始 ¥2,000
 snowWeather:
-  title: 今庄 365雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35704/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "今庄 365雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/imajo-365/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -1°C
+      high: 5°C
+      snowfallCm: 1
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -1°C
+      high: 8°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -1°C
+      high: 6°C
+      snowfallCm: 13
+    - date: 1/2(六)
+      weather: 雪
+      low: -1°C
+      high: 2°C
+      snowfallCm: 22
+    - date: 1/3(日)
+      weather: 雪
+      low: -1°C
+      high: 1°C
+      snowfallCm: 29
+    - date: 1/4(一)
+      weather: 短暫小雨
+      low: -2°C
+      high: 5°C
+      snowfallCm: 2
+    - date: 1/5(二)
+      weather: 短暫降雪
+      low: -4°C
+      high: 3°C
+      snowfallCm: 4
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 8
   beginnerRatio: 30

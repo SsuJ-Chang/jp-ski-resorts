@@ -60,13 +60,42 @@ tickets:
         - 長者／高中生：¥3,300
       note: 2027/3/20 起。
 snowWeather:
-  title: Awasuno雪況天氣
+  title: "Awasuno雪況天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35509/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  url: https://weathernews.jp/onebox/36.576151/137.440570/
+  snowDepth: 80 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時有雪
+      low: -3°C
+      high: 2°C
+    - date: 12/31(四)
+      weather: 晴轉雨
+      low: -3°C
+      high: 6°C
+    - date: 1/1(五)
+      weather: 雨轉大雪
+      low: -4°C
+      high: 2°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -5°C
+      high: 0°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -3°C
+      high: 0°C
+    - date: 1/4(一)
+      weather: 陰時有雪或雨
+      low: -2°C
+      high: 2°C
+    - date: 1/5(二)
+      weather: 陰時有雪
+      low: -2°C
+      high: 1°C
+  note: "積雪採 Weathernews 12/30 查詢時雪場公布值（https://weathernews.jp/ski/spot/35509/）。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 6
   beginnerRatio: 35

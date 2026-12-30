@@ -39,7 +39,7 @@ season:
   operatingPeriod: 2026/12/11～2027/4/11（預定）
   hours: 預營業、春季與紀念週 8:00-16:00；主要雪季平日 8:00-16:00、週末及國定假日 7:00-16:00；正月 7:00-16:00
   nightSkiingHours: 2026/12/18-2027/3/27 的週五、週六與假日前 18:00-翌 2:00；12/30-1/2 連續夜滑
-  note: 40 週年紀念週為 2027/1/12-1/15 與 3/23-3/26，營業時間 8:00-16:00。夜滑僅開放部分纜車與閘門。
+  note: 40 週年紀念週為 2027/1/12-1/15 與 3/23-3/26，營業時間 8:00-16:00。夜滑僅開放部分纜車與閘門。Japan-Ski 營業資訊另列 2026/12/27～2027/4/11；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.kandatsu.com/price/
 trailMaps:
 - label: 神立滑雪場圖
@@ -84,13 +84,48 @@ tickets:
         - 兒童：¥3,000
   note: 價格為雪季中櫃檯價；兒童為小學生，學齡前幼兒纜車票免費。
 snowWeather:
-  title: 神立高原雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35425/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "神立高原雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/kandatsu/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 雪
+      low: -5°C
+      high: 0°C
+      snowfallCm: 20
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -3°C
+      high: 7°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -5°C
+      high: 6°C
+      snowfallCm: 22
+    - date: 1/2(六)
+      weather: 雪
+      low: -5°C
+      high: -1°C
+      snowfallCm: 16
+    - date: 1/3(日)
+      weather: 小雪
+      low: -5°C
+      high: -1°C
+      snowfallCm: 13
+    - date: 1/4(一)
+      weather: 小雪
+      low: -3°C
+      high: 6°C
+      snowfallCm: 7
+    - date: 1/5(二)
+      weather: 小雪
+      low: -4°C
+      high: 3°C
+      snowfallCm: 6
+  note: "積雪採越後湯澤觀光協會 12/29 08:27 公布值。天氣為雪場山麓（460 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 16
   beginnerRatio: 30

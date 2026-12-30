@@ -41,8 +41,9 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/18 開幕，因積雪不足延期；2027/4/4 結束預定
   hours: 日間纜車 8:30-16:30；夜滑 16:30-20:00（指定日期）
-  note: 新開幕日待公告；觀光纜車運行不代表滑雪區已開放。夜滑安排於 2026/12/29～2027/3/22 的指定日期，請以實際公告為準。
+  note: 觀光纜車運行不代表滑雪區已開放。夜滑日期依最新官網公告；Weathernews 列 12/22 開場。
   source: https://www.932-onsen.com/winter/ryokin/
+  nightSkiingHours: 16:30-20:00（12/29～3/21 每週六、12/29～1/3、1/10、3/21）
 trailMaps:
 - label: 草津溫泉 官方雪道資訊
   language: 日本語
@@ -104,13 +105,49 @@ tickets:
         - 兒童：¥16,000～¥20,000
       note: 季票價格為先前資料，2026-2027 售價請以官方公告為準。
 snowWeather:
-  title: 草津溫泉雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34206/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "草津溫泉雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/kusatsu-onsen/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -12°C
+      high: -4°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -10°C
+      high: 1°C
+      snowfallCm: 2
+    - date: 1/1(五)
+      weather: 雪
+      low: -11°C
+      high: 2°C
+      snowfallCm: 11
+    - date: 1/2(六)
+      weather: 小雪
+      low: -13°C
+      high: -6°C
+      snowfallCm: 5
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -12°C
+      high: -6°C
+      snowfallCm: 2
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -9°C
+      high: -1°C
+      snowfallCm: 3
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -11°C
+      high: -3°C
+      snowfallCm: 3
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0038we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 10
   beginnerRatio: 50

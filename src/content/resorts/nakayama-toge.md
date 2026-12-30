@@ -33,11 +33,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/yVU8fe3FF6afzaf76
   phone: 0136-33-3373
 season:
-  label: 2025-2026
-  operatingPeriod: 2026/4/1～2026/5/6
-  hours: 平日：9:00〜16:00 假日：9:00〜16:00 夜滑：無
-  note: 營業期間、營業時間與票價為 2025-2026 雪季公開資料；實際營運會受積雪、天候與官方公告影響。
-  source: https://weathernews.jp/ski/spot/31606/
+  label: 2026-2027
+  operatingPeriod: 春滑 2027/4/1～5/9；Fun Park 4/3～5/9（預定）
+  hours: 春滑 9:00-16:00；Fun Park 10:00-15:30
+  note: 實際依積雪與天候調整。
+  source: https://nakayama-ski.com/
+  nightSkiingHours: 無
 tickets:
   season: 2025-2026
   currency: JPY
@@ -60,13 +61,48 @@ tickets:
         - 兒童：¥4,200
         - 長者：¥4,200
 snowWeather:
-  title: 中山峠雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31606/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "中山峠雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/nakayama-pass/weather
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -20°C
+      high: -12°C
+    - date: 12/31(四)
+      weather: 小雪
+      low: -20°C
+      high: -3°C
+      snowfallCm: 8
+    - date: 1/1(五)
+      weather: 小雪
+      low: -16°C
+      high: -3°C
+      snowfallCm: 12
+    - date: 1/2(六)
+      weather: 小雪
+      low: -16°C
+      high: -12°C
+      snowfallCm: 9
+    - date: 1/3(日)
+      weather: 小雪
+      low: -14°C
+      high: -12°C
+      snowfallCm: 5
+    - date: 1/4(一)
+      weather: 小雪
+      low: -14°C
+      high: -11°C
+      snowfallCm: 3
+    - date: 1/5(二)
+      weather: 小雪
+      low: -19°C
+      high: -12°C
+      snowfallCm: 2
+  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   beginnerRatio: 0

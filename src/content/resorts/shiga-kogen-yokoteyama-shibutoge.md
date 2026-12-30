@@ -144,41 +144,42 @@ tickets:
         - 中高校生：1日6,300日圓 / 2日12,100日圓 / 3日17,900日圓
         - 兒童：1日4,000日圓 / 2日7,500日圓 / 3日11,000日圓
 snowWeather:
-  title: 橫手山・澀峠雪況天氣
+  title: "橫手山・澀峠雪況天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/34804/
-  snowDepth: 20 cm
-  updatedAt: 2026/12/12 12:09:29
+  url: https://weathernews.jp/onebox/36.677401/138.510429/
+  snowDepth: 25 cm
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/12(六)
-      weather: 晴偶有雪
-      low: -5°C
-      high: 3°C
-    - date: 12/13(日)
-      weather: 陰
-      low: -6°C
-      high: 1°C
-    - date: 12/14(一)
-      weather: 雪轉陰
-      low: -5°C
-      high: 0°C
-    - date: 12/15(二)
-      weather: 陰時多雲
-      low: -9°C
-      high: -2°C
-    - date: 12/16(三)
-      weather: 陰時多雲
-      low: -9°C
+    - date: 12/30(三)
+      weather: 大雪轉陰
+      low: -11°C
+      high: -7°C
+    - date: 12/31(四)
+      weather: 晴轉雪
+      low: -11°C
       high: -1°C
-    - date: 12/17(四)
-      weather: 陰短暫雪
-      low: -9°C
-      high: 1°C
-    - date: 12/18(五)
-      weather: 陰時多雲
-      low: -5°C
-      high: 1°C
-  note: 積雪採志賀高原官方 12/12 公布值。查詢時部分雪道開放。天氣為雪場山麓預報，資料為查詢時的快照。
+    - date: 1/1(五)
+      weather: 大雪時陰
+      low: -17°C
+      high: -7°C
+    - date: 1/2(六)
+      weather: 陰
+      low: -20°C
+      high: -7°C
+    - date: 1/3(日)
+      weather: 陰有雪
+      low: -16°C
+      high: -8°C
+    - date: 1/4(一)
+      weather: 陰
+      low: -16°C
+      high: -3°C
+    - date: 1/5(二)
+      weather: 陰
+      low: -15°C
+      high: -6°C
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r1022we.htm）。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   beginnerRatio: 50
   intermediateRatio: 35

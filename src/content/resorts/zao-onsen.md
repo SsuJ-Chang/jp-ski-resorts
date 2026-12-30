@@ -129,41 +129,48 @@ tickets:
         - 國中以下兒童：¥1,000
       note: 官方指定日期限定，夜滑也可使用。
 snowWeather:
-  title: 藏王溫泉雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33501/
-  snowDepth: 10 cm
-  updatedAt: 2026/12/12 12:09:29
+  title: "藏王溫泉雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/zao-onsen/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
   forecast:
-    - date: 12/12(六)
-      weather: 大雪偶轉陰
-      low: -2°C
-      high: 3°C
-    - date: 12/13(日)
-      weather: 陰
-      low: -3°C
-      high: 3°C
-    - date: 12/14(一)
-      weather: 雪轉陰
-      low: -3°C
-      high: 0°C
-    - date: 12/15(二)
+    - date: 12/30(三)
+      weather: 大致晴朗
+      low: -11°C
+      high: -2°C
+      snowfallCm: 3
+    - date: 12/31(四)
       weather: 晴時多雲
-      low: -5°C
-      high: 0°C
-    - date: 12/16(三)
-      weather: 陰時多雲
-      low: -6°C
-      high: 2°C
-    - date: 12/17(四)
-      weather: 陰短暫雪
-      low: -5°C
-      high: 2°C
-    - date: 12/18(五)
-      weather: 陰
-      low: -1°C
-      high: 5°C
-  note: 積雪採藏王溫泉官方 12/12 07:14（日本時間）公布值。查詢時雪道暫停開放。天氣為雪場山麓預報，資料為查詢時的快照。
+      low: -12°C
+      high: 3°C
+    - date: 1/1(五)
+      weather: 雨夾雪
+      low: -8°C
+      high: 3°C
+      snowfallCm: 13
+    - date: 1/2(六)
+      weather: 短暫降雪
+      low: -7°C
+      high: -4°C
+      snowfallCm: 12
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -7°C
+      high: -5°C
+      snowfallCm: 9
+    - date: 1/4(一)
+      weather: 小雪
+      low: -8°C
+      high: -3°C
+      snowfallCm: 11
+    - date: 1/5(二)
+      weather: 小雪
+      low: -10°C
+      high: -4°C
+      snowfallCm: 11
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0177we.htm）。天氣為雪場山麓（780 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 24
   beginnerRatio: 40

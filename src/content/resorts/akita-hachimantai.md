@@ -33,18 +33,55 @@ contact:
     googleMaps: https://maps.app.goo.gl/cWVp9oDHuau9PNVy5
   phone: 0186-31-2020
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/11/21～2026/05/02
-  note: 營業期間為 2025-2026 雪季公開資料；實際開放日、營業時間與營業範圍請以官方最新公告為準。
-  source: https://weathernews.jp/ski/spot/33211/
+  label: 2026-2027
+  operatingPeriod: 2026/11 中旬～2027/5/5（官方計畫）
+  note: 1/12～3/12 部分平日休業，請依官網日曆；3/13～5/5 每日營業。
+  source: https://www.akihachi.jp/calen.html
+  hours: 9:00-16:00
 snowWeather:
-  title: 秋田八幡平雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33211/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "秋田八幡平雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/akita-hachimantai/weather
+  snowDepth: 65 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時多雲
+      low: -11°C
+      high: -8°C
+      snowfallCm: 3
+    - date: 12/31(四)
+      weather: 陰
+      low: -13°C
+      high: 0°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 雪
+      low: -12°C
+      high: 0°C
+      snowfallCm: 20
+    - date: 1/2(六)
+      weather: 雪
+      low: -12°C
+      high: -9°C
+      snowfallCm: 10
+    - date: 1/3(日)
+      weather: 小雪
+      low: -12°C
+      high: -10°C
+      snowfallCm: 9
+    - date: 1/4(一)
+      weather: 小雪
+      low: -10°C
+      high: -7°C
+      snowfallCm: 9
+    - date: 1/5(二)
+      weather: 小雪
+      low: -13°C
+      high: -8°C
+      snowfallCm: 3
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0728we.htm）。天氣為雪場山麓（980 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 2
   beginnerRatio: 40

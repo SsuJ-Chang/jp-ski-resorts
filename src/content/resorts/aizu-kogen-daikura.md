@@ -37,10 +37,10 @@ contact:
   phone: 0241-64-2121
 season:
   label: 2026-2027
-  operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；預計營業至 2027/3/22
+  operatingPeriod: 2027/1/2 預定開放～2027/3/22（原結束計畫）
   hours: 平日：8:30〜16:00 / 假日：8:30〜16:00 / 夜滑：無
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
-  source: https://daikura.net/
+  note: 12/30 官網公告再次延後，開放時間及範圍仍可能因雪況調整。
+  source: https://daikura.net/2026/12/30/2026-2027%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E4%BA%88%E5%AE%9A-%E4%BF%AE%E6%AD%A3/
 tickets:
   season: 2026-2027
   currency: JPY
@@ -67,13 +67,48 @@ tickets:
       url: https://surfsnow.jp/guide/htm/r0332tk.htm
       deadline: "2026-12-18"
 snowWeather:
-  title: 會津高原 Daikura 積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33615/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "會津高原 Daikura 積雪與天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/aizu-kogen-daikura/weather
+  snowDepth: 10 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 陰
+      low: -9°C
+      high: -3°C
+      snowfallCm: 4
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -9°C
+      high: 3°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -7°C
+      high: 3°C
+      snowfallCm: 16
+    - date: 1/2(六)
+      weather: 雪
+      low: -7°C
+      high: -3°C
+      snowfallCm: 30
+    - date: 1/3(日)
+      weather: 雪
+      low: -6°C
+      high: -3°C
+      snowfallCm: 15
+    - date: 1/4(一)
+      weather: 小雪
+      low: -5°C
+      high: 1°C
+      snowfallCm: 8
+    - date: 1/5(二)
+      weather: 小雪
+      low: -4°C
+      high: 0°C
+      snowfallCm: 5
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0332we.htm）。天氣為雪場山麓（838 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 12
   beginnerRatio: 30

@@ -36,16 +36,52 @@ season:
   label: 2026-2027
   operatingPeriod: 原訂 2026/12/19 開放，因積雪不足延期；新開放日待公告，預計營業至 2027/3/14
   hours: 平日：10:00〜17:00 / 假日：9:30〜17:00（日國定假日限定） / 夜滑：17:00〜21:00(1、2月の金・週六限定)
-  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。
+  note: 營業日期與時間會依積雪、天候與活動調整；出發前請確認官方公告。Weathernews 另列 2026/12/26～2027/3/14；與原公告不同，實際開放仍待核對官方最新公告。
   source: https://www.town.mashike.hokkaido.jp/tourism/place/ski/index.html
 snowWeather:
-  title: 增毛町暑寒別岳 積雪與天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/31303/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "增毛町暑寒別岳 積雪與天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/mashike-shokanbetsudake/weather
+  snowDepth: 120 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -9°C
+      high: -7°C
+      snowfallCm: 7
+    - date: 12/31(四)
+      weather: 小雪
+      low: -10°C
+      high: 0°C
+      snowfallCm: 11
+    - date: 1/1(五)
+      weather: 短暫降雪
+      low: -7°C
+      high: 0°C
+      snowfallCm: 24
+    - date: 1/2(六)
+      weather: 短暫小雪
+      low: -8°C
+      high: -6°C
+      snowfallCm: 14
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -9°C
+      high: -7°C
+      snowfallCm: 11
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -9°C
+      high: -7°C
+      snowfallCm: 9
+    - date: 1/5(二)
+      weather: 短暫降雪
+      low: -10°C
+      high: -8°C
+      snowfallCm: 10
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/31303/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場山麓（115 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 7
   beginnerRatio: 50

@@ -33,7 +33,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/12/26～2027/2/28 預定
   hours: 8:30-16:30
-  note: 實際開放日期依積雪與官方公告調整。
+  note: 實際開放日期依積雪與官方公告調整。Weathernews 列時段 8:30-17:00；與既有資料不同，常規時段待官方確認。
   source: https://ski.yumeno-taira.com/
 tickets:
   season: 2026-2027
@@ -58,13 +58,48 @@ tickets:
         - 成人：¥3,000
         - 兒童：¥2,000
 snowWeather:
-  title: 礪波夢之平雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35502/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "礪波夢之平雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/tonami-yumenotaira/weather
+  snowDepth: 30 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -3°C
+      high: 4°C
+      snowfallCm: 2
+    - date: 12/31(四)
+      weather: 短暫小雨
+      low: -4°C
+      high: 12°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -4°C
+      high: 5°C
+      snowfallCm: 11
+    - date: 1/2(六)
+      weather: 雪
+      low: -3°C
+      high: 1°C
+      snowfallCm: 22
+    - date: 1/3(日)
+      weather: 短暫小雪
+      low: -3°C
+      high: 0°C
+      snowfallCm: 13
+    - date: 1/4(一)
+      weather: 雨夾雪
+      low: 0°C
+      high: 5°C
+      snowfallCm: 4
+    - date: 1/5(二)
+      weather: 雪
+      low: 0°C
+      high: 2°C
+      snowfallCm: 10
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0822we.htm）。天氣為雪場山麓（310 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 3
   beginnerRatio: 70

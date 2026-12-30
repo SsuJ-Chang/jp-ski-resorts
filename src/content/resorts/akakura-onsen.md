@@ -40,9 +40,9 @@ contact:
 season:
   label: 2026-2027
   operatingPeriod: 原預定 2026/12/12～2027/3/31；開放延期，日期未定
-  hours: 8:30-16:30
-  nightSkiingHours: 16:30-21:00
-  note: 原定 12/12 開放與 12/19 試營運均因積雪不足延期；實際開放日待公告。
+  hours: 8:30-16:30（熊堂第 1 四人纜車至 17:00）
+  nightSkiingHours: 17:00-21:00（12/19～3/14 原計畫）
+  note: 原定 12/12 開放與 12/19 試營運均因積雪不足延期；實際開放日待公告。Weathernews 另列開放日；實際雪道開放以官網最新公告為準。
   source: https://akakura-ski.com/
 trailMaps:
 - label: 赤倉溫泉雪道圖
@@ -91,13 +91,49 @@ tickets:
         - 兒童（小學生以下）：¥2,500
       note: 官方列為包含夜滑的 1 日票種
 snowWeather:
-  title: 赤倉溫泉雪況天氣
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35493/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  title: "赤倉溫泉雪況天氣"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/akakura-onsen/weather
+  snowDepth: 70 cm
+  updatedAt: 2026/12/29 23:01:24
+  forecast:
+    - date: 12/30(三)
+      weather: 小雪
+      low: -7°C
+      high: -2°C
+      snowfallCm: 9
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -4°C
+      high: 6°C
+      snowfallCm: 1
+    - date: 1/1(五)
+      weather: 大雪
+      low: -9°C
+      high: 3°C
+      snowfallCm: 37
+    - date: 1/2(六)
+      weather: 小雪
+      low: -9°C
+      high: -4°C
+      snowfallCm: 17
+    - date: 1/3(日)
+      weather: 雪
+      low: -7°C
+      high: -4°C
+      snowfallCm: 19
+    - date: 1/4(一)
+      weather: 短暫小雪
+      low: -8°C
+      high: 1°C
+      snowfallCm: 3
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -8°C
+      high: 0°C
+      snowfallCm: 2
+  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0814we.htm）。天氣為雪場山麓（750 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 17
   beginnerRatio: 50

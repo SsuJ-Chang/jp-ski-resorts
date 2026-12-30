@@ -37,7 +37,7 @@ season:
   label: 2026-2027
   operatingPeriod: 2026/12/03～2027/03/22（預定）
   hours: 纜車運行時間未定
-  note: B、C 兩條高速四人纜車的運行時間尚未公布；夜間滑雪不營運。售票中心與租借中心為 8:00-17:00，餐廳為 10:00-15:30。
+  note: B、C 兩條高速四人纜車的運行時間尚未公布；夜間滑雪不營運。售票中心與租借中心為 8:00-17:00，餐廳為 10:00-15:30。Weathernews 營業資訊另列 2026/12/26～2027/3/22；日期差異尚未由官網核實，請依官方最新公告。
   source: https://www.inawashiro-minowa.com/business/
 trailMaps:
   - label: 豬苗代箕輪雪道資訊
@@ -75,13 +75,42 @@ tickets:
       priceLines:
         - 雪橇／雪圈：每人 ¥1,000
 snowWeather:
-  title: Minowa雪況天氣
+  title: "Minowa雪況天氣"
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/33604/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  url: https://weathernews.jp/onebox/37.652633/140.253056/
+  snowDepth: 40 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時有雪
+      low: -8°C
+      high: -5°C
+    - date: 12/31(四)
+      weather: 陰時有雪
+      low: -6°C
+      high: 1°C
+    - date: 1/1(五)
+      weather: 雪
+      low: -9°C
+      high: 1°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -11°C
+      high: -7°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -8°C
+      high: -6°C
+    - date: 1/4(一)
+      weather: 陰時有雪
+      low: -7°C
+      high: -2°C
+    - date: 1/5(二)
+      weather: 陰時有雪
+      low: -7°C
+      high: -4°C
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/33604/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 11
   beginnerRatio: 60

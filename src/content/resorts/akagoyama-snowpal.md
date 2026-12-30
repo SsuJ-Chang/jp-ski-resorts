@@ -31,11 +31,12 @@ contact:
     googleMaps: https://maps.app.goo.gl/sFvHMxXVePnwRLwPA
   phone: 0749-86-4145
 season:
-  label: 2025-2026
-  operatingPeriod: 2025/12/20～2026/03/08
-  hours: 平日：9:30〜16:00 假日：9:30〜16:00
-  note: 2025-2026 營業期間摘要；實際開放日、營業時間與夜滑日請以官方公告為準。
-  source: https://weathernews.jp/ski/spot/36008/
+  label: 2026-2027
+  operatingPeriod: 2026-2027 雪季停止營業
+  hours: 不適用（停業）
+  note: 官方公告本雪季不開放滑雪；此公告不等同雪遊憩設施全部停業。
+  source: https://woodypal.jp/facility/%E8%B5%A4%E5%AD%90%E5%B1%B1%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4-%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%91%E3%83%AB/
+  nightSkiingHours: 不適用（停業）
 trailMaps:
 - label: 赤子山 Snowpal 官方雪道資訊
   language: 日本語
@@ -63,11 +64,40 @@ tickets:
 snowWeather:
   title: 赤子山 Snowpal 雪況天氣
   provider: Weathernews
-  url: https://weathernews.jp/ski/spot/36008/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與天氣會隨季節、營運狀況與天候快速變動，出發前請以雪場當季公告與最新天氣資訊為準。
+  url: https://weathernews.jp/onebox/35.546868/136.219681/
+  snowDepth: to be filled
+  updatedAt: 2026/12/29 23:36:08
+  forecast:
+    - date: 12/30(三)
+      weather: 晴時有雪
+      low: 0°C
+      high: 7°C
+    - date: 12/31(四)
+      weather: 陰轉雨
+      low: 0°C
+      high: 8°C
+    - date: 1/1(五)
+      weather: 雨轉雪
+      low: -1°C
+      high: 5°C
+    - date: 1/2(六)
+      weather: 間歇性降雪
+      low: -2°C
+      high: 4°C
+    - date: 1/3(日)
+      weather: 陰時有雪或雨
+      low: -1°C
+      high: 4°C
+    - date: 1/4(一)
+      weather: 陰
+      low: -3°C
+      high: 6°C
+    - date: 1/5(二)
+      weather: 陰
+      low: -1°C
+      high: 5°C
+  note: "目前積雪未取得可核對的雪場公告值，原有 Weathernews 連結亦無可用數值。官方公告 2026-2027 雪季休業（https://woodypal.jp/facility/赤子山スキー場-スノーパル/）；僅提供所在地天氣。天氣為雪場座標點位預報，天氣圖示依 Weathernews 官方預報代碼轉譯；來源未提供可核對的逐日降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 1
   courseInfoPage: https://woodypal.jp/

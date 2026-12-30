@@ -34,7 +34,7 @@ season:
   label: 2026-2027
   operatingPeriod: 預計 2026/12/25～2027/3/14，依雪況調整
   hours: 平日 9:00-16:15；假日 9:00-16:15
-  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。
+  note: 營業期間與時間會依積雪、天候與場內維護調整，出發前請以官方公告確認。Weathernews 營業資訊另列 2026/12/30～2027/3/14；日期差異尚未由官網核實，請依官方最新公告。
   source: https://weathernews.jp/ski/spot/35457/
 tickets:
   season: 2025-2026
@@ -66,13 +66,48 @@ tickets:
         - 單次券：¥500
         - 11 回券：¥5,000
 snowWeather:
-  title: 須原雪況預報
-  provider: Weathernews
-  url: https://weathernews.jp/ski/spot/35457/
-  snowDepth: 0 cm
-  updatedAt: 2026/4/30 09:00:00
-  forecast: []
-  note: 雪況與預報為網站建置期間的靜態示意資料；實際積雪、天氣與營業狀態請以官方公告與當日資訊為準。
+  title: "須原雪況預報"
+  provider: Japan-Ski.com
+  url: https://japan-ski.com/ja/resorts/suhara/weather
+  snowDepth: 25 cm
+  updatedAt: 2026/12/29 23:25:53
+  forecast:
+    - date: 12/30(三)
+      weather: 短暫小雪
+      low: -5°C
+      high: 2°C
+      snowfallCm: 9
+    - date: 12/31(四)
+      weather: 晴時多雲
+      low: -6°C
+      high: 9°C
+    - date: 1/1(五)
+      weather: 大雪
+      low: -2°C
+      high: 6°C
+      snowfallCm: 11
+    - date: 1/2(六)
+      weather: 大雪
+      low: -2°C
+      high: 0°C
+      snowfallCm: 55
+    - date: 1/3(日)
+      weather: 大雪
+      low: -2°C
+      high: 0°C
+      snowfallCm: 39
+    - date: 1/4(一)
+      weather: 雨夾雪
+      low: -2°C
+      high: 4°C
+      snowfallCm: 7
+    - date: 1/5(二)
+      weather: 雪
+      low: -1°C
+      high: 2°C
+      snowfallCm: 11
+  note: "積雪採 Weathernews 12/30（日本時間）查詢時的雪場顯示值（https://weathernews.jp/ski/spot/35457/，未標示測量時點）。天氣保留台灣時間 12/29 23:01 的七日預報。天氣為雪場山麓（200 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+
 courses:
   total: 11
   courseInfoPage: https://www.suhara-ski.com/gelande.html#01
