@@ -2743,6 +2743,15 @@ h1 {
     overflow: hidden;
   }
 
+  .resort-grid:has(> .resort-card .resort-card__snow) {
+    grid-auto-rows: 1fr;
+  }
+
+  .resort-grid:has(> .resort-card .resort-card__snow) > .resort-card {
+    height: auto;
+    min-height: 228px;
+  }
+
   .resort-card__meta {
     margin-bottom: 6px;
     font-size: 0.76rem;
