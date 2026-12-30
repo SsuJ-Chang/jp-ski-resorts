@@ -613,7 +613,7 @@ const resortStructuredData = [
       {shouldShowTerrain && (
         <section id="terrain" class="info-panel detail-panel resort-detail-section" aria-labelledby="terrain-heading">
           <div class="section-heading-row">
-            <h2 id="terrain-heading">雪道與地形資訊</h2>
+            <h2 id="terrain-heading">地形雪道</h2>
             {resort.data.courses?.courseInfoPage && (
               <a
                 href={resort.data.courses.courseInfoPage}
@@ -728,7 +728,7 @@ const resortStructuredData = [
       {hasAccessInfo && (
         <section id="access" class="info-panel detail-panel resort-detail-section" aria-labelledby="access-heading">
           <div class="section-heading-row">
-            <h2 id="access-heading">交通方式</h2>
+            <h2 id="access-heading">交通</h2>
             {resort.data.links.access && (
               <a
                 href={resort.data.links.access}
@@ -794,7 +794,7 @@ const resortStructuredData = [
           data-has-ticket-plans={hasTicketPlans ? 'true' : 'false'}
         >
           <div class="section-heading-row">
-            <h2 id="tickets-heading">票種</h2>
+            <h2 id="tickets-heading">票券</h2>
             {resort.data.tickets.source && (
               <a
                 href={resort.data.tickets.source}
@@ -857,7 +857,7 @@ const resortStructuredData = [
 
       {snowWeather && shouldShowSnowWeather && (
         <section id="weather" class="info-panel detail-panel resort-detail-section" aria-labelledby="weather-heading">
-          <h2 id="weather-heading">雪況天氣</h2>
+          <h2 id="weather-heading">天氣</h2>
           {hasSnowDepth && (
             <div class="weather-summary">
               <div>
@@ -918,7 +918,7 @@ const resortStructuredData = [
 
       {shouldShowLodging && (
         <section id="lodging" class="info-panel detail-panel resort-detail-section" aria-labelledby="lodging-heading">
-          <h2 id="lodging-heading">住宿推薦</h2>
+          <h2 id="lodging-heading">住宿</h2>
           {hasLodgingRecommendations && (
             <ul class="link-list link-list--with-notes">
               {resort.data.lodgingRecommendations?.map((lodging) => (
@@ -956,7 +956,7 @@ const resortStructuredData = [
 
       {hasExternalContent && (
         <section id="more" class="info-panel detail-panel resort-detail-section" aria-labelledby="more-heading">
-          <h2 id="more-heading">其他資訊</h2>
+          <h2 id="more-heading">其他</h2>
           {resort.data.externalContent?.blogs && resort.data.externalContent.blogs.length > 0 && (
             <CollapsibleLinkList
               title="遊記"

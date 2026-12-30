@@ -155,12 +155,10 @@
 /* Give the sticky site header a subtle frosted backing on resort detail pages
  * so scrolled cards do not visually collide with header links. */
 .site-header {
-  border-bottom: 1px solid rgba(23, 33, 31, 0.08);
   background: rgba(215, 222, 216, 0.78);
 }
 
 html[data-theme='blue-night'] body .site-header {
-  border-bottom-color: var(--night-border);
   background: color-mix(in srgb, var(--night-bg) 82%, transparent);
 }
 
