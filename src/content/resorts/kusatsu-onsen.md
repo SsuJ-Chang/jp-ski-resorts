@@ -264,6 +264,9 @@ externalContent:
     note: 娜塔蝦的滑雪食旅手記
   vlogs: []
 
+externalGuide:
+  title: 草津溫泉，從青葉山滑向日本名湯
+  url: https://www.japowdb.com/zh-tw/resorts/kusatsu-onsen/
 ---
 
 草津溫泉滑雪場位於群馬縣青葉山山麓，最大的特色是乾爽粉雪、最長約 4,300m 的縱長滑行，以及與溫泉街相距約 5 分鐘的便利位置。從家庭緩坡、林間長線到青葉山急斜面與天狗之壁都能找到適合的挑戰，滑雪後可直接享受草津溫泉，並設有 Kids Park 與夜滑時段。

@@ -192,6 +192,9 @@ terrainSummary:
   intermediate: 中級雪道占 50%，包含林間雪道與最南側的 Maple Leaf 雪道。
   advanced: Champion 與 Ace 為進階雪道；Champion 是山頂的非整雪 powder 坡，滑行前須確認雪況。
   snowboard: 與 X-JAM 高井富士共用票券並可連通，實際可滑範圍和連絡雪道開放狀況依當日公告為準。
+externalGuide:
+  title: 夜間瀨溫泉，面向善光寺平的開闊中斜面
+  url: https://www.japowdb.com/zh-tw/resorts/mt-kosha-x-jam-yomase-onsen/
 ---
 
 夜間瀨溫泉雪場與 X-JAM 高井富士共用票券，兩者透過連絡雪道與纜車串接。夜間瀨一側以中級坡面為主，從山頂可遠眺信州與善光寺平；最長可由 Champion、Main、乙女雪道串成 2,000m 路線。

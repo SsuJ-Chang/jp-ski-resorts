@@ -233,6 +233,9 @@ terrainSummary:
   intermediate: Dragon、Monkey，以及 Leo、Blackbird A/B 提供適合持續練習轉彎與地形變化的坡面。
   advanced: Mouse 最大坡度 33°；Snake 與 Rabbit 最大坡度 25°，Rabbit 上段為饅頭坡。
   snowboard: 雪場全區可滑雪板，並設有 JSBA 認證雪板學校；實際開放範圍以當日公告為準。
+externalGuide:
+  title: 黑姬高原，一座能帶毛孩上雪的滑雪場
+  url: https://www.japowdb.com/zh-tw/resorts/kurohime-kogen/
 ---
 
 黑姬高原雪地公園位於長野縣信濃町，13 條雪道由上而下串連出清楚的難度層次：Mouse 最大坡度 33°，適合進階者挑戰；Dragon、Monkey 與 Blackbird 則可安排技術練習；家庭公園和緩坡則適合親子雪地活動。這裡的特色不只滑雪，Snow Dog Area 另有 4 條可與犬隻同行的專屬雪道，包含可不繫牽繩的 Bull 路線。東京出發可經長野站與黑姬站轉乘，車站至雪場僅約 10 分鐘車程。

@@ -315,6 +315,9 @@ externalContent:
   - title: 【上から下まで】ロッテアライリゾート TOP TO BOTTOM 【スノーボード】// Who's TV
     url: https://www.youtube.com/watch?v=UGSvkm5EQds
     note: Who’s TV / by Fumika Hoshino
+externalGuide:
+  title: 樂天新井，非壓雪地形背後的深雪魅力
+  url: https://www.japowdb.com/zh-tw/resorts/lotte-arai/
 ---
 
 樂天新井是新潟縣妙高地區的大型度假雪場，官方主要雪道涵蓋初級長距離巡航、中級林間路線，以及膳棚 Bowl 等非壓雪與上級地形，搭配粉雪、夜滑與度假村住宿設施，適合不同程度的滑雪行程。

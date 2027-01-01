@@ -244,6 +244,9 @@ externalContent:
   - title: 【4K.越後湯沢駅】各スキー場へ行くバスのりばをご案内‼︎【神立舞子石打丸山苗場プリンスホテルシャトルバス発着所|スノボ】EchigoYuzawa Sta. Bus Terminal.Japan
     url: https://www.youtube.com/watch?v=ft3WpoC95rU&t=411s
     note: MIRU tube JAPAN 【Route Guide】
+externalGuide:
+  title: 湯澤高原，搭著纜車離開溫泉街
+  url: https://www.japowdb.com/zh-tw/resorts/yuzawa-kogen/
 ---
 
 湯澤高原由高原區與山麓區構成，透過纜車串接兩個區域；高原區可由初級的 Panorama Course 展開長距離巡航。全場 8 條雪道從附設雪上電扶梯的入門坡，到山頂的粉雪區與狹窄下山道皆有配置，可依不同程度安排一日滑行節奏。

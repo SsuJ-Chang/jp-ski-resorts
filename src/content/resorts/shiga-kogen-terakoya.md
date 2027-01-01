@@ -221,6 +221,9 @@ terrainSummary:
   intermediate: Eternal、Philosophy、LIPS 三條中級路線集中在高海拔區。
   powder: LIPS Course 官方描述可享受天然粉雪，高海拔雪質是主要特色。
   snowboard: 高海拔中級路線適合雪板巡航，但需確認連絡路開放。
+externalGuide:
+  title: 寺小屋，從 Eternal Course 接上東館山
+  url: https://www.japowdb.com/zh-tw/resorts/shiga-kogen-terakoya/
 ---
 
 志賀高原寺小屋位於志賀高原高海拔區域，以全山數一數二的粉雪與壯麗景觀聞名；從 Eternal Course 可銜接東館山林間路線，延伸至發哺與 Giant 方向的長距離下坡。

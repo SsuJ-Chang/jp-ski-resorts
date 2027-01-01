@@ -421,6 +421,9 @@ externalContent:
   - title: 【4K.越後湯沢駅】各スキー場へ行くバスのりばをご案内‼︎【神立舞子石打丸山苗場プリンスホテルシャトルバス発着所|スノボ】EchigoYuzawa Sta. Bus Terminal.Japan
     url: https://www.youtube.com/watch?v=ft3WpoC95rU&t=344s
     note: MIRU tube JAPAN 【Route Guide】
+externalGuide:
+  title: 舞子，從奧添地沿六公里雪道慢慢下山
+  url: https://www.japowdb.com/zh-tw/resorts/maiko-snow-resort/
 ---
 
 舞子由奧添地、長峰、舞子三區組成，26 條雪道順著山勢延展，從山頂可沿最長約 6,000m 的ランランコース緩緩下山。初、中級雪道合計占八成，寬坡與循序漸進的路線讓不同程度的同行者各自安排；同時保留最大 32° 的短陡坡、非壓雪區、樹林滑行與地形公園，讓技術滑行也有變化。

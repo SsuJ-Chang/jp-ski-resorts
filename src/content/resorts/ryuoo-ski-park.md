@@ -241,6 +241,9 @@ externalContent:
   - title: 竜王スキーパーク　ツリーランエリアついに開放！ 全エリア徹底解説！
     url: https://www.youtube.com/watch?v=6IYNdq0Hy14
     note: 全国的スキー場ガイド
+externalGuide:
+  title: 龍王，雲端山景與木落 Bowl 的兩種面貌
+  url: https://www.japowdb.com/zh-tw/resorts/ryuoo/
 ---
 
 龍王 Ski Park 從標高 850m 延伸至 1,930m，標高差超過 1,000m，最長可串連約 6,000m 的長距離滑行。山頂區以乾燥粉雪與平緩林間雪道適合初中級滑行，山麓則有寬廣主雪道與地形公園；木落 Bowl 為最大坡度約 36° 的未壓雪深粉雪區，進階滑雪者可挑戰樹林與自然地形。

@@ -324,6 +324,9 @@ externalContent:
   - title: 【2025日本白馬🇯🇵】EP2 白馬五龍&47滑雪場🗻｜白馬阿爾卑斯酒店🏨｜租雪具1000日幣🏂｜自學滑雪全紀錄❄️｜成吉思汗烤羊肉🐑｜單日來回兩個雪場｜日本雪場開箱｜🚌
     url: https://www.youtube.com/watch?v=TgPjyzJeDnE
     note: 和Ivy去旅行
+externalGuide:
+  title: Hakuba47，從雪地公園深入樹林地形
+  url: https://www.japowdb.com/zh-tw/resorts/hakuba-goryu-47/
 ---
 
 Hakuba 47 以充實的雪地公園聞名，從大型跳台到不同尺寸的地形道具都能找到挑戰。雪場最高處與白馬五龍相連，共通票可串滑兩區；8 條雪道涵蓋寬坡巡航、林間地形與長達 6.4 公里的滑行路線，適合想在一天內切換多種節奏的玩家。

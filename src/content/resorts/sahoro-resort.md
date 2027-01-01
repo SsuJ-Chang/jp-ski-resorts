@@ -271,6 +271,9 @@ externalContent:
   - title: 隱藏寶藏滑雪場，享受真正的 Japow | Sahoro佐幌滑雪場・十勝北海道
     url: https://www.youtube.com/watch?v=MbrzL1AxMRo
     note: Todd's Japan Ski Trip
+externalGuide:
+  title: 佐幌，探索十勝北斜面的滑行樂趣
+  url: https://www.japowdb.com/zh-tw/resorts/sahoro/
 ---
 
 佐幌渡假村位於北海道十勝地區，共有 21 條雪道與 8 座纜車。雪道包含初級緩坡、長達 3,000 公尺的中級 North Avenue，以及北斜面的 N1～N5 上級路線；從山麓練習到山頂長距離滑行，都能依不同程度規劃路線。

@@ -228,6 +228,9 @@ terrainSummary:
   intermediate: Panorama Course 提供長距離中級林間滑行。
   advanced: Perfecter Course 是一之瀨家庭區域的進階挑戰路線。
   snowboard: 寬斜面與長距離路線適合雪板練習，但需注意連絡路速度。
+externalGuide:
+  title: 一之瀨家庭，志賀中央區從日間滑到夜晚的選擇
+  url: https://www.japowdb.com/zh-tw/resorts/shiga-kogen-ichinose-family/
 ---
 
 志賀高原一之瀨家庭是志賀高原中央區的主要雪場，設有寬廣的主雪道、急斜面與雪丘、緩斜面及長距離林間路線；天狗雪道與主雪道適合不同程度的滑雪者，並設有夜間滑雪。

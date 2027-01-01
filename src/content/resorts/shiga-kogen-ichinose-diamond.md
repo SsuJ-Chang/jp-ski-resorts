@@ -212,6 +212,9 @@ terrainSummary:
   beginner: Rabbit Course 坡度較平緩，可作為練習用。
   intermediate: Diamond Gelende 適合 slalom 與轉彎訓練。
   snowboard: 平緩外側路線可用於雪板基本動作練習。
+externalGuide:
+  title: 一之瀨鑽石，從 Rabbit Course 連往一之瀨家庭
+  url: https://www.japowdb.com/zh-tw/resorts/shiga-kogen-ichinose-diamond/
 ---
 
 志賀高原一之瀨鑽石 以視野開闊的寬廣雪場為特色，適合中級滑雪者與家庭；設有 Rabbit Course 與 Diamond Gelende，並可透過新設的雙人纜車前往一之瀨家庭。

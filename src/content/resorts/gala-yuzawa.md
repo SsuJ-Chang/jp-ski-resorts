@@ -339,6 +339,9 @@ sources:
     url: https://gala.co.jp/winter/gelande/#section04
   - label: GALA 湯澤雪道資料
     url: https://surfsnow.jp/guide/htm/r0001gc1.htm
+externalGuide:
+  title: GALA 湯澤，新幹線直達雪國與三大滑行區
+  url: https://www.japowdb.com/zh-tw/resorts/gala-yuzawa/
 ---
 
 GALA 湯澤從中央與北區的緩坡、林間迂迴線，一路延伸至 2,500m 的ファルコン下山路線；初、中級雪道合計占八成，能循序累積滑行距離。中央區有寬廣的エンターテイメント與山頂グルノーブル，北區則可選擇自然地形、Snow Park 與最大 33° 的スーパースワン；三區不同坡度與視野，讓同團各自安排滑行節奏。

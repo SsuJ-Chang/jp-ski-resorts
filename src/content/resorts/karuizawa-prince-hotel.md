@@ -242,6 +242,9 @@ externalContent:
   - title: 【オープン初日】軽井沢プリンスホテルスキー場 【上から下まで】// Who's TV
     url: https://www.youtube.com/watch?v=kdQ8KMIk8zo
     note: Who’s TV / by Fumika Hoshino
+externalGuide:
+  title: 輕井澤王子大飯店，滑雪與購物兼具的度假選擇
+  url: https://www.japowdb.com/zh-tw/resorts/karuizawa-prince/
 ---
 
 輕井澤王子飯店滑雪場是一座在晴朗天空下展開的時尚雪場，以 8 台人工造雪機與 195 台降雪機打造穩定雪況，並可在開季同步開放 2 條雪道與 2 條纜車。初級者友善的雪道配置、較高的晴天率，以及購物、保齡球等豐富的雪後活動，讓滑雪與輕井澤度假能一次完成。

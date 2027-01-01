@@ -379,5 +379,8 @@ externalContent:
   - title: 【4K.越後湯沢駅】各スキー場へ行くバスのりばをご案内‼︎【神立舞子石打丸山苗場プリンスホテルシャトルバス発着所|スノボ】EchigoYuzawa Sta. Bus Terminal.Japan
     url: https://www.youtube.com/watch?v=ft3WpoC95rU&t=344s
     note: MIRU tube JAPAN 【Route Guide】
+externalGuide:
+  title: 岩原，從第一次落葉飄到山頂滑行的成長路線
+  url: https://www.japowdb.com/zh-tw/resorts/iwappara/
 ---
 岩原的 20 條雪道以「長與寬」為核心特色：最大寬度 200m 的主雪場鋪展在谷川連峰前，初、中級各占四成，能從山頂串接 4,000m 的初級長滑。除了平整寬坡，也有最大 35° 的急斜面、自然 bank、非壓雪與蘑菇坡；一家同行能各自挑選難度，進階滑行者也有明確挑戰。

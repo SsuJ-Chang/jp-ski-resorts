@@ -196,6 +196,9 @@ terrainSummary:
   intermediate: 中級雪道占 40%，包含 downhill 與 park 雪道；實際設施配置以當日公告為準。
   advanced: 高級雪道占 10%；高井富士的 park 從入門到進階設施均有安排。
   snowboard: 官方稱有最多 47 項設施的日本最大級雪上公園，雙板與單板皆可使用。
+externalGuide:
+  title: X-JAM 高井富士，從第一個道具玩到完整雪地公園
+  url: https://www.japowdb.com/zh-tw/resorts/mt-kosha-x-jam-yomase-onsen/
 ---
 
 X-JAM 高井富士與夜間瀨溫泉雪場以連絡雪道和纜車相接，持共通票可跨雪場滑行。高井富士本身有 13 條雪道，初級與中級坡面占九成，從寬闊平緩的「なんじゃこりゃ」到林間波浪雪道都有安排。

@@ -321,6 +321,9 @@ terrainSummary:
   intermediate: 中級雪道約 40%，長距離巡航與連續轉彎空間都足夠。
   advanced: 高級雪道約 30%，有陡坡、未壓雪與節奏變化明顯的路線。
   snowboard: 全區可滑單板；另有 freestyle park、兒童區與旗門專用區域。
+externalGuide:
+  title: 戶隱，在連峰之下滑出自己的節奏
+  url: https://www.japowdb.com/zh-tw/resorts/togakushi/
 ---
 
 戶隱是能直接看見戶隱連峰與北阿爾卑斯的高海拔雪場，19 條雪道從親子緩坡到高坡挑戰都齊備。長距離巡航、粉雪感與開闊山景是最大特色，另有適合初學者與家庭的區域。

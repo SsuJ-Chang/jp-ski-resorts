@@ -287,6 +287,9 @@ externalContent:
   - title: 【日本自由行】EP4 奧志賀滑雪場❄️燒額山滑雪場！超好玩樹林道⛄雪道、山景全紀錄！❄️一之瀨出發一路滑到奧志賀⛄
     url: https://www.youtube.com/watch?v=QFbnFpx0FO0
     note: 和Ivy去旅行
+externalGuide:
+  title: 奧志賀高原，天然雪與壓雪交織的一日滑行
+  url: https://www.japowdb.com/zh-tw/resorts/okushiga-kogen/
 ---
 
 奧志賀高原位於志賀高原深處，以輕盈乾爽的 Japow 粉雪體驗為特色。雪場氣氛相對安靜，坡面配置能讓玩家在壓雪巡航與粉雪感之間切換，即使不是高階玩家，也能感受志賀高原細緻雪質與高海拔雪場的魅力。

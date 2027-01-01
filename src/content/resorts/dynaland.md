@@ -353,6 +353,9 @@ externalContent:
   - title: 【日本中部】EP3名古屋自由行｜滑雪價格｜租裝備價格｜西日本最大雪場🗻｜高鷲滑雪場⛷｜Dynaland Snow Park❄️｜自學單板🏂｜ホテルヴィラモンサン飯店｜Action3📸｜
     url: https://www.youtube.com/watch?v=v3e3Bgtegqc
     note: 和Ivy去旅行
+externalGuide:
+  title: Dynaland，夜幕降臨後仍然精彩的奧美濃
+  url: https://www.japowdb.com/zh-tw/resorts/dynaland/
 ---
 
 Dynaland 是西日本最大級的 18 條雪道雪場，從 Paradise A 等長距離巡航線，到 Challenge B 等高難度坡面都有配置。飯店與溫泉緊鄰雪場，場內另有夜滑、樹林滑行、雪上樂園與親子活動，適合把滑行、休息與雪地玩樂安排在同一趟旅程。

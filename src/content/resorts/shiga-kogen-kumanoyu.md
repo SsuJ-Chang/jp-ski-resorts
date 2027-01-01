@@ -251,6 +251,9 @@ externalContent:
   - title: 【日本自由行】EP2 熊之湯滑雪場❄️志賀高原最長距離！熊之湯滑到橫手山⛄一之瀨到熊之湯！雪道、山景全紀錄！交通攻略！長電巴士！
     url: https://www.youtube.com/watch?v=cac22zGaG9c
     note: 和Ivy去旅行
+externalGuide:
+  title: 熊之湯，雪道匯於山腳的輕鬆分流玩法
+  url: https://www.japowdb.com/zh-tw/resorts/shiga-kogen-kumanoyu/
 ---
 
 熊之湯滑雪場坐落於志賀高原北向山坡，海拔 1,690 至 1,960 公尺，日照較少而能保持乾爽細緻的雪質。10 條雪道由 5 條纜車串連，初、中、高級雪道皆會匯回山腳，動線清楚好安排。除了粉雪滑行，雪場也設有兒童雪地遊戲區、免費休憩室與溫泉，適合不同程度的雪友一起前往。

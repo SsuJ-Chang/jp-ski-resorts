@@ -298,6 +298,9 @@ externalContent:
   - title: 大雪の鷲ヶ岳スキー場を大満喫！岐阜県の奥美濃で人気のスキー場を滑り尽くした！
     url: https://www.youtube.com/watch?v=75FMB--Epvo
     note: Todd's Japan Ski Trip
+externalGuide:
+  title: 鷲岳，在 400 公尺寬坡上自在轉彎
+  url: https://www.japowdb.com/zh-tw/resorts/washigatake/
 ---
 
 鷲岳是以最大寬度 400m 寬廣坡面為特色的 13 條雪道雪場，初級至上級路線配置均衡。場內有約 1,200m、30 多項設施的雪上樂園，以及住宿、溫泉、餐飲與兒童雪遊區；從親子初學、單板玩法到夜間滑行，都能在同一座雪場完成。
