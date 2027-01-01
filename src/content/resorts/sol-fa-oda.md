@@ -34,46 +34,46 @@ season:
   hours: 9:00-16:30
   note: Weathernews 2026-2027 雪季資料（查核 2026/12/30）；期間及營業時段以官方最新公告為準。
 snowWeather:
-  title: SOL-FA 小田雪況天氣
+  title: "SOL-FA 小田雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/sol-fa-oda/weather
   snowDepth: to be filled
-  updatedAt: 2026/12/29 23:36:08
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 晴時多雲
-      low: -5°C
-      high: 6°C
-    - date: 12/31(四)
-      weather: 小雨
-      low: 1°C
-      high: 6°C
     - date: 1/1(五)
       weather: 晴時多雲
       low: -5°C
-      high: 4°C
-      snowfallCm: 3
+      high: -3°C
     - date: 1/2(六)
       weather: 小雪
       low: -5°C
       high: -1°C
-      snowfallCm: 9
+      snowfallCm: 8
     - date: 1/3(日)
-      weather: 陰
+      weather: 晴時多雲
       low: -5°C
-      high: -3°C
-      snowfallCm: 2
+      high: -2°C
     - date: 1/4(一)
       weather: 短暫小雪
-      low: -4°C
-      high: 1°C
-      snowfallCm: 7
-    - date: 1/5(二)
-      weather: 小雪
       low: -5°C
+      high: 1°C
+      snowfallCm: 2
+    - date: 1/5(二)
+      weather: 晴時多雲
+      low: -4°C
       high: 0°C
-      snowfallCm: 5
-  note: "目前積雪未取得可核對的雪場公告值，原有 Weathernews 連結亦無可用數值。天氣為雪場山麓（987 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+      snowfallCm: 1
+    - date: 1/6(三)
+      weather: 短暫小雪
+      low: -5°C
+      high: -1°C
+      snowfallCm: 2
+    - date: 1/7(四)
+      weather: 晴時多雲
+      low: -7°C
+      high: -2°C
+      snowfallCm: 3
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。Weathernews 最近公開資料檔更新為 12/31 07:41（JST），顯示 50 cm；未能確認當日測量，不列入目前積雪（https://weathernews.jp/ski/spot/37304/）。天氣為雪場山麓（987 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 5

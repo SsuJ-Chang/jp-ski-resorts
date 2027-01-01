@@ -69,45 +69,43 @@ tickets:
         - 兒童：¥4,500
         - 長者：¥5,000
 snowWeather:
-  title: 九重森林公園雪況天氣
+  title: "九重森林公園雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/kuju-forest-park/weather
-  snowDepth: 55 cm
-  updatedAt: 2026/12/29 23:36:08
+  snowDepth: to be filled
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 晴時多雲
-      low: -6°C
-      high: 4°C
-    - date: 12/31(四)
-      weather: 雨
-      low: 0°C
-      high: 6°C
-      snowfallCm: 3
     - date: 1/1(五)
-      weather: 小雪
+      weather: 晴時多雲
       low: -7°C
-      high: 3°C
-      snowfallCm: 3
+      high: -6°C
     - date: 1/2(六)
       weather: 陰
-      low: -7°C
+      low: -6°C
       high: -1°C
+      snowfallCm: 1
     - date: 1/3(日)
       weather: 陰
-      low: -4°C
-      high: -1°C
+      low: -8°C
+      high: -4°C
     - date: 1/4(一)
-      weather: 小雪
-      low: -2°C
-      high: 2°C
-      snowfallCm: 2
+      weather: 晴時多雲
+      low: -7°C
+      high: 1°C
     - date: 1/5(二)
-      weather: 陰
-      low: -5°C
+      weather: 晴時多雲
+      low: -6°C
       high: 0°C
+    - date: 1/6(三)
+      weather: 晴時多雲
+      low: -6°C
+      high: -1°C
+    - date: 1/7(四)
+      weather: 晴時多雲
+      low: -8°C
+      high: -4°C
       snowfallCm: 1
-  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/38301/，未標示測量時點）。天氣為雪場山麓（1150 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。Weathernews 最近公開資料檔更新為 12/31 07:41（JST），顯示 55 cm；未能確認當日測量，不列入目前積雪（https://weathernews.jp/ski/spot/38301/）。天氣為雪場山麓（1150 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 6

@@ -41,44 +41,45 @@ snowWeather:
   title: "Soma Romantopia 雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/soma-romantopia/weather
-  snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: 8 cm
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
+    - date: 1/1(五)
       weather: 短暫小雪
       low: -5°C
-      high: -2°C
+      high: -3°C
       snowfallCm: 3
-    - date: 12/31(四)
-      weather: 雨
-      low: -7°C
-      high: 3°C
-    - date: 1/1(五)
-      weather: 短暫降雪
-      low: -6°C
-      high: 3°C
-      snowfallCm: 13
     - date: 1/2(六)
       weather: 短暫小雪
-      low: -6°C
+      low: -5°C
       high: -3°C
       snowfallCm: 5
     - date: 1/3(日)
       weather: 短暫小雪
-      low: -6°C
+      low: -5°C
       high: -3°C
-      snowfallCm: 5
+      snowfallCm: 6
     - date: 1/4(一)
-      weather: 短暫小雪
+      weather: 晴時多雲
       low: -5°C
       high: -1°C
       snowfallCm: 2
     - date: 1/5(二)
-      weather: 晴時多雲
+      weather: 短暫小雪
+      low: -6°C
+      high: -1°C
+      snowfallCm: 3
+    - date: 1/6(三)
+      weather: 陰
       low: -8°C
       high: -1°C
       snowfallCm: 1
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（83 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+    - date: 1/7(四)
+      weather: 小雪
+      low: -8°C
+      high: -2°C
+      snowfallCm: 7
+  note: "積雪採 雪場官方 1/1（日本時間）公布值，08:00（https://www.hyakuzawa-ski.com/soma.html）。天氣為雪場山麓（83 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 2

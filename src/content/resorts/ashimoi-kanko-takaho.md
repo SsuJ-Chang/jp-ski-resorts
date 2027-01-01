@@ -78,43 +78,43 @@ snowWeather:
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/numata-takaho/weather
   snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 短暫小雪
-      low: -18°C
-      high: -7°C
-      snowfallCm: 7
-    - date: 12/31(四)
-      weather: 小雪
-      low: -19°C
-      high: -3°C
-      snowfallCm: 8
     - date: 1/1(五)
-      weather: 小雪
-      low: -8°C
-      high: -1°C
-      snowfallCm: 15
+      weather: 短暫小雪
+      low: -7°C
+      high: -3°C
+      snowfallCm: 2
     - date: 1/2(六)
       weather: 小雪
-      low: -8°C
-      high: -5°C
-      snowfallCm: 7
+      low: -7°C
+      high: -4°C
+      snowfallCm: 13
     - date: 1/3(日)
-      weather: 雪
-      low: -8°C
-      high: -5°C
+      weather: 小雪
+      low: -5°C
+      high: -4°C
       snowfallCm: 9
     - date: 1/4(一)
-      weather: 短暫小雪
-      low: -11°C
+      weather: 小雪
+      low: -13°C
       high: -4°C
-      snowfallCm: 2
+      snowfallCm: 9
     - date: 1/5(二)
       weather: 晴時多雲
-      low: -12°C
+      low: -14°C
+      high: -7°C
+      snowfallCm: 1
+    - date: 1/6(三)
+      weather: 短暫小雪
+      low: -13°C
+      high: -7°C
+      snowfallCm: 2
+    - date: 1/7(四)
+      weather: 陰
+      low: -18°C
       high: -6°C
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（70 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。已查原 Weathernews 雪場頁（https://weathernews.jp/ski/spot/31301/）。天氣為雪場山麓（70 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 1

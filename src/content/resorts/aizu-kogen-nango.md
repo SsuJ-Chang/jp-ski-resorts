@@ -82,43 +82,44 @@ snowWeather:
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/aizu-kogen-nango/weather
   snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 陰
-      low: -8°C
-      high: 0°C
-      snowfallCm: 3
-    - date: 12/31(四)
-      weather: 晴時多雲
-      low: -8°C
-      high: 7°C
     - date: 1/1(五)
-      weather: 大雪
+      weather: 短暫降雪
       low: -5°C
-      high: 4°C
-      snowfallCm: 15
+      high: -4°C
+      snowfallCm: 5
     - date: 1/2(六)
       weather: 大雪
-      low: -5°C
+      low: -4°C
       high: -2°C
-      snowfallCm: 35
+      snowfallCm: 34
     - date: 1/3(日)
       weather: 雪
       low: -4°C
-      high: -1°C
-      snowfallCm: 17
+      high: -2°C
+      snowfallCm: 25
     - date: 1/4(一)
-      weather: 雨夾雪
+      weather: 小雪
       low: -3°C
-      high: 3°C
-      snowfallCm: 10
+      high: 1°C
+      snowfallCm: 15
     - date: 1/5(二)
       weather: 小雪
-      low: -2°C
-      high: 1°C
+      low: -7°C
+      high: 0°C
       snowfallCm: 10
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（510 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+    - date: 1/6(三)
+      weather: 晴時多雲
+      low: -16°C
+      high: 2°C
+      snowfallCm: 1
+    - date: 1/7(四)
+      weather: 短暫小雪
+      low: -17°C
+      high: 3°C
+      snowfallCm: 5
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。已查原 Weathernews 雪場頁（https://weathernews.jp/ski/spot/33618/）。天氣為雪場山麓（510 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 12

@@ -95,45 +95,45 @@ snowWeather:
   title: "戶隱雪況預報"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/togakushi/weather
-  snowDepth: 90 cm
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: 110 cm
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 小雪
-      low: -10°C
-      high: -5°C
-      snowfallCm: 3
-    - date: 12/31(四)
-      weather: 晴時多雲
-      low: -7°C
-      high: 3°C
-      snowfallCm: 3
     - date: 1/1(五)
-      weather: 大雪
+      weather: 雪
       low: -11°C
-      high: 1°C
-      snowfallCm: 30
+      high: -9°C
+      snowfallCm: 6
     - date: 1/2(六)
-      weather: 短暫小雪
-      low: -10°C
+      weather: 雪
+      low: -11°C
       high: -5°C
-      snowfallCm: 11
+      snowfallCm: 15
     - date: 1/3(日)
       weather: 短暫小雪
       low: -10°C
-      high: -5°C
-      snowfallCm: 5
+      high: -7°C
+      snowfallCm: 11
     - date: 1/4(一)
-      weather: 小雪
-      low: -6°C
-      high: -1°C
-      snowfallCm: 5
+      weather: 短暫小雪
+      low: -10°C
+      high: -4°C
+      snowfallCm: 6
     - date: 1/5(二)
       weather: 短暫小雪
-      low: -8°C
-      high: -1°C
-      snowfallCm: 5
-  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0034we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+      low: -9°C
+      high: -4°C
+      snowfallCm: 6
+    - date: 1/6(三)
+      weather: 短暫小雪
+      low: -9°C
+      high: -2°C
+      snowfallCm: 2
+    - date: 1/7(四)
+      weather: 短暫降雪
+      low: -11°C
+      high: -3°C
+      snowfallCm: 24
+  note: "積雪採 雪場官方 1/1（日本時間）公布值，09:00（https://www.togakusi.com/ski/）。天氣為雪場山麓（1220 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 19

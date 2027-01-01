@@ -83,43 +83,44 @@ snowWeather:
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/komagane-kogen/weather
   snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 大致晴朗
-      low: -9°C
-      high: 5°C
-    - date: 12/31(四)
-      weather: 短暫小雨
-      low: -4°C
-      high: 6°C
-      snowfallCm: 1
     - date: 1/1(五)
       weather: 短暫小雪
-      low: -13°C
-      high: 3°C
-      snowfallCm: 7
+      low: -12°C
+      high: -1°C
+      snowfallCm: 1
     - date: 1/2(六)
       weather: 雪
-      low: -13°C
-      high: -3°C
-      snowfallCm: 16
+      low: -14°C
+      high: -4°C
+      snowfallCm: 14
     - date: 1/3(日)
       weather: 晴時多雲
-      low: -14°C
-      high: -1°C
-      snowfallCm: 4
+      low: -12°C
+      high: -2°C
+      snowfallCm: 1
     - date: 1/4(一)
       weather: 短暫小雪
-      low: -9°C
-      high: 0°C
-      snowfallCm: 5
-    - date: 1/5(二)
-      weather: 小雪
       low: -10°C
+      high: 1°C
+      snowfallCm: 3
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -9°C
       high: -1°C
       snowfallCm: 6
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場山麓（895 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+    - date: 1/6(三)
+      weather: 短暫小雪
+      low: -10°C
+      high: 0°C
+      snowfallCm: 1
+    - date: 1/7(四)
+      weather: 短暫小雪
+      low: -13°C
+      high: -2°C
+      snowfallCm: 2
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。Weathernews 最近公開資料檔更新為 12/31 11:53（JST），顯示 30 cm；未能確認當日測量，不列入目前積雪（https://weathernews.jp/ski/spot/34902/）。天氣為雪場山麓（895 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 2

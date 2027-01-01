@@ -156,47 +156,48 @@ tickets:
         - 中高生（13～18 歲） / ¥12,800
       note: 整個雪季有效，可跨日使用；適用 6 個高鷲地區雪場。需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用，Dynaland 與鷲岳需另購夜滑券。
 snowWeather:
-  title: Dynaland 雪況天氣
+  title: "Dynaland 雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/dynaland/weather
-  snowDepth: 90 cm
-  updatedAt: 2026/12/29 23:36:08
+  snowDepth: to be filled
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 大致晴朗
-      low: -8°C
-      high: 2°C
-    - date: 12/31(四)
-      weather: 短暫小雪
-      low: -7°C
-      high: 3°C
-      snowfallCm: 11
     - date: 1/1(五)
-      weather: 雪
-      low: -9°C
-      high: 1°C
-      snowfallCm: 18
-    - date: 1/2(六)
-      weather: 雪
-      low: -9°C
-      high: -4°C
-      snowfallCm: 28
-    - date: 1/3(日)
       weather: 短暫小雪
-      low: -8°C
+      low: -9°C
+      high: -6°C
+      snowfallCm: 2
+    - date: 1/2(六)
+      weather: 大雪
+      low: -10°C
       high: -4°C
-      snowfallCm: 5
+      snowfallCm: 27
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -10°C
+      high: -4°C
+      snowfallCm: 3
     - date: 1/4(一)
       weather: 雪
-      low: -6°C
+      low: -10°C
       high: -2°C
-      snowfallCm: 19
+      snowfallCm: 11
     - date: 1/5(二)
-      weather: 雪
+      weather: 小雪
       low: -6°C
       high: -3°C
-      snowfallCm: 17
-  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/35203/，未標示測量時點）。天氣為雪場山麓（983 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+      snowfallCm: 11
+    - date: 1/6(三)
+      weather: 雪
+      low: -7°C
+      high: -3°C
+      snowfallCm: 13
+    - date: 1/7(四)
+      weather: 小雪
+      low: -10°C
+      high: -4°C
+      snowfallCm: 9
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。Weathernews 最近公開資料檔更新為 12/31 07:31（JST），顯示 100 cm；未能確認當日測量，不列入目前積雪（https://weathernews.jp/ski/spot/35203/）。天氣為雪場山麓（983 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 20
