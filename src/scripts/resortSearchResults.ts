@@ -1,4 +1,5 @@
 import { getTextLengthBucket, trackEvent } from './analytics'
+import { refreshSnowDepths } from './snowDepthDisplay'
 
 type SearchField = 'name' | 'skiArea' | 'prefecture' | 'region'
 
@@ -194,11 +195,18 @@ const trackAppliedFilters = (
   }
 }
 
-const sortSearchResults = (results: ResortSearchResult[], hasQuery: boolean) =>
+const displayedSnowDepth = (card: ResortCard) =>
+  Number(card.querySelector<HTMLElement>('[data-snow-depth-value]')?.dataset.snowDepthValue ?? -1)
+
+const sortSearchResults = (results: ResortSearchResult[], hasQuery: boolean, sortByDepth: boolean) =>
   [...results].sort((a, b) => {
     if (a.isVisible !== b.isVisible) return a.isVisible ? -1 : 1
     if (hasQuery && a.score !== b.score) return b.score - a.score
 
+    if (sortByDepth) {
+      const difference = displayedSnowDepth(b.entry.card) - displayedSnowDepth(a.entry.card)
+      if (difference !== 0) return difference
+    }
     return a.entry.originalIndex - b.entry.originalIndex
   })
 
@@ -239,7 +247,8 @@ const applyResortFilters = () => {
     return { entry, isVisible, score }
   })
 
-  const sortedResults = sortSearchResults(searchResults, hasQuery)
+  const sortByDepth = sourceArea === 'resort_index' || sourceArea === 'region_detail'
+  const sortedResults = sortSearchResults(searchResults, hasQuery, sortByDepth)
   const visibleCount = searchResults.filter((result) => result.isVisible).length
 
   applyResultOrder(resultsBlock, sortedResults)
@@ -254,6 +263,8 @@ const applyResortFilters = () => {
   trackAppliedFilters(visibleCount, selectedPrefectures, selectedTags, sourceArea)
 }
 
+refreshSnowDepths()
 applyResortFilters()
+window.addEventListener('snow-depth:change', applyResortFilters)
 window.addEventListener('resort-filters:change', applyResortFilters)
 window.addEventListener('popstate', applyResortFilters)

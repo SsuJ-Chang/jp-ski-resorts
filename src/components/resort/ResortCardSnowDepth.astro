@@ -1,22 +1,26 @@
 ---
 import ResortWeatherIcon from './ResortWeatherIcon.astro'
-import { getSnowDepthCentimeters } from '../../utils/resortDetail'
+import { getSnowDepthSeries, getSnowDepthDisplay, type SnowDepthWeather } from '../../utils/resortDetail'
 
 type Props = {
-  snowDepth?: string
+  snowWeather?: SnowDepthWeather
 }
 
-const { snowDepth } = Astro.props
-const depth = getSnowDepthCentimeters(snowDepth)
+const series = getSnowDepthSeries(Astro.props.snowWeather)
+const display = series && getSnowDepthDisplay(series)
 ---
 
-{depth !== undefined && (
-  <div class="resort-card__snow">
+{series && display && (
+  <div class="resort-card__snow" data-snow-depth-series={JSON.stringify(series)} data-snow-depth-value={display.value} title={display.title}>
     <ResortWeatherIcon iconKey="snowflake" />
-    <span class="sr-only">積雪量 {depth} 公分</span>
-    <span aria-hidden="true">{depth}{' '}<small>cm</small></span>
+    <span class="sr-only" data-snow-depth-accessible>積雪量 {display.value} 公分</span>
+    <span aria-hidden="true"><span data-snow-depth-number>{display.value}</span>{' '}<small>cm</small></span>
   </div>
 )}
+
+<script>
+  import '../../scripts/snowDepthDisplay'
+</script>
 
 <style>
   .resort-card__snow {

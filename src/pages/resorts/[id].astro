@@ -22,6 +22,8 @@ import {
   getWeatherIconKey,
   getForecastCalendarDate,
   isDisplayableSnowDepth,
+  getSnowDepthSeries,
+  getSnowDepthDisplay,
 } from '../../utils/resortDetail'
 
 export async function getStaticPaths() {
@@ -129,9 +131,10 @@ const hasBasicInfo = Boolean(resort.data.contact || officialLinks.length > 0)
 
 const snowWeather = resort.data.snowWeather
 const snowWeatherForecast = snowWeather?.forecast ?? []
-const hasSnowDepth = isDisplayableSnowDepth(snowWeather?.snowDepth)
 const snowDepth = snowWeather?.snowDepth?.trim()
-const snowDepthParts = snowDepth?.match(/^(\d+(?:\.\d+)?)\s*(cm|公分)$/i)
+const snowDepthSeries = getSnowDepthSeries(snowWeather)
+const hasSnowDepth = isDisplayableSnowDepth(snowDepth) || Object.values(snowDepthSeries?.estimates ?? {}).some((value) => value > 0)
+const snowDepthDisplay = snowDepthSeries && getSnowDepthDisplay(snowDepthSeries)
 const hasWeatherForecast = snowWeatherForecast.length > 0
 const shouldShowSnowWeather = Boolean(snowWeather && (hasSnowDepth || hasWeatherForecast))
 
@@ -863,12 +866,12 @@ const resortStructuredData = [
         <section id="weather" class="info-panel detail-panel resort-detail-section" aria-labelledby="weather-heading">
           <ResortSectionHeading section="weather">天氣</ResortSectionHeading>
           {hasSnowDepth && (
-            <div class="weather-depth">
+            <div class="weather-depth" data-snow-depth-series={snowDepthSeries && JSON.stringify(snowDepthSeries)} data-snow-depth-value={snowDepthDisplay?.value} title={snowDepthDisplay?.title}>
               <ResortWeatherIcon iconKey="snowflake" />
               <div>
                 <span class="weather-depth__label">積雪量</span>
                 <strong class="weather-depth__value">
-                  {snowDepthParts ? <>{snowDepthParts[1]} <small>{snowDepthParts[2]}</small></> : snowDepth}
+                  {snowDepthDisplay ? <><span data-snow-depth-number>{snowDepthDisplay.value}</span><small>cm</small></> : snowDepth}
                 </strong>
               </div>
             </div>
@@ -1037,6 +1040,7 @@ const resortStructuredData = [
   )}
 
   <script>
+    import '../../scripts/snowDepthDisplay'
     const japanDate = new Intl.DateTimeFormat('sv-SE', {
       timeZone: 'Asia/Tokyo',
       year: 'numeric',

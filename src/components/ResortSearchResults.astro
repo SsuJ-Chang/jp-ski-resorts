@@ -100,7 +100,7 @@ const toSearchText = (parts: Array<string | undefined>) =>
           </p>
           <h2>{resort.data.name.zhTw}</h2>
           <p class="resort-card__english">{resort.data.name.en}</p>
-          <ResortCardSnowDepth snowDepth={resort.data.snowWeather?.snowDepth} />
+          <ResortCardSnowDepth snowWeather={resort.data.snowWeather} />
         </div>
         <div class="tag-list" aria-label={`${resort.data.name.zhTw} tags`}>
           {tags.slice(0, 4).map((tag) => (

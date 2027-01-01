@@ -1073,6 +1073,7 @@ html[data-theme='blue-night'] body #weather {
 
 .weather-depth__value small {
   font-size: 0.5em;
+  margin-inline-start: 0.12em;
 }
 
 .weather-forecast-scroll {
