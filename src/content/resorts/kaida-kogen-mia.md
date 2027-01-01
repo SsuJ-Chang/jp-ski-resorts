@@ -63,37 +63,37 @@ snowWeather:
   provider: Weathernews
   url: https://weathernews.jp/onebox/35.930495/137.530073/
   snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 晴時多雲
-      low: -12°C
-      high: -4°C
-    - date: 12/31(四)
-      weather: 晴轉大雪
-      low: -13°C
-      high: 0°C
     - date: 1/1(五)
-      weather: 間歇性降雪
-      low: -12°C
-      high: -2°C
+      weather: 陰
+      low: -11°C
+      high: -1°C
     - date: 1/2(六)
-      weather: 間歇性降雪
-      low: -15°C
-      high: -5°C
+      weather: 雪
+      low: -12°C
+      high: -6°C
     - date: 1/3(日)
-      weather: 陰時有雪
-      low: -11°C
-      high: -5°C
+      weather: 雪轉陰
+      low: -12°C
+      high: -7°C
     - date: 1/4(一)
-      weather: 陰時有雪
-      low: -11°C
-      high: -3°C
-    - date: 1/5(二)
-      weather: 陰有雪
-      low: -10°C
+      weather: 陰短暫雪
+      low: -15°C
       high: -4°C
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+    - date: 1/5(二)
+      weather: 間歇性降雪
+      low: -11°C
+      high: -4°C
+    - date: 1/6(三)
+      weather: 陰
+      low: -13°C
+      high: -4°C
+    - date: 1/7(四)
+      weather: 陰短暫雪
+      low: -13°C
+      high: -5°C
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。已查原 Weathernews 雪場頁（https://weathernews.jp/ski/spot/34854/）。天氣為雪場座標點位預報，依 Weathernews 官方預報代碼轉譯；未提供可核對的逐日新增降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 6

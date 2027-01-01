@@ -51,41 +51,41 @@ tickets:
         - 兒童：¥800
         - 長者：¥800
 snowWeather:
-  title: 蒜山 Kids Snow Park雪況天氣
+  title: "蒜山 Kids Snow Park雪況天氣"
   provider: Weathernews
   url: https://weathernews.jp/onebox/35.295338/133.631078/
-  snowDepth: 20 cm
-  updatedAt: 2026/12/29 23:36:08
+  snowDepth: 5 cm
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 晴時多雲
-      low: -3°C
-      high: 4°C
-    - date: 12/31(四)
-      weather: 陰轉雨
-      low: -3°C
-      high: 6°C
     - date: 1/1(五)
       weather: 雪
-      low: -4°C
-      high: 2°C
-    - date: 1/2(六)
-      weather: 陰短暫雪
-      low: -5°C
-      high: 0°C
-    - date: 1/3(日)
-      weather: 陰
-      low: -4°C
-      high: 0°C
-    - date: 1/4(一)
-      weather: 陰短暫雪
       low: -3°C
       high: 3°C
-    - date: 1/5(二)
+    - date: 1/2(六)
+      weather: 雪
+      low: -4°C
+      high: -1°C
+    - date: 1/3(日)
+      weather: 陰時有雪
+      low: -4°C
+      high: -1°C
+    - date: 1/4(一)
       weather: 陰
       low: -5°C
       high: 2°C
-  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/36604/，未標示測量時點）。天氣為雪場座標點位預報，天氣圖示依 Weathernews 官方預報代碼轉譯；來源未提供可核對的逐日降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+    - date: 1/5(二)
+      weather: 陰短暫雪
+      low: -3°C
+      high: 1°C
+    - date: 1/6(三)
+      weather: 陰
+      low: -5°C
+      high: 1°C
+    - date: 1/7(四)
+      weather: 陰時有雪
+      low: -4°C
+      high: 0°C
+  note: "積雪採 Weathernews 1/1（日本時間）公布值，1/1 公開資料檔更新（07:34 JST），測點／觀測時刻未標示（https://weathernews.jp/ski/spot/36604/）。天氣為雪場座標點位預報，依 Weathernews 官方預報代碼轉譯；未提供可核對的逐日新增降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   beginnerRatio: 100

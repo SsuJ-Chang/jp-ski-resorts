@@ -143,47 +143,47 @@ tickets:
         - 中高生（13～18 歲） / ¥12,800
       note: 整個雪季有效，可跨日使用；適用 6 個高鷲地區雪場。需另付 IC 卡押金 ¥500，退卡時可退款。夜滑不適用，Dynaland 與鷲岳需另購夜滑券。
 snowWeather:
-  title: 鷲岳雪況天氣
+  title: "鷲岳雪況天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/washigatake/weather
-  snowDepth: 90 cm
-  updatedAt: 2026/12/29 23:36:08
+  snowDepth: 100 cm
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 大致晴朗
-      low: -10°C
-      high: 3°C
-    - date: 12/31(四)
-      weather: 短暫小雪
-      low: -7°C
-      high: 3°C
-      snowfallCm: 7
     - date: 1/1(五)
-      weather: 雪
+      weather: 晴時多雲
       low: -7°C
-      high: 1°C
-      snowfallCm: 17
+      high: -5°C
     - date: 1/2(六)
       weather: 雪
-      low: -7°C
-      high: -2°C
-      snowfallCm: 13
+      low: -8°C
+      high: -3°C
+      snowfallCm: 21
     - date: 1/3(日)
+      weather: 晴時多雲
+      low: -9°C
+      high: -3°C
+      snowfallCm: 2
+    - date: 1/4(一)
+      weather: 雪
+      low: -11°C
+      high: -1°C
+      snowfallCm: 9
+    - date: 1/5(二)
       weather: 短暫小雪
       low: -5°C
       high: -1°C
-      snowfallCm: 6
-    - date: 1/4(一)
+      snowfallCm: 10
+    - date: 1/6(三)
       weather: 雪
-      low: -5°C
-      high: 0°C
-      snowfallCm: 14
-    - date: 1/5(二)
-      weather: 小雪
-      low: -5°C
-      high: 0°C
+      low: -6°C
+      high: -1°C
       snowfallCm: 9
-  note: "積雪採 Weathernews 12/30（日本時間）查詢時雪場顯示值（https://weathernews.jp/ski/spot/35205/，未標示測量時點）。天氣為雪場山麓（940 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+    - date: 1/7(四)
+      weather: 短暫小雪
+      low: -11°C
+      high: -2°C
+      snowfallCm: 3
+  note: "積雪採 Weathernews 1/1（日本時間）公布值，1/1 公開資料檔更新（07:29 JST），測點／觀測時刻未標示（https://weathernews.jp/ski/spot/35205/）。天氣為雪場山麓（940 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 13

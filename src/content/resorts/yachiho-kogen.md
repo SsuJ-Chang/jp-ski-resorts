@@ -88,41 +88,40 @@ snowWeather:
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/yachiho-kogen/weather
   snowDepth: 50 cm
-  updatedAt: 2026/12/29 23:01:24
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 晴
-      low: -14°C
-      high: -2°C
-    - date: 12/31(四)
-      weather: 晴時多雲
-      low: -9°C
-      high: 2°C
-      snowfallCm: 1
     - date: 1/1(五)
-      weather: 短暫小雪
-      low: -17°C
-      high: 0°C
-      snowfallCm: 8
+      weather: 晴時多雲
+      low: -16°C
+      high: -12°C
     - date: 1/2(六)
+      weather: 短暫小雪
+      low: -16°C
+      high: -7°C
+      snowfallCm: 3
+    - date: 1/3(日)
+      weather: 晴時多雲
+      low: -16°C
+      high: -6°C
+    - date: 1/4(一)
+      weather: 晴時多雲
+      low: -17°C
+      high: -2°C
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -16°C
+      high: -4°C
+      snowfallCm: 1
+    - date: 1/6(三)
+      weather: 大致晴朗
+      low: -16°C
+      high: -3°C
+    - date: 1/7(四)
       weather: 短暫小雪
       low: -17°C
       high: -6°C
       snowfallCm: 2
-    - date: 1/3(日)
-      weather: 晴時多雲
-      low: -14°C
-      high: -4°C
-      snowfallCm: 1
-    - date: 1/4(一)
-      weather: 陰
-      low: -14°C
-      high: -2°C
-    - date: 1/5(二)
-      weather: 晴時多雲
-      low: -16°C
-      high: -3°C
-  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0840we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+  note: "積雪採 Snownavi 1/1（日本時間）公布值，08:20 更新（https://www.snownavi.com/ski/15110）。天氣為雪場山麓（1630 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 8

@@ -131,38 +131,38 @@ snowWeather:
   title: "志賀高原一之瀨鑽石雪況天氣"
   provider: Weathernews
   url: https://weathernews.jp/onebox/36.740048/138.510818/
-  snowDepth: to be filled
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: 30 cm
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 雪轉陰
-      low: -11°C
-      high: -6°C
-    - date: 12/31(四)
-      weather: 晴時有雪
-      low: -10°C
-      high: -1°C
     - date: 1/1(五)
-      weather: 大雪時陰
+      weather: 雪
       low: -12°C
-      high: -5°C
+      high: -2°C
     - date: 1/2(六)
-      weather: 間歇性降雪
-      low: -14°C
-      high: -6°C
-    - date: 1/3(日)
-      weather: 陰時有雪
-      low: -12°C
+      weather: 雪
+      low: -13°C
       high: -7°C
+    - date: 1/3(日)
+      weather: 間歇性降雪
+      low: -11°C
+      high: -9°C
     - date: 1/4(一)
-      weather: 陰短暫雪或雨
-      low: -14°C
-      high: -4°C
-    - date: 1/5(二)
-      weather: 陰時有雪
-      low: -12°C
+      weather: 陰短暫雪
+      low: -17°C
       high: -5°C
-  note: "目前積雪未取得可核對的雪場公告值。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+    - date: 1/5(二)
+      weather: 間歇性降雪
+      low: -11°C
+      high: -5°C
+    - date: 1/6(三)
+      weather: 陰短暫雪
+      low: -13°C
+      high: -5°C
+    - date: 1/7(四)
+      weather: 陰時有雪
+      low: -14°C
+      high: -7°C
+  note: "積雪採 志賀高原官方 1/1（日本時間）公布值，測點與時間未標示（https://www.shigakogen-ski.or.jp/lift/index.php）。天氣為雪場座標點位預報，依 Weathernews 官方預報代碼轉譯；未提供可核對的逐日新增降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   beginnerRatio: 30

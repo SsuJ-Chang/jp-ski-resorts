@@ -66,38 +66,38 @@ snowWeather:
   title: "聖高原雪況預報"
   provider: Weathernews
   url: https://weathernews.jp/onebox/36.486952/138.072268/
-  snowDepth: 0 cm
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: to be filled
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 陰轉晴
-      low: -6°C
-      high: -1°C
-    - date: 12/31(四)
-      weather: 晴轉雪
-      low: -7°C
-      high: 4°C
     - date: 1/1(五)
-      weather: 雪
-      low: -7°C
+      weather: 雪時晴
+      low: -8°C
       high: 0°C
     - date: 1/2(六)
-      weather: 陰有雪
+      weather: 雪
       low: -9°C
-      high: 1°C
-    - date: 1/3(日)
-      weather: 陰有雪
-      low: -6°C
       high: -1°C
+    - date: 1/3(日)
+      weather: 雪轉晴
+      low: -9°C
+      high: -4°C
     - date: 1/4(一)
       weather: 陰
-      low: -8°C
-      high: 3°C
+      low: -10°C
+      high: 1°C
     - date: 1/5(二)
+      weather: 陰短暫雪
+      low: -6°C
+      high: 1°C
+    - date: 1/6(三)
       weather: 陰
-      low: -7°C
-      high: 2°C
-  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0854we.htm）。天氣為雪場座標點位預報；來源未提供可核對的逐日預測降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
+      low: -9°C
+      high: -1°C
+    - date: 1/7(四)
+      weather: 陰短暫雪
+      low: -9°C
+      high: 0°C
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。已查原 Weathernews 雪場頁（https://weathernews.jp/ski/spot/34891/）。天氣為雪場座標點位預報，依 Weathernews 官方預報代碼轉譯；未提供可核對的逐日新增降雪量，不作推估。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 3

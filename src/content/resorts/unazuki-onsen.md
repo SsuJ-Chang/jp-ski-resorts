@@ -60,43 +60,44 @@ snowWeather:
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/unazuki-onsen/weather
   snowDepth: 5 cm
-  updatedAt: 2026/12/29 23:01:24
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 小雪
-      low: -7°C
-      high: 2°C
-      snowfallCm: 5
-    - date: 12/31(四)
-      weather: 短暫小雨
-      low: -3°C
-      high: 9°C
     - date: 1/1(五)
       weather: 大雪
       low: -5°C
-      high: 6°C
-      snowfallCm: 29
+      high: -1°C
+      snowfallCm: 18
     - date: 1/2(六)
       weather: 大雪
-      low: -4°C
-      high: 0°C
+      low: -5°C
+      high: -1°C
       snowfallCm: 35
     - date: 1/3(日)
       weather: 雪
       low: -5°C
       high: -2°C
-      snowfallCm: 22
+      snowfallCm: 20
     - date: 1/4(一)
-      weather: 雨夾雪
-      low: -2°C
-      high: 3°C
-      snowfallCm: 16
-    - date: 1/5(二)
       weather: 雪
-      low: -3°C
+      low: -5°C
+      high: 3°C
+      snowfallCm: 13
+    - date: 1/5(二)
+      weather: 短暫小雪
+      low: -4°C
+      high: 1°C
+      snowfallCm: 15
+    - date: 1/6(三)
+      weather: 雪
+      low: -4°C
       high: 2°C
-      snowfallCm: 19
-  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0820we.htm）。天氣為雪場山麓（320 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+      snowfallCm: 11
+    - date: 1/7(四)
+      weather: 雪
+      low: -7°C
+      high: 1°C
+      snowfallCm: 41
+  note: "積雪採 Weathernews 1/1（日本時間）公布值，1/1 公開資料檔更新（09:46 JST），測點／觀測時刻未標示（https://weathernews.jp/ski/spot/35511/）。天氣為雪場山麓（320 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 1

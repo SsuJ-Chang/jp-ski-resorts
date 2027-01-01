@@ -84,45 +84,44 @@ snowWeather:
   title: "士別市日向 積雪與天氣"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/shibetsu-hinata/weather
-  snowDepth: 85 cm
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: 90 cm
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 短暫小雪
-      low: -15°C
-      high: -8°C
-      snowfallCm: 4
-    - date: 12/31(四)
-      weather: 小雪
-      low: -17°C
-      high: -3°C
-      snowfallCm: 8
     - date: 1/1(五)
       weather: 小雪
-      low: -8°C
-      high: -1°C
-      snowfallCm: 11
-    - date: 1/2(六)
-      weather: 小雪
-      low: -9°C
-      high: -5°C
+      low: -7°C
+      high: -2°C
       snowfallCm: 8
+    - date: 1/2(六)
+      weather: 雪
+      low: -7°C
+      high: -3°C
+      snowfallCm: 17
     - date: 1/3(日)
       weather: 小雪
-      low: -7°C
+      low: -6°C
       high: -5°C
       snowfallCm: 4
     - date: 1/4(一)
       weather: 短暫小雪
-      low: -9°C
+      low: -15°C
       high: -5°C
-      snowfallCm: 3
+      snowfallCm: 2
     - date: 1/5(二)
+      weather: 晴時多雲
+      low: -16°C
+      high: -8°C
+      snowfallCm: 1
+    - date: 1/6(三)
       weather: 短暫小雪
-      low: -14°C
+      low: -16°C
       high: -6°C
-      snowfallCm: 6
-  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0624we.htm）。天氣為雪場點位預報（來源未標示海拔），降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+      snowfallCm: 2
+    - date: 1/7(四)
+      weather: 晴時多雲
+      low: -18°C
+      high: -6°C
+  note: "積雪採 Weathernews 1/1（日本時間）公布值，1/1 公開資料檔更新（11:02 JST），測點／觀測時刻未標示（https://weathernews.jp/ski/spot/31212/）。天氣為雪場點位預報（來源未標示海拔）；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 5

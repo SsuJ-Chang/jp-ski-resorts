@@ -75,44 +75,45 @@ snowWeather:
   title: "松代家庭滑雪場雪況預報"
   provider: Japan-Ski.com
   url: https://japan-ski.com/ja/resorts/matsudai-family/weather
-  snowDepth: 60 cm
-  updatedAt: 2026/12/29 23:01:24
+  snowDepth: to be filled
+  updatedAt: 2027/01/01 18:00:00
   forecast:
-    - date: 12/30(三)
-      weather: 短暫小雪
-      low: -4°C
-      high: 3°C
-      snowfallCm: 14
-    - date: 12/31(四)
-      weather: 晴時多雲
-      low: -3°C
-      high: 10°C
     - date: 1/1(五)
       weather: 大雪
-      low: -3°C
-      high: 7°C
-      snowfallCm: 12
+      low: -2°C
+      high: 0°C
+      snowfallCm: 15
     - date: 1/2(六)
       weather: 大雪
       low: -3°C
       high: 0°C
-      snowfallCm: 32
+      snowfallCm: 31
     - date: 1/3(日)
       weather: 雪
-      low: -5°C
+      low: -2°C
       high: 0°C
-      snowfallCm: 26
+      snowfallCm: 23
     - date: 1/4(一)
-      weather: 小雪
+      weather: 短暫小雪
       low: -5°C
       high: 3°C
-      snowfallCm: 9
+      snowfallCm: 14
     - date: 1/5(二)
       weather: 短暫小雪
-      low: -11°C
-      high: 2°C
-      snowfallCm: 4
-  note: "積雪採 SURF&SNOW 12/30 雪場平均積雪公告值（https://surfsnow.jp/guide/htm/r0810we.htm）。天氣為雪場山麓（195 m）預報，降雪量為來源模型估算；氣象資料由 MET Norway（CC BY 4.0）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
+      low: -6°C
+      high: 0°C
+      snowfallCm: 9
+    - date: 1/6(三)
+      weather: 晴時多雲
+      low: -9°C
+      high: 4°C
+      snowfallCm: 1
+    - date: 1/7(四)
+      weather: 短暫降雪
+      low: -9°C
+      high: 3°C
+      snowfallCm: 15
+  note: "目前積雪未取得可核對的 1/1 雪場公告值。Weathernews 最近公開資料檔更新為 12/31 08:01（JST），顯示 60 cm；未能確認當日測量，不列入目前積雪（https://weathernews.jp/ski/spot/35491/）。天氣為雪場山麓（195 m）預報；降雪量為來源模型估算，氣象資料由 MET Norway（CC BY 4.0，https://creativecommons.org/licenses/by/4.0/）提供，經 Japan-Ski.com 整理。資料為查詢時的靜態快照，非即時資訊。"
 
 courses:
   total: 3
