@@ -72,9 +72,18 @@ const showToolbar = filterMenus.length > 0 || showIndexLink
           <span class="filter-menu__chevron" aria-hidden="true"></span>
         </summary>
 
-        <form class="filter-menu__panel" method="get" action={allHref} data-filter-form>
+        <div class="filter-menu__panel">
           <div class="filter-menu__header">
             <strong>{menu.title}</strong>
+            <button
+              type="button"
+              class="button-link"
+              data-filter-clear
+              data-filter-param={menu.key}
+              aria-label={menu.key === 'prefecture' ? '清除縣別篩選' : '清除標籤篩選'}
+            >
+              清除
+            </button>
           </div>
 
           <div class="filter-option-list">
@@ -93,13 +102,7 @@ const showToolbar = filterMenus.length > 0 || showIndexLink
             ))}
           </div>
 
-          <div class="filter-menu__footer">
-            <button type="button" class="button-link" data-filter-clear data-filter-param={menu.key}>
-              清除
-            </button>
-            <button type="submit" class="button-primary">套用</button>
-          </div>
-        </form>
+        </div>
       </details>
     ))}
 
@@ -108,14 +111,7 @@ const showToolbar = filterMenus.length > 0 || showIndexLink
 )}
 
 <script>
-  const initListingFilterNav = async () => {
-    const { default: initializeListingFilterNav } = await import('../scripts/listingFilterNav.ts')
-    initializeListingFilterNav()
-  }
+  import initializeListingFilterNav from '../scripts/listingFilterNav'
 
-  if (document.readyState === 'complete') {
-    initListingFilterNav()
-  } else {
-    window.addEventListener('load', initListingFilterNav, { once: true })
-  }
+  initializeListingFilterNav()
 </script>

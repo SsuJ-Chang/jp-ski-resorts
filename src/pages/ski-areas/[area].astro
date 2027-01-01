@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro'
 import CollapsibleLinkList from '../../components/CollapsibleLinkList.astro'
 import RjOpinion from '../../components/RjOpinion.astro'
 import SkiAreaPositionMap from '../../components/SkiAreaPositionMap.astro'
+import ResortCardSnowDepth from '../../components/resort/ResortCardSnowDepth.astro'
 import { tagLabels } from '../../data/tags'
 import { sortResortsForListing } from '../../utils/resortOrdering'
 import { getPublishedResorts } from '../../utils/resortCatalog'
@@ -106,7 +107,8 @@ const hasExternalContent =
             <div>
               <p class="resort-card__meta">{resort.data.prefecture}</p>
               <h2>{resort.data.name.zhTw}</h2>
-              <p>{resort.data.name.en}</p>
+              <p class="resort-card__english">{resort.data.name.en}</p>
+              <ResortCardSnowDepth snowDepth={resort.data.snowWeather?.snowDepth} />
             </div>
             <div class="tag-list" aria-label={`${resort.data.name.zhTw} tags`}>
               {resortTags.slice(0, 4).map((tag) => <span>{tagLabels[tag]}</span>)}

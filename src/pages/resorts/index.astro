@@ -4,10 +4,10 @@ import ListingFilterNav from '../../components/ListingFilterNav.astro'
 import ResortSearchResults from '../../components/ResortSearchResults.astro'
 import { regions } from '../../data/regions'
 import { getPrefectureStats, getTagStats } from '../../utils/resortBrowse'
-import { sortResortsForListing } from '../../utils/resortOrdering'
+import { sortResortsBySnowDepth } from '../../utils/resortOrdering'
 import { getPublishedResorts } from '../../utils/resortCatalog'
 
-const resorts = sortResortsForListing(await getPublishedResorts())
+const resorts = sortResortsBySnowDepth(await getPublishedResorts())
 const prefectureStats = getPrefectureStats(resorts)
 const tagStats = getTagStats(resorts)
 

@@ -1,8 +1,14 @@
 ---
 import { render } from 'astro:content'
 import BaseLayout from '../../layouts/BaseLayout.astro'
+import '../../styles/resort-detail.css'
 import CollapsibleLinkList from '../../components/CollapsibleLinkList.astro'
 import RjOpinion from '../../components/RjOpinion.astro'
+import ResortKeyValueList from '../../components/resort/ResortKeyValueList.astro'
+import ResortKpiStrip, { type ResortKpiItem } from '../../components/resort/ResortKpiStrip.astro'
+import ResortSectionNav, { type ResortSectionNavItem } from '../../components/resort/ResortSectionNav.astro'
+import ResortSectionHeading from '../../components/resort/ResortSectionHeading.astro'
+import ResortWeatherIcon from '../../components/resort/ResortWeatherIcon.astro'
 import { regions } from '../../data/regions'
 import { tagLabels } from '../../data/tags'
 import { getPublishedResorts } from '../../utils/resortCatalog'
@@ -10,6 +16,13 @@ import { withBasePath } from '../../utils/paths'
 import { getPublishedSkiAreaMap } from '../../utils/skiAreas'
 import { getResortPrefecture } from '../../utils/resortBrowse'
 import { getResortTags } from '../../utils/resortTags'
+import {
+  getAccessTimeLabel,
+  getMaxSlopeLabel,
+  getWeatherIconKey,
+  getForecastCalendarDate,
+  isDisplayableSnowDepth,
+} from '../../utils/resortDetail'
 
 export async function getStaticPaths() {
   const resorts = await getPublishedResorts()
@@ -35,6 +48,7 @@ const hasLodgingRecommendations = (resort.data.lodgingRecommendations?.length ??
 const nearbyLodgingUrl = resort.data.location
   ? `https://www.google.com/maps/search/lodging/@${resort.data.location.latitude},${resort.data.location.longitude},13z`
   : undefined
+const shouldShowLodging = hasLodgingRecommendations || Boolean(nearbyLodgingUrl)
 const earlyBirds = resort.data.tickets?.earlyBird ?? []
 const taiwanToday = new Intl.DateTimeFormat('sv-SE', {
   timeZone: 'Asia/Taipei',
@@ -46,6 +60,8 @@ const earlyBirdLimit = 8
 const availableEarlyBirds = earlyBirds
   .filter((item) => item.deadline >= taiwanToday)
   .sort((a, b) => Number(/wamazing\.com/i.test(b.url)) - Number(/wamazing\.com/i.test(a.url)))
+const hasTicketPlans = Boolean(resort.data.tickets?.plans?.length)
+const shouldShowTickets = Boolean(resort.data.tickets && (hasTicketPlans || availableEarlyBirds.length > 0))
 const hasRjOpinion = Boolean(resort.data.rjOpinion?.trim())
 const externalGuide = resort.data.externalGuide
 
@@ -111,49 +127,20 @@ const officialLinks = ([
 const officialLinkUrls = officialLinks.map((link) => link.url)
 const hasBasicInfo = Boolean(resort.data.contact || officialLinks.length > 0)
 
-const isDisplayableSnowDepth = (value?: string) => {
-  const normalizedValue = value?.trim()
-
-  if (!normalizedValue) {
-    return false
-  }
-
-  return (
-    !['-', 'N/A', 'n/a', '未提供', '待補', '待確認', 'to be filled'].includes(normalizedValue) &&
-    !/^0\s*(cm|公分)?$/i.test(normalizedValue)
-  )
-}
-
 const snowWeather = resort.data.snowWeather
 const snowWeatherForecast = snowWeather?.forecast ?? []
 const hasSnowDepth = isDisplayableSnowDepth(snowWeather?.snowDepth)
+const snowDepth = snowWeather?.snowDepth?.trim()
+const snowDepthParts = snowDepth?.match(/^(\d+(?:\.\d+)?)\s*(cm|公分)$/i)
 const hasWeatherForecast = snowWeatherForecast.length > 0
 const shouldShowSnowWeather = Boolean(snowWeather && (hasSnowDepth || hasWeatherForecast))
 
 const courseDifficultyRatios = [
-  {
-    key: 'beginner',
-    label: '初級',
-    ratio: resort.data.courses?.beginnerRatio,
-  },
-  {
-    key: 'intermediate',
-    label: '中級',
-    ratio: resort.data.courses?.intermediateRatio,
-  },
-  {
-    key: 'advanced',
-    label: '進階',
-    ratio: resort.data.courses?.advancedRatio,
-  },
+  { key: 'beginner', label: '初級', ratio: resort.data.courses?.beginnerRatio },
+  { key: 'intermediate', label: '中級', ratio: resort.data.courses?.intermediateRatio },
+  { key: 'advanced', label: '進階', ratio: resort.data.courses?.advancedRatio },
 ].filter(
-  (
-    level,
-  ): level is {
-    key: string
-    label: string
-    ratio: number
-  } => level.ratio !== undefined,
+  (level): level is { key: string; label: string; ratio: number } => level.ratio !== undefined,
 )
 
 let courseDifficultyCursor = 0
@@ -167,16 +154,19 @@ const courseDifficultySegments = courseDifficultyRatios.map((level) => {
 
 const hasCourseDifficultyRatios = courseDifficultyRatios.length > 0
 const hasCourseSummary =
-  Boolean(resort.data.courses?.summary) || hasCourseDifficultyRatios || Boolean(resort.data.courses?.courseInfoPage)
+  Boolean(resort.data.courses?.summary) ||
+  hasCourseDifficultyRatios ||
+  Boolean(resort.data.courses?.courseInfoPage)
 const courseDifficultyLabel = courseDifficultyRatios
   .map((level) => `${level.label} ${level.ratio}%`)
   .join('、')
 
 const formatNumber = (value: number) => new Intl.NumberFormat('zh-Hant-TW').format(value)
 const elevation = resort.data.elevation
-const verticalDrop = elevation?.top !== undefined && elevation?.bottom !== undefined
-  ? elevation.top - elevation.bottom
-  : undefined
+const verticalDrop =
+  elevation?.top !== undefined && elevation?.bottom !== undefined
+    ? elevation.top - elevation.bottom
+    : undefined
 const hasElevationOverview = elevation?.top !== undefined || elevation?.bottom !== undefined
 const elevationLabel = [
   elevation?.top !== undefined ? `top ${formatNumber(elevation.top)}m` : undefined,
@@ -184,6 +174,59 @@ const elevationLabel = [
 ]
   .filter(Boolean)
   .join('、')
+
+const shouldShowTerrain = Boolean(
+  (resort.data.trailMaps && resort.data.trailMaps.length > 0) ||
+    resort.data.courses?.courseInfoPage ||
+    hasCourseSummary ||
+    hasElevationOverview,
+)
+
+const maxSlopeInfo = getMaxSlopeLabel(resort.data.courses?.details)
+const kpiItems: ResortKpiItem[] = [
+  ...(resort.data.courses?.total !== undefined
+    ? [{
+        key: 'courses' as const,
+        label: '雪道數',
+        value: formatNumber(resort.data.courses.total),
+        unit: '條',
+      }]
+    : []),
+  ...(resort.data.lifts?.total !== undefined
+    ? [{
+        key: 'lifts' as const,
+        label: '纜車數',
+        value: formatNumber(resort.data.lifts.total),
+        unit: '條',
+      }]
+    : []),
+  ...(verticalDrop !== undefined
+    ? [{
+        key: 'elevation' as const,
+        label: '標高落差',
+        value: formatNumber(verticalDrop),
+        unit: 'm',
+        subtext: `${formatNumber(elevation!.bottom!)}m ～ ${formatNumber(elevation!.top!)}m`,
+      }]
+    : elevation?.top !== undefined
+      ? [{
+          key: 'elevation' as const,
+          label: '最高標高',
+          value: formatNumber(elevation.top),
+          unit: 'm',
+        }]
+      : []),
+  ...(maxSlopeInfo
+    ? [{
+        key: 'slope' as const,
+        label: '最大坡度',
+        value: maxSlopeInfo.value,
+        unit: maxSlopeInfo.unit,
+        suffix: maxSlopeInfo.suffix,
+      }]
+    : []),
+]
+
 const accessRouteGroups = [
   { origin: '東京出發', routes: resort.data.access?.fromTokyo },
   { origin: '大阪出發', routes: resort.data.access?.fromOsaka },
@@ -202,7 +245,16 @@ const carAccess = resort.data.access?.car
 const accessRjOpinion = resort.data.access?.rjOpinion
 const hasAccessRjOpinion = Boolean(accessRjOpinion?.trim())
 const hasAccessInfo = accessRoutes.length > 0 || Boolean(carAccess) || hasAccessRjOpinion
-const getAccessTimeLabel = (estimatedTime?: string) => estimatedTime?.split(/[，,、]/)[0]?.trim() ?? ''
+
+const navSections: ResortSectionNavItem[] = [
+  { id: 'overview', label: '概要' },
+  ...(shouldShowTerrain ? [{ id: 'terrain', label: '地形雪道' }] : []),
+  ...(hasAccessInfo ? [{ id: 'access', label: '交通' }] : []),
+  ...(shouldShowTickets ? [{ id: 'tickets', label: '票券' }] : []),
+  ...(shouldShowSnowWeather ? [{ id: 'weather', label: '天氣' }] : []),
+  ...(shouldShowLodging ? [{ id: 'lodging', label: '住宿' }] : []),
+  ...(hasExternalContent ? [{ id: 'more', label: '其他' }] : []),
+]
 
 const resortCanonicalPath = `/resorts/${resort.id}/`
 const resortDescriptionParts = [
@@ -215,9 +267,7 @@ const resortDescriptionParts = [
   .filter(Boolean)
   .filter((part, index, parts) => parts.indexOf(part) === index)
 
-const resortDescription = resortDescriptionParts
-  .join('，')
-  .slice(0, 155)
+const resortDescription = resortDescriptionParts.join('，').slice(0, 155)
 const siteUrl = Astro.site ?? new URL('https://jp-resorts.rj-tw.com')
 const resortUrl = new URL(resortCanonicalPath, siteUrl).toString()
 const resortStructuredData = [
@@ -225,10 +275,7 @@ const resortStructuredData = [
     '@context': 'https://schema.org',
     '@type': 'SportsActivityLocation',
     name: resort.data.name.zhTw,
-    alternateName: [
-      resort.data.name.ja,
-      resort.data.name.en,
-    ].filter(Boolean),
+    alternateName: [resort.data.name.ja, resort.data.name.en].filter(Boolean),
     url: resortUrl,
     sameAs: officialLinkUrls.length > 0 ? officialLinkUrls : undefined,
     description: resortDescription,
@@ -283,24 +330,9 @@ const resortStructuredData = [
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: '首頁',
-        item: new URL('/', siteUrl).toString(),
-      },
-      {
-        '@type': 'ListItem',
-        position: 2,
-        name: '滑雪場',
-        item: new URL('/resorts/', siteUrl).toString(),
-      },
-      {
-        '@type': 'ListItem',
-        position: 3,
-        name: resort.data.name.zhTw,
-        item: resortUrl,
-      },
+      { '@type': 'ListItem', position: 1, name: '首頁', item: new URL('/', siteUrl).toString() },
+      { '@type': 'ListItem', position: 2, name: '滑雪場', item: new URL('/resorts/', siteUrl).toString() },
+      { '@type': 'ListItem', position: 3, name: resort.data.name.zhTw, item: resortUrl },
     ],
   },
 ]
@@ -314,7 +346,7 @@ const resortStructuredData = [
   showHeaderSearch
 >
   <main
-    class="site-shell page-stack"
+    class="site-shell page-stack resort-page"
     data-analytics-view="resort"
     data-resort-slug={resort.id}
     data-resort-region={resort.data.region}
@@ -390,11 +422,13 @@ const resortStructuredData = [
           </a>
         )}
       </div>
-      <div class="tag-list tag-list--large" aria-label={`${resort.data.name.zhTw} tags`}>
-        {resortTags.map((tag) => (
-          <span>{tagLabels[tag]}</span>
-        ))}
-      </div>
+      {resortTags.length > 0 && (
+        <div class="tag-list tag-list--large" aria-label={`${resort.data.name.zhTw} tags`}>
+          {resortTags.map((tag) => (
+            <span>{tagLabels[tag]}</span>
+          ))}
+        </div>
+      )}
     </section>
 
     <script>
@@ -436,517 +470,466 @@ const resortStructuredData = [
       })
     </script>
 
-    {externalGuide && (
-      <aside class="external-guide-card" aria-labelledby="external-guide-title" data-external-guide>
-        <button class="external-guide-card__close" type="button" aria-label="關閉深度指南推薦" data-external-guide-close>
-          <span aria-hidden="true">×</span>
-        </button>
-        <div class="external-guide-card__content">
-          <h2 id="external-guide-title">{externalGuide.title}</h2>
-        </div>
-        <a
-          class="external-guide-card__link"
-          href={externalGuide.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          data-analytics-deep-guide
-          data-analytics-guide-title={externalGuide.title}
-        >
-          前往 JapowDB 查看深度指南 <span aria-hidden="true">↗</span>
-        </a>
-      </aside>
-    )}
+    <div class="resort-detail-body">
+      <ResortSectionNav sections={navSections} />
 
-    {externalGuide && (
-      <script>
-        const initExternalGuide = () => {
-          const guide = document.querySelector<HTMLElement>('[data-external-guide]')
-          const closeButton = guide?.querySelector<HTMLButtonElement>('[data-external-guide-close]')
-          const backToTopButton = document.querySelector<HTMLButtonElement>('[data-back-to-top]')
+      <div class="resort-detail-layout">
+      <section id="overview" class="resort-detail-section resort-overview-stack" aria-labelledby="overview-heading">
+        <article class="info-panel detail-panel">
+          <ResortSectionHeading section="overview">概要</ResortSectionHeading>
+          <div class="content-body">
+            <Content />
+          </div>
+          {kpiItems.length > 0 && <ResortKpiStrip items={kpiItems} />}
+          {hasRjOpinion && <RjOpinion text={resort.data.rjOpinion!} />}
+        </article>
 
-          if (!guide || !closeButton || !backToTopButton || guide.dataset.initialized === 'true') return
-
-          guide.dataset.initialized = 'true'
-          const syncBackToTopOffset = () => {
-            guide.classList.toggle('external-guide-card--with-back-to-top', !backToTopButton.hidden)
-          }
-
-          const observer = new MutationObserver(syncBackToTopOffset)
-          observer.observe(backToTopButton, { attributes: true, attributeFilter: ['class', 'hidden'] })
-          syncBackToTopOffset()
-
-          closeButton.addEventListener('click', () => {
-            guide.hidden = true
-            observer.disconnect()
-          })
-        }
-
-        document.addEventListener('astro:page-load', initExternalGuide)
-        initExternalGuide()
-      </script>
-    )}
-
-    <section class="resort-detail-layout">
-      <article class="info-panel detail-panel resort-summary">
-        <h2>概要</h2>
-        <div class="content-body">
-          <Content />
-        </div>
-        {hasRjOpinion && <RjOpinion text={resort.data.rjOpinion!} />}
-      </article>
-
-      {
-        hasBasicInfo && (
-          <section class="info-panel detail-panel">
-            <h2>基本資訊</h2>
-            <dl class="fact-list">
-              {resort.data.contact && (
-                <div>
-                  <dt>地址</dt>
-                  <dd>
-                    <span>{resort.data.contact.address.zhTw}</span>
-                    <span>{resort.data.contact.address.ja}</span>
-                    {resort.data.contact.address.en && <span>{resort.data.contact.address.en}</span>}
-                    <a
-                      href={resort.data.contact.address.googleMaps}
-                      target="_blank"
-                      rel="noreferrer"
-                      data-analytics-resource="google_maps"
-                      data-analytics-label="Google Maps"
-                    >
-                      Google Maps
-                    </a>
-                  </dd>
-                </div>
-              )}
-              {resort.data.contact?.phone && (
-                <div>
-                  <dt>電話</dt>
-                  <dd>{resort.data.contact.phone}</dd>
-                </div>
-              )}
-              {officialLinks.length > 0 && (
-                <div>
-                  <dt>官方連結</dt>
-                  <dd>
-                    <div class="official-link-list" aria-label={`${resort.data.name.zhTw}官方連結`}>
-                      {officialLinks.map((link) => (
+        {(hasBasicInfo || resort.data.season) && (
+          <div class="resort-overview-grid">
+            {hasBasicInfo && (
+              <section class="info-panel detail-panel" aria-labelledby="basic-info-heading">
+                <h2 id="basic-info-heading">基本資訊</h2>
+                <ResortKeyValueList>
+                  {resort.data.contact && (
+                    <div class="resort-kv-list__row">
+                      <dt>地址</dt>
+                      <dd>
+                        <span>{resort.data.contact.address.zhTw}</span>
+                        <span>{resort.data.contact.address.ja}</span>
+                        {resort.data.contact.address.en && <span>{resort.data.contact.address.en}</span>}
                         <a
-                          class="official-link"
-                          href={link.url}
+                          href={resort.data.contact.address.googleMaps}
                           target="_blank"
                           rel="noreferrer"
-                          aria-label={`開啟${resort.data.name.zhTw}${link.label}`}
-                          data-analytics-resource={link.analyticsResource}
-                          data-analytics-label={`${resort.data.name.zhTw}${link.label}`}
+                          data-analytics-resource="google_maps"
+                          data-analytics-label="Google Maps"
                         >
-                          <svg class="official-link__icon" viewBox="0 0 24 24" aria-hidden="true">
-                            {link.icon === 'website' && (
-                              <>
-                                <circle cx="12" cy="12" r="9" />
-                                <path d="M3 12h18" />
-                                <path d="M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3Z" />
-                              </>
-                            )}
-                            {link.icon === 'facebook' && (
-                              <path
-                                data-filled="true"
-                                d="M13.8 21v-7h2.5l.5-3.4h-3V8.5c0-.9.5-1.4 1.5-1.4h1.6V4.1c-.8-.1-1.7-.1-2.5-.1-2.7 0-4.5 1.6-4.5 4.3v2.3H7.5V14h2.4v7h3.9Z"
-                              />
-                            )}
-                            {link.icon === 'instagram' && (
-                              <>
-                                <rect x="5" y="5" width="14" height="14" rx="4" />
-                                <circle cx="12" cy="12" r="3.2" />
-                                <path d="M16.6 7.4h.01" />
-                              </>
-                            )}
-                            {link.icon === 'threads' && (
-                              <>
-                                <path d="M17 10.2c-.4-2.6-2.2-4.1-4.9-4.1-3.1 0-5.1 2.3-5.1 5.9s2 5.9 5.2 5.9c2.7 0 4.5-1.4 4.5-3.5s-1.6-3.3-4.4-3.3h-1.1" />
-                                <path d="M12 14.6c.5.5 1.2.8 2 .8 2.1 0 3.6-1.4 3.6-3.5 0-3.4-2.2-5.6-5.6-5.6" />
-                              </>
-                            )}
-                            {link.icon === 'xTwitter' && (
-                              <path
-                                data-filled="true"
-                                d="M4.4 4h4.2l3.7 5.1L16.8 4h2.8l-6 6.9 6.2 9.1h-4.2l-4.1-5.8L6.5 20H3.7l6.4-7.4L4.4 4Zm3.1 1.7 8.9 12.6h1.2L8.7 5.7H7.5Z"
-                              />
-                            )}
-                            {link.icon === 'youtube' && (
-                              <path
-                                data-filled="true"
-                                d="M21.6 7.2a2.9 2.9 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.9 2.9 0 0 0-2 2C2 9 2 12 2 12s0 3 .4 4.8a2.9 2.9 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.9 2.9 0 0 0 2-2C22 15 22 12 22 12s0-3-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"
-                              />
-                            )}
-                          </svg>
+                          Google Maps
                         </a>
-                      ))}
+                      </dd>
                     </div>
-                  </dd>
-                </div>
-              )}
-            </dl>
-          </section>
-        )
-      }
+                  )}
+                  {resort.data.contact?.phone && (
+                    <div class="resort-kv-list__row">
+                      <dt>電話</dt>
+                      <dd>{resort.data.contact.phone}</dd>
+                    </div>
+                  )}
+                  {officialLinks.length > 0 && (
+                    <div class="resort-kv-list__row">
+                      <dt>官方連結</dt>
+                      <dd>
+                        <div class="official-link-list" aria-label={`${resort.data.name.zhTw}官方連結`}>
+                          {officialLinks.map((link) => (
+                            <a
+                              class="official-link"
+                              href={link.url}
+                              target="_blank"
+                              rel="noreferrer"
+                              aria-label={`開啟${resort.data.name.zhTw}${link.label}`}
+                              data-analytics-resource={link.analyticsResource}
+                              data-analytics-label={`${resort.data.name.zhTw}${link.label}`}
+                            >
+                              <svg class="official-link__icon" viewBox="0 0 24 24" aria-hidden="true">
+                                {link.icon === 'website' && (
+                                  <>
+                                    <circle cx="12" cy="12" r="9" />
+                                    <path d="M3 12h18" />
+                                    <path d="M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3Z" />
+                                  </>
+                                )}
+                                {link.icon === 'facebook' && (
+                                  <path
+                                    data-filled="true"
+                                    d="M13.8 21v-7h2.5l.5-3.4h-3V8.5c0-.9.5-1.4 1.5-1.4h1.6V4.1c-.8-.1-1.7-.1-2.5-.1-2.7 0-4.5 1.6-4.5 4.3v2.3H7.5V14h2.4v7h3.9Z"
+                                  />
+                                )}
+                                {link.icon === 'instagram' && (
+                                  <>
+                                    <rect x="5" y="5" width="14" height="14" rx="4" />
+                                    <circle cx="12" cy="12" r="3.2" />
+                                    <path d="M16.6 7.4h.01" />
+                                  </>
+                                )}
+                                {link.icon === 'threads' && (
+                                  <>
+                                    <path d="M17 10.2c-.4-2.6-2.2-4.1-4.9-4.1-3.1 0-5.1 2.3-5.1 5.9s2 5.9 5.2 5.9c2.7 0 4.5-1.4 4.5-3.5s-1.6-3.3-4.4-3.3h-1.1" />
+                                    <path d="M12 14.6c.5.5 1.2.8 2 .8 2.1 0 3.6-1.4 3.6-3.5 0-3.4-2.2-5.6-5.6-5.6" />
+                                  </>
+                                )}
+                                {link.icon === 'xTwitter' && (
+                                  <path
+                                    data-filled="true"
+                                    d="M4.4 4h4.2l3.7 5.1L16.8 4h2.8l-6 6.9 6.2 9.1h-4.2l-4.1-5.8L6.5 20H3.7l6.4-7.4L4.4 4Zm3.1 1.7 8.9 12.6h1.2L8.7 5.7H7.5Z"
+                                  />
+                                )}
+                                {link.icon === 'youtube' && (
+                                  <path
+                                    data-filled="true"
+                                    d="M21.6 7.2a2.9 2.9 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.9 2.9 0 0 0-2 2C2 9 2 12 2 12s0 3 .4 4.8a2.9 2.9 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.9 2.9 0 0 0 2-2C22 15 22 12 22 12s0-3-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"
+                                  />
+                                )}
+                              </svg>
+                            </a>
+                          ))}
+                        </div>
+                      </dd>
+                    </div>
+                  )}
+                </ResortKeyValueList>
+              </section>
+            )}
 
-      {
-        resort.data.season && (
-          <section class="info-panel detail-panel">
-            <h2>營業日期與時間</h2>
-            <dl class="fact-list">
-              <div>
-                <dt>雪季</dt>
-                <dd>{resort.data.season.label}</dd>
-              </div>
-              {resort.data.season.operatingPeriod && (
-                <div>
-                  <dt>期間</dt>
-                  <dd>{resort.data.season.operatingPeriod}</dd>
-                </div>
-              )}
-              {resort.data.season.hours && (
-                <div>
-                  <dt>日間</dt>
-                  <dd>{resort.data.season.hours}</dd>
-                </div>
-              )}
-              {resort.data.season.nightSkiingHours && (
-                <div>
-                  <dt>夜滑</dt>
-                  <dd>{resort.data.season.nightSkiingHours}</dd>
-                </div>
-              )}
-            </dl>
-            {resort.data.season.note && <p class="panel-note">{resort.data.season.note}</p>}
-          </section>
-        )
-      }
+            {resort.data.season && (
+              <section class="info-panel detail-panel" aria-labelledby="season-heading">
+                <h2 id="season-heading">營業日期與時間</h2>
+                <ResortKeyValueList>
+                  <div class="resort-kv-list__row">
+                    <dt>雪季</dt>
+                    <dd>{resort.data.season.label}</dd>
+                  </div>
+                  {resort.data.season.operatingPeriod && (
+                    <div class="resort-kv-list__row">
+                      <dt>期間</dt>
+                      <dd>{resort.data.season.operatingPeriod}</dd>
+                    </div>
+                  )}
+                  {resort.data.season.hours && (
+                    <div class="resort-kv-list__row">
+                      <dt>日間</dt>
+                      <dd>{resort.data.season.hours}</dd>
+                    </div>
+                  )}
+                  {resort.data.season.nightSkiingHours && (
+                    <div class="resort-kv-list__row">
+                      <dt>夜滑</dt>
+                      <dd>{resort.data.season.nightSkiingHours}</dd>
+                    </div>
+                  )}
+                </ResortKeyValueList>
+                {resort.data.season.note && <p class="panel-note">{resort.data.season.note}</p>}
+              </section>
+            )}
+          </div>
+        )}
+      </section>
 
-      {
-        hasAccessInfo && (
-          <section class="info-panel detail-panel detail-panel--wide access-panel" aria-labelledby="access-heading">
-            <div class="section-heading-row">
-              <h2 id="access-heading">交通方式</h2>
-              {resort.data.links.access && (
-                <a
-                  href={resort.data.links.access}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-analytics-resource="official_access"
-                  data-analytics-label="官方交通資訊"
-                >
-                  官方交通資訊
-                </a>
-              )}
+      {shouldShowTerrain && (
+        <section id="terrain" class="info-panel detail-panel resort-detail-section" aria-labelledby="terrain-heading">
+          <div class="section-heading-row">
+            <ResortSectionHeading section="terrain">地形雪道</ResortSectionHeading>
+            {resort.data.courses?.courseInfoPage && (
+              <a
+                href={resort.data.courses.courseInfoPage}
+                target="_blank"
+                rel="noreferrer"
+                data-analytics-resource="official_courses"
+                data-analytics-label="官方雪道資訊"
+              >
+                官方雪道資訊
+              </a>
+            )}
+          </div>
+          {hasCourseSummary && (
+            <div class="resource-section course-overview">
+              <p class="panel-note">{resort.data.courses?.summary ?? '雪道資料整理中。'}</p>
             </div>
-            <div class="access-grid">
-              {accessRoutes.map((item) => (
-                <article class="access-card">
-                  <div class="access-card__header">
-                    <div>
-                      <p class="access-card__origin">{item.origin}</p>
-                      <h3>{item.route.label}</h3>
-                    </div>
-                    {item.route.estimatedTime && (
-                      <div class="access-card__badges">
-                        <span title={item.route.estimatedTime} aria-label={item.route.estimatedTime}>
-                          {getAccessTimeLabel(item.route.estimatedTime)}
+          )}
+          {(hasElevationOverview || hasCourseDifficultyRatios) && (
+            <div
+              class:list={[
+                'resource-section',
+                'terrain-visual-row',
+                hasCourseDifficultyRatios && hasElevationOverview && 'terrain-visual-row--paired',
+              ]}
+            >
+              {hasCourseDifficultyRatios && (
+                <div class="course-difficulty-chart" aria-label={`雪道難度比例：${courseDifficultyLabel}`}>
+                  <div class="course-difficulty-chart__pie" aria-hidden="true">
+                    {courseDifficultySegments.map((segment) => (
+                      <span
+                        class={`course-difficulty-chart__slice course-difficulty-chart__slice--${segment.key}`}
+                        style={`--slice-start: ${segment.start}%; --slice-end: ${segment.end}%;`}
+                      />
+                    ))}
+                  </div>
+                  <div class="course-difficulty-chart__labels" aria-hidden="true">
+                    {courseDifficultyRatios.map((level) => (
+                      <span class={`course-difficulty-chart__label course-difficulty-chart__label--${level.key}`}>
+                        {level.label} {level.ratio}%
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {hasElevationOverview && (
+                <figure class="elevation-mountain" role="img" aria-label={`${resort.data.name.zhTw} 標高：${elevationLabel}`}>
+                  <div class="elevation-mountain__canvas">
+                    <svg class="elevation-mountain__svg" viewBox="0 0 260 160" aria-hidden="true">
+                      <polygon class="elevation-mountain__shape elevation-mountain__shape--top" points="136 26 40 148 232 148" />
+                      <polyline class="elevation-mountain__ridge" points="136 26 40 148 232 148 136 26" />
+                      <polygon class="elevation-mountain__shape elevation-mountain__shape--bottom" points="78 76 21 148 135 148" />
+                      <polyline class="elevation-mountain__ridge elevation-mountain__ridge--bottom" points="78 76 21 148 135 148 78 76" />
+                    </svg>
+                    <div class="elevation-mountain__values" aria-hidden="true">
+                      {elevation?.top !== undefined && (
+                        <span class="elevation-mountain__value elevation-mountain__value--top">
+                          {formatNumber(elevation.top)}m
                         </span>
-                      </div>
+                      )}
+                      {elevation?.bottom !== undefined && (
+                        <span class="elevation-mountain__value elevation-mountain__value--bottom">
+                          {formatNumber(elevation.bottom)}m
+                        </span>
+                      )}
+                    </div>
+                    {verticalDrop !== undefined && (
+                      <figcaption class="elevation-mountain__drop">落差 {formatNumber(verticalDrop)}m</figcaption>
                     )}
                   </div>
-                  <ol class="access-steps">
-                    {item.route.steps.map((step) => (
-                      <li>{step}</li>
+                </figure>
+              )}
+            </div>
+          )}
+          {resort.data.courses?.courseInfoPage && (
+            <div class="resource-section resource-detail-actions">
+              <a
+                class="text-link resource-detail-link"
+                href={withBasePath(`/resorts/${resort.id}/courses/`)}
+                data-analytics-select="resort_courses"
+                data-select-id={resort.id}
+                data-source-area="resort_detail"
+              >
+                雪道詳細資訊
+              </a>
+            </div>
+          )}
+          {resort.data.trailMaps && resort.data.trailMaps.length > 0 && (
+            <div class="resource-section">
+              <ul class="resource-list">
+                {resort.data.trailMaps.map((map) => (
+                  <li>
+                    <div>
+                      <a
+                        href={map.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        data-analytics-resource="trail_map"
+                        data-analytics-label={map.label}
+                        data-analytics-note={[map.sourceLabel, map.season].filter(Boolean).join(' / ')}
+                      >
+                        {map.label}
+                      </a>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </section>
+      )}
+
+      {hasAccessInfo && (
+        <section id="access" class="info-panel detail-panel resort-detail-section" aria-labelledby="access-heading">
+          <div class="section-heading-row">
+            <ResortSectionHeading section="access">交通</ResortSectionHeading>
+            {resort.data.links.access && (
+              <a
+                href={resort.data.links.access}
+                target="_blank"
+                rel="noreferrer"
+                data-analytics-resource="official_access"
+                data-analytics-label="官方交通資訊"
+              >
+                官方交通資訊
+              </a>
+            )}
+          </div>
+          <div class="access-grid">
+            {accessRoutes.map((item) => (
+              <article class="access-card">
+                <div class="access-card__header">
+                  <div>
+                    <p class="access-card__origin">{item.origin}</p>
+                    <h3>{item.route.label}</h3>
+                  </div>
+                  {item.route.estimatedTime && (
+                    <div class="access-card__badges">
+                      <span title={item.route.estimatedTime} aria-label={item.route.estimatedTime}>
+                        {getAccessTimeLabel(item.route.estimatedTime)}
+                      </span>
+                    </div>
+                  )}
+                </div>
+                <ol class="access-steps">
+                  {item.route.steps.map((step) => (
+                    <li>{step}</li>
+                  ))}
+                </ol>
+                {item.route.note && <p class="access-card__note">{item.route.note}</p>}
+              </article>
+            ))}
+            {carAccess && (
+              <article class="access-card">
+                <div class="access-card__header">
+                  <div>
+                    <p class="access-card__origin">自駕</p>
+                    <h3>開車前往</h3>
+                  </div>
+                  <div class="access-card__badges">
+                    <span>{carAccess.recommended ? '建議自駕' : '大眾運輸優先'}</span>
+                    <span>{carAccess.snowTireRequired ? '需雪胎／雪鏈' : '依路況準備防滑裝備'}</span>
+                  </div>
+                </div>
+                {carAccess.note && <p class="access-card__note">{carAccess.note}</p>}
+              </article>
+            )}
+          </div>
+          {hasAccessRjOpinion && <RjOpinion text={accessRjOpinion!} />}
+        </section>
+      )}
+
+      {shouldShowTickets && resort.data.tickets && (
+        <section
+          id="tickets"
+          class="info-panel detail-panel resort-detail-section"
+          aria-labelledby="tickets-heading"
+          data-tickets-section
+          data-has-ticket-plans={hasTicketPlans ? 'true' : 'false'}
+        >
+          <div class="section-heading-row">
+            <ResortSectionHeading section="tickets">票券</ResortSectionHeading>
+            {resort.data.tickets.source && (
+              <a
+                href={resort.data.tickets.source}
+                target="_blank"
+                rel="noreferrer"
+                data-analytics-resource="ticket_price"
+                data-analytics-label="官方票價"
+                data-analytics-note={resort.data.tickets.note}
+              >
+                官方票價
+              </a>
+            )}
+          </div>
+          {resort.data.tickets.note && <p class="panel-note">{resort.data.tickets.note}</p>}
+          {resort.data.tickets.plans && (
+            <div class="ticket-grid">
+              {resort.data.tickets.plans.map((plan) => (
+                <article class="ticket-card">
+                  <h3>{plan.name}</h3>
+                  <ul class="ticket-card__prices">
+                    {plan.priceLines.map((priceLine) => (
+                      <li>{priceLine}</li>
                     ))}
-                  </ol>
-                  {item.route.note && <p class="access-card__note">{item.route.note}</p>}
+                  </ul>
+                  {plan.note && <small>{plan.note}</small>}
                 </article>
               ))}
-              {carAccess && (
-                <article class="access-card">
-                  <div class="access-card__header">
+            </div>
+          )}
+          {availableEarlyBirds.length > 0 && (
+            <div class="resource-section ticket-search-resource" data-early-bird-section={earlyBirdLimit}>
+              <h3>早鳥票</h3>
+              <ul class="resource-list" id="early-bird-list">
+                {availableEarlyBirds.map((earlyBird, index) => (
+                  <li data-early-bird-until={earlyBird.deadline} hidden={index >= earlyBirdLimit}>
                     <div>
-                      <p class="access-card__origin">自駕</p>
-                      <h3>開車前往</h3>
+                      <a href={earlyBird.url} target="_blank" rel="noreferrer">
+                        {earlyBird.name}
+                      </a>
+                      <span>期限：{earlyBird.deadline.replaceAll('-', '/')}</span>
                     </div>
-                    <div class="access-card__badges">
-                      <span>{carAccess.recommended ? '建議自駕' : '大眾運輸優先'}</span>
-                      <span>{carAccess.snowTireRequired ? '需雪胎／雪鏈' : '依路況準備防滑裝備'}</span>
-                    </div>
-                  </div>
-                  {carAccess.note && <p class="access-card__note">{carAccess.note}</p>}
-                </article>
-              )}
-            </div>
-            {hasAccessRjOpinion && <RjOpinion text={accessRjOpinion!} />}
-          </section>
-        )
-      }
-
-      {
-        resort.data.tickets && (resort.data.tickets.plans?.length || availableEarlyBirds.length > 0) && (
-          <section class="info-panel detail-panel detail-panel--wide">
-            <div class="section-heading-row">
-              <h2>票種</h2>
-              {resort.data.tickets.source && (
-                <a
-                  href={resort.data.tickets.source}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-analytics-resource="ticket_price"
-                  data-analytics-label="官方票價"
-                  data-analytics-note={resort.data.tickets.note}
-                >
-                  官方票價
-                </a>
-              )}
-            </div>
-            {resort.data.tickets.note && <p class="panel-note">{resort.data.tickets.note}</p>}
-            {resort.data.tickets.plans && (
-              <div class="ticket-grid">
-                {resort.data.tickets.plans.map((plan) => (
-                  <article class="ticket-card">
-                    <h3>{plan.name}</h3>
-                    <ul class="ticket-card__prices">
-                      {plan.priceLines.map((priceLine) => (
-                        <li>{priceLine}</li>
-                      ))}
-                    </ul>
-                    {plan.note && <small>{plan.note}</small>}
-                  </article>
+                  </li>
                 ))}
-              </div>
-            )}
-            {availableEarlyBirds.length > 0 && (
-              <div class="resource-section ticket-search-resource" data-early-bird-section={earlyBirdLimit}>
-                <h3>早鳥票</h3>
-                <ul class="resource-list" id="early-bird-list">
-                  {availableEarlyBirds.map((earlyBird, index) => (
-                    <li data-early-bird-until={earlyBird.deadline} hidden={index >= earlyBirdLimit}>
-                      <div>
-                        <a href={earlyBird.url} target="_blank" rel="noreferrer">
-                          {earlyBird.name}
-                        </a>
-                        <span>期限：{earlyBird.deadline.replaceAll('-', '/')}</span>
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-                {availableEarlyBirds.length > earlyBirdLimit && (
-                  <button
-                    type="button"
-                    class="collapsible-link-list__toggle"
-                    data-early-bird-toggle
-                    aria-controls="early-bird-list"
-                    aria-expanded="false"
-                  >
-                    展開其餘 {availableEarlyBirds.length - earlyBirdLimit} 筆
-                  </button>
-                )}
-              </div>
-            )}
-          </section>
-        )
-      }
-
-      {
-        ((resort.data.trailMaps && resort.data.trailMaps.length > 0) ||
-          resort.data.courses?.courseInfoPage ||
-          hasCourseSummary ||
-          hasElevationOverview) && (
-          <section class="info-panel detail-panel detail-panel--wide">
-            <div class="section-heading-row">
-              <h2>雪道與地形資訊</h2>
-              {resort.data.courses?.courseInfoPage && (
-                <a
-                  href={resort.data.courses.courseInfoPage}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-analytics-resource="official_courses"
-                  data-analytics-label="官方雪道資訊"
+              </ul>
+              {availableEarlyBirds.length > earlyBirdLimit && (
+                <button
+                  type="button"
+                  class="collapsible-link-list__toggle"
+                  data-early-bird-toggle
+                  aria-controls="early-bird-list"
+                  aria-expanded="false"
                 >
-                  官方雪道資訊
-                </a>
+                  展開其餘 {availableEarlyBirds.length - earlyBirdLimit} 筆
+                </button>
               )}
             </div>
-            {hasCourseSummary && (
-              <div class="resource-section course-overview">
-                <p class="panel-note">{resort.data.courses?.summary ?? '雪道資料整理中。'}</p>
+          )}
+        </section>
+      )}
+
+      {snowWeather && shouldShowSnowWeather && (
+        <section id="weather" class="info-panel detail-panel resort-detail-section" aria-labelledby="weather-heading">
+          <ResortSectionHeading section="weather">天氣</ResortSectionHeading>
+          {hasSnowDepth && (
+            <div class="weather-depth">
+              <ResortWeatherIcon iconKey="snowflake" />
+              <div>
+                <span class="weather-depth__label">積雪量</span>
+                <strong class="weather-depth__value">
+                  {snowDepthParts ? <>{snowDepthParts[1]} <small>{snowDepthParts[2]}</small></> : snowDepth}
+                </strong>
               </div>
-            )}
-            {(hasElevationOverview || hasCourseDifficultyRatios) && (
-              <div
-                class:list={[
-                  'resource-section',
-                  'terrain-visual-row',
-                  hasCourseDifficultyRatios && hasElevationOverview && 'terrain-visual-row--paired',
-                ]}
-              >
-                {hasCourseDifficultyRatios && (
-                  <div class="course-difficulty-chart" aria-label={`雪道難度比例：${courseDifficultyLabel}`}>
-                    <div class="course-difficulty-chart__pie" aria-hidden="true">
-                      {courseDifficultySegments.map((segment) => (
-                        <span
-                          class={`course-difficulty-chart__slice course-difficulty-chart__slice--${segment.key}`}
-                          style={`--slice-start: ${segment.start}%; --slice-end: ${segment.end}%;`}
-                        />
-                      ))}
-                    </div>
-                    <div class="course-difficulty-chart__labels" aria-hidden="true">
-                      {courseDifficultyRatios.map((level) => (
-                        <span class={`course-difficulty-chart__label course-difficulty-chart__label--${level.key}`}>
-                          {level.label} {level.ratio}%
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                )}
-                {hasElevationOverview && (
-                  <figure class="elevation-mountain" role="img" aria-label={`${resort.data.name.zhTw} 標高：${elevationLabel}`}>
-                    <div class="elevation-mountain__canvas">
-                      <svg class="elevation-mountain__svg" viewBox="0 0 260 160" aria-hidden="true">
-                        <polygon class="elevation-mountain__shape elevation-mountain__shape--top" points="136 26 40 148 232 148" />
-                        <polyline class="elevation-mountain__ridge" points="136 26 40 148 232 148 136 26" />
-                        <polygon class="elevation-mountain__shape elevation-mountain__shape--bottom" points="78 76 21 148 135 148" />
-                        <polyline class="elevation-mountain__ridge elevation-mountain__ridge--bottom" points="78 76 21 148 135 148 78 76" />
-                      </svg>
-                      <div class="elevation-mountain__values" aria-hidden="true">
-                        {elevation?.top !== undefined && (
-                          <span class="elevation-mountain__value elevation-mountain__value--top">
-                            {formatNumber(elevation.top)}m
-                          </span>
-                        )}
-                        {elevation?.bottom !== undefined && (
-                          <span class="elevation-mountain__value elevation-mountain__value--bottom">
-                            {formatNumber(elevation.bottom)}m
-                          </span>
-                        )}
+            </div>
+          )}
+          {hasWeatherForecast && (
+            <div class="weather-forecast-scroll" role="region" aria-label="每日天氣預報" tabindex="0">
+              <ul class="weather-forecast" role="list">
+                {snowWeatherForecast.map((day) => {
+                  const calendarDate = getForecastCalendarDate(day.date, snowWeather.updatedAt)
+                  const DateLabel = calendarDate ? 'time' : 'span'
+                  const [, dateLabel, weekday] = day.date.match(/^(.+?)\s*([（(].+[）)])$/) ?? []
+                  return (
+                    <li class="weather-day">
+                      <DateLabel class="weather-day__date" datetime={calendarDate} data-forecast-date={calendarDate}>
+                        {dateLabel ?? day.date}
+                        {weekday && <small>{weekday}</small>}
+                      </DateLabel>
+                      <div class="weather-day__condition">
+                        <ResortWeatherIcon iconKey={getWeatherIconKey(day.weather)} />
+                        <span>{day.weather}</span>
                       </div>
-                      {verticalDrop !== undefined && <figcaption class="elevation-mountain__drop">落差 {formatNumber(verticalDrop)}m</figcaption>}
-                    </div>
-                  </figure>
-                )}
-              </div>
-            )}
-            {resort.data.courses?.courseInfoPage && (
-              <div class="resource-section resource-detail-actions">
-                <a
-                  class="text-link resource-detail-link"
-                  href={withBasePath(`/resorts/${resort.id}/courses/`)}
-                  data-analytics-select="resort_courses"
-                  data-select-id={resort.id}
-                  data-source-area="resort_detail"
-                >
-                  雪道詳細資訊
-                </a>
-              </div>
-            )}
-            {resort.data.trailMaps && resort.data.trailMaps.length > 0 && (
-              <div class="resource-section">
-                <ul class="resource-list">
-                  {resort.data.trailMaps.map((map) => (
-                    <li>
-                      <div>
-                        <a
-                          href={map.url}
-                          target="_blank"
-                          rel="noreferrer"
-                          data-analytics-resource="trail_map"
-                          data-analytics-label={map.label}
-                          data-analytics-note={[map.sourceLabel, map.season].filter(Boolean).join(' / ')}
-                        >
-                          {map.label}
-                        </a>
+                      <div class="weather-day__temperatures">
+                        <span><span class="sr-only">最高溫 </span>{String(day.high).replace(/°C$/i, '°')}</span>
+                        <span aria-hidden="true">/</span>
+                        <span class="weather-day__low"><span class="sr-only">最低溫 </span>{String(day.low).replace(/°C$/i, '°')}</span>
+                      </div>
+                      <div class="weather-day__snow">
+                        <ResortWeatherIcon iconKey="snowflake" />
+                        <span class="sr-only">預估降雪量 </span>
+                        {day.snowfallCm === undefined ? (
+                          <><span aria-hidden="true">—</span><span class="sr-only">無資料</span></>
+                        ) : <span>{day.snowfallCm} cm</span>}
                       </div>
                     </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-          </section>
-        )
-      }
+                  )
+                })}
+              </ul>
+            </div>
+          )}
+          {snowWeather.updatedAt && <p class="weather-updated">更新時間：{snowWeather.updatedAt}</p>}
+          <p class="resource-provider">
+            資料來源：
+            <a
+              href={snowWeather.url}
+              target="_blank"
+              rel="noreferrer"
+              data-analytics-resource="snow_weather"
+              data-analytics-label={snowWeather.provider ?? snowWeather.title}
+              data-analytics-note={snowWeather.note}
+            >
+              {snowWeather.provider ?? snowWeather.title}
+            </a>
+          </p>
+        </section>
+      )}
 
-      {
-        snowWeather && shouldShowSnowWeather && (
-          <section class="info-panel detail-panel detail-panel--wide snow-weather-panel">
-            <h2>雪況天氣</h2>
-            <>
-              {hasSnowDepth && (
-                <div class="weather-summary">
-                  <div>
-                    <span>積雪量</span>
-                    <strong>{snowWeather.snowDepth}</strong>
-                  </div>
-                </div>
-              )}
-              {hasWeatherForecast && (
-                <div class="weather-table-wrap" aria-label={`${resort.data.name.zhTw} 一週天氣與預測降雪量`}>
-                  <table class="weather-table">
-                    <tbody>
-                      <tr>
-                        <th scope="col">日期</th>
-                        {snowWeatherForecast.map((day) => (
-                          <th scope="col">{day.date}</th>
-                        ))}
-                      </tr>
-                      <tr>
-                        <th scope="row">天氣</th>
-                        {snowWeatherForecast.map((day) => (
-                          <td>{day.weather}</td>
-                        ))}
-                      </tr>
-                      <tr>
-                        <th scope="row">最高溫</th>
-                        {snowWeatherForecast.map((day) => (
-                          <td>{day.high}</td>
-                        ))}
-                      </tr>
-                      <tr>
-                        <th scope="row">最低溫</th>
-                        {snowWeatherForecast.map((day) => (
-                          <td>{day.low}</td>
-                        ))}
-                      </tr>
-                      <tr class="weather-snowfall-row">
-                        <th scope="row" title="預測新增降雪量（公分）" aria-label="預測新增降雪量（公分）">降雪量</th>
-                        {snowWeatherForecast.map((day) => (
-                          <td>{day.snowfallCm === undefined ? '—' : `${day.snowfallCm} cm`}</td>
-                        ))}
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-              )}
-              {snowWeather.updatedAt && (
-                <p class="weather-updated">更新時間：{snowWeather.updatedAt}</p>
-              )}
-              <p class="resource-provider">
-                資料來源：
-                <a
-                  href={snowWeather.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-analytics-resource="snow_weather"
-                  data-analytics-label={snowWeather.provider ?? snowWeather.title}
-                  data-analytics-note={snowWeather.note}
-                >
-                  {snowWeather.provider ?? snowWeather.title}
-                </a>
-              </p>
-            </>
-          </section>
-        )
-      }
-
-      {
-        (hasLodgingRecommendations || nearbyLodgingUrl) && (
-          <section class="info-panel detail-panel detail-panel--wide external-content-panel">
-            <h2>住宿推薦</h2>
-            {hasLodgingRecommendations && <ul class="link-list link-list--with-notes">
+      {shouldShowLodging && (
+        <section id="lodging" class="info-panel detail-panel resort-detail-section" aria-labelledby="lodging-heading">
+          <ResortSectionHeading section="lodging">住宿</ResortSectionHeading>
+          {hasLodgingRecommendations && (
+            <ul class="link-list link-list--with-notes">
               {resort.data.lodgingRecommendations?.map((lodging) => (
                 <li class="link-list__item">
                   <a
@@ -962,48 +945,121 @@ const resortStructuredData = [
                   {lodging.rjOpinion && <RjOpinion text={lodging.rjOpinion} compact />}
                 </li>
               ))}
-            </ul>}
-            {nearbyLodgingUrl && (
-              <div class="resource-section lodging-search-resource">
-                <ul class="resource-list">
-                  <li>
-                    <div>
-                      <a href={nearbyLodgingUrl} target="_blank" rel="noreferrer">
-                        搜尋 {resort.data.name.zhTw} 附近住宿
-                      </a>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-            )}
-          </section>
-        )
+            </ul>
+          )}
+          {nearbyLodgingUrl && (
+            <div class="resource-section lodging-search-resource">
+              <ul class="resource-list">
+                <li>
+                  <div>
+                    <a href={nearbyLodgingUrl} target="_blank" rel="noreferrer">
+                      搜尋 {resort.data.name.zhTw} 附近住宿
+                    </a>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          )}
+        </section>
+      )}
+
+      {hasExternalContent && (
+        <section id="more" class="info-panel detail-panel resort-detail-section" aria-labelledby="more-heading">
+          <ResortSectionHeading section="more">其他</ResortSectionHeading>
+          {resort.data.externalContent?.blogs && resort.data.externalContent.blogs.length > 0 && (
+            <CollapsibleLinkList
+              title="遊記"
+              items={resort.data.externalContent.blogs}
+              analyticsResource="blog"
+            />
+          )}
+          {resort.data.externalContent?.vlogs && resort.data.externalContent.vlogs.length > 0 && (
+            <CollapsibleLinkList
+              title="影片"
+              items={resort.data.externalContent.vlogs}
+              analyticsResource="vlog"
+            />
+          )}
+        </section>
+      )}
+    </div>
+    </div>
+  </main>
+
+  {externalGuide && (
+    <aside class="external-guide-card" aria-labelledby="external-guide-title" data-external-guide>
+      <button class="external-guide-card__close" type="button" aria-label="關閉深度指南推薦" data-external-guide-close>
+        <span aria-hidden="true">×</span>
+      </button>
+      <div class="external-guide-card__content">
+        <h2 id="external-guide-title">{externalGuide.title}</h2>
+      </div>
+      <a
+        class="external-guide-card__link"
+        href={externalGuide.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-analytics-deep-guide
+        data-analytics-guide-title={externalGuide.title}
+      >
+        前往 JapowDB 查看深度指南 <span aria-hidden="true">↗</span>
+      </a>
+    </aside>
+  )}
+
+  {externalGuide && (
+    <script>
+      const initExternalGuide = () => {
+        const guide = document.querySelector<HTMLElement>('[data-external-guide]')
+        const closeButton = guide?.querySelector<HTMLButtonElement>('[data-external-guide-close]')
+        const backToTopButton = document.querySelector<HTMLButtonElement>('[data-back-to-top]')
+
+        if (!guide || !closeButton || !backToTopButton || guide.dataset.initialized === 'true') return
+
+        guide.dataset.initialized = 'true'
+        const syncBackToTopOffset = () => {
+          guide.classList.toggle('external-guide-card--with-back-to-top', !backToTopButton.hidden)
+        }
+
+        const observer = new MutationObserver(syncBackToTopOffset)
+        observer.observe(backToTopButton, { attributes: true, attributeFilter: ['class', 'hidden'] })
+        syncBackToTopOffset()
+
+        closeButton.addEventListener('click', () => {
+          guide.hidden = true
+          observer.disconnect()
+        })
       }
 
-      {
-        hasExternalContent && (
-          <section class="info-panel detail-panel detail-panel--wide external-content-panel">
-            <h2>其他資訊</h2>
-            {resort.data.externalContent?.blogs && resort.data.externalContent.blogs.length > 0 && (
-              <CollapsibleLinkList
-                title="遊記"
-                items={resort.data.externalContent.blogs}
-                analyticsResource="blog"
-              />
-            )}
-            {resort.data.externalContent?.vlogs && resort.data.externalContent.vlogs.length > 0 && (
-              <CollapsibleLinkList
-                title="影片"
-                items={resort.data.externalContent.vlogs}
-                analyticsResource="vlog"
-              />
-            )}
-          </section>
-        )
-      }
-    </section>
-  </main>
+      document.addEventListener('astro:page-load', initExternalGuide)
+      initExternalGuide()
+    </script>
+  )}
+
   <script>
+    const japanDate = new Intl.DateTimeFormat('sv-SE', {
+      timeZone: 'Asia/Tokyo',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    })
+
+    function highlightTodayForecast() {
+      const today = japanDate.format(new Date())
+      document.querySelectorAll<HTMLElement>('[data-forecast-date]').forEach((date) => {
+        if (date.dataset.forecastDate === today) {
+          date.setAttribute('aria-current', 'date')
+        } else {
+          date.removeAttribute('aria-current')
+        }
+      })
+    }
+
+    highlightTodayForecast()
+    document.addEventListener('astro:page-load', highlightTodayForecast)
+    document.addEventListener('visibilitychange', highlightTodayForecast)
+    window.addEventListener('pageshow', highlightTodayForecast)
+
     const todayInTaiwan = new Intl.DateTimeFormat('sv-SE', {
       timeZone: 'Asia/Taipei',
       year: 'numeric',
@@ -1023,7 +1079,16 @@ const resortStructuredData = [
       })
 
       if (availableItems.length === 0) {
+        const ticketsSection = section.closest<HTMLElement>('[data-tickets-section]')
         section.remove()
+        if (ticketsSection && ticketsSection.dataset.hasTicketPlans !== 'true') {
+          ticketsSection.remove()
+          const navItem = document.querySelector<HTMLElement>('[data-nav-item-for="tickets"]')
+          if (navItem) navItem.hidden = true
+          document
+            .querySelector<HTMLElement>('[data-resort-section-nav]')
+            ?.dispatchEvent(new CustomEvent('resort-nav:sync'))
+        }
         return
       }
 

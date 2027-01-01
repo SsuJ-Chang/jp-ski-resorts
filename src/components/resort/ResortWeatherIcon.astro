@@ -1,0 +1,130 @@
+---
+import type { WeatherIconKey } from '../../utils/resortDetail'
+
+type Props = {
+  iconKey: WeatherIconKey | 'snowflake'
+}
+
+const { iconKey } = Astro.props
+---
+
+<span class={`weather-icon weather-icon--${iconKey}`} aria-hidden="true">
+  <svg viewBox="0 0 24 24" focusable="false">
+    {iconKey === 'snowflake' && (
+      <path
+        class="weather-icon__snow"
+        d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3m-6 16 3-3 3 3M3.57 10.6l4.1-1.1-1.1-4.1m10.86 13.2-1.1-4.1 4.1-1.1M6.57 18.6l1.1-4.1-4.1-1.1m16.86-2.8-4.1-1.1 1.1-4.1"
+      />
+    )}
+    {iconKey === 'sun' && (
+      <>
+        <circle cx="12" cy="12" r="4.2" class="weather-icon__sun" />
+        <path
+          class="weather-icon__sun"
+          d="M12 2.8v2.1M12 19.1v2.1M2.8 12h2.1M19.1 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5 17 7M7 17l-1.5 1.5"
+        />
+      </>
+    )}
+
+    {(iconKey === 'sun-cloud' || iconKey === 'cloud-sun') && (
+      <>
+        <circle cx={iconKey === 'sun-cloud' ? '8.5' : '15.5'} cy="8.5" r="3" class="weather-icon__sun" />
+        <path
+          class="weather-icon__sun"
+          d={
+            iconKey === 'sun-cloud'
+              ? 'M8.5 3.1v1.4M3.1 8.5h1.4M4.7 4.7l1 1M12.3 4.7l-1 1'
+              : 'M15.5 3.1v1.4M20.9 8.5h-1.4M19.3 4.7l-1 1M11.7 4.7l1 1'
+          }
+        />
+        <path
+          class="weather-icon__cloud"
+          d="M7.8 18.2h8.6a3.4 3.4 0 0 0 .3-6.8 4.4 4.4 0 0 0-8.4-1 3.1 3.1 0 0 0-.5 6.2Z"
+        />
+      </>
+    )}
+
+    {iconKey === 'cloud' && (
+      <path
+        class="weather-icon__cloud"
+        d="M6.8 17.6h10.4a3.6 3.6 0 0 0 .4-7.2 4.8 4.8 0 0 0-9.2-1.2 3.3 3.3 0 0 0-1.6 6.4Z"
+      />
+    )}
+
+    {iconKey === 'snow' && (
+      <>
+        <path class="weather-icon__snow" d="M12 4v16M5.1 8l13.8 8M5.1 16 18.9 8" />
+        <path class="weather-icon__snow" d="m12 4-1.8 1.8M12 4l1.8 1.8M12 20l-1.8-1.8M12 20l1.8-1.8" />
+      </>
+    )}
+
+    {iconKey === 'snow-heavy' && (
+      <>
+        <path
+          class="weather-icon__cloud"
+          d="M6.6 13.6h10.8a3.2 3.2 0 0 0 .3-6.4 4.3 4.3 0 0 0-8.2-1.1 2.9 2.9 0 0 0-2.9 5.5Z"
+        />
+        <path
+          class="weather-icon__snow"
+          d="M8 16.5v4M6 18.5h4M12 15.5v4M10 17.5h4M16 16.5v4M14 18.5h4"
+        />
+      </>
+    )}
+
+    {iconKey === 'snow-cloud' && (
+      <>
+        <path
+          class="weather-icon__cloud"
+          d="M6.8 14.2h10.4a3.2 3.2 0 0 0 .3-6.4 4.3 4.3 0 0 0-8.2-1.1 2.9 2.9 0 0 0-2.5 5.5Z"
+        />
+        <path
+          class="weather-icon__snow"
+          d="M9.2 17.3v3.2M7.6 18.9h3.2M14.8 16.9v3.2M13.2 18.5h3.2"
+        />
+      </>
+    )}
+
+    {iconKey === 'sun-snow' && (
+      <>
+        <circle cx="8.5" cy="8.2" r="2.8" class="weather-icon__sun" />
+        <path class="weather-icon__sun" d="M8.5 3.2v1.3M3.5 8.2h1.3M5 4.7l.9.9M12 4.7l-.9.9" />
+        <path
+          class="weather-icon__cloud"
+          d="M8.2 15.4h8.2a2.9 2.9 0 0 0 .2-5.8 3.9 3.9 0 0 0-7.4-.9 2.6 2.6 0 0 0-1 5Z"
+        />
+        <path
+          class="weather-icon__snow"
+          d="M10.4 17.6v3M8.9 19.1h3M15.2 17.6v3M13.7 19.1h3"
+        />
+      </>
+    )}
+
+    {iconKey === 'snow-rain' && (
+      <>
+        <path
+          class="weather-icon__cloud"
+          d="M6.8 14h10.4a3.1 3.1 0 0 0 .3-6.2 4.2 4.2 0 0 0-8.1-1 2.8 2.8 0 0 0-2.6 5.2Z"
+        />
+        <path class="weather-icon__rain" d="m9.4 16.6-1 3.2" />
+        <path class="weather-icon__snow" d="M14.8 16.6v3.4M13.1 18.3h3.4" />
+      </>
+    )}
+
+    {iconKey === 'rain' && (
+      <>
+        <path
+          class="weather-icon__cloud"
+          d="M6.8 14.2h10.4a3.2 3.2 0 0 0 .3-6.4 4.3 4.3 0 0 0-8.2-1.1 2.9 2.9 0 0 0-2.5 5.5Z"
+        />
+        <path class="weather-icon__rain" d="m9 16.8-1 3.4M13.2 16.8l-1 3.4M17 16.8l-1 3.4" />
+      </>
+    )}
+
+    {iconKey === 'fallback' && (
+      <path
+        class="weather-icon__cloud"
+        d="M6.8 16.8h10.4a3.4 3.4 0 0 0 .4-6.8 4.6 4.6 0 0 0-8.8-1.1 3.1 3.1 0 0 0-2 5.9Z"
+      />
+    )}
+  </svg>
+</span>

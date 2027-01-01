@@ -213,12 +213,13 @@ const applyResultOrder = (resultsBlock: HTMLElement | null, results: ResortSearc
   }
 }
 
+const resultsBlock = document.querySelector<HTMLElement>('[data-resort-results]')
+const resortCards = Array.from(resultsBlock?.querySelectorAll<ResortCard>('[data-resort-card]') ?? [])
+const searchIndex = buildResortSearchIndex(resortCards)
+const countElement = document.querySelector<HTMLElement>('[data-resort-result-count]')
+
 const applyResortFilters = () => {
   const startedAt = performance.now()
-  const resultsBlock = document.querySelector<HTMLElement>('[data-resort-results]')
-  const resortCards = Array.from(document.querySelectorAll<ResortCard>('[data-resort-card]'))
-  const searchIndex = buildResortSearchIndex(resortCards)
-  const countElement = document.querySelector<HTMLElement>('[data-resort-result-count]')
   const params = new URLSearchParams(window.location.search)
   const query = params.get('q') ?? ''
   const queryTokens = splitSearchTokens(query)
@@ -254,3 +255,5 @@ const applyResortFilters = () => {
 }
 
 applyResortFilters()
+window.addEventListener('resort-filters:change', applyResortFilters)
+window.addEventListener('popstate', applyResortFilters)

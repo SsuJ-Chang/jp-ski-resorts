@@ -1,0 +1,201 @@
+---
+export type ResortSectionNavItem = {
+  id: string
+  label: string
+}
+
+type Props = {
+  sections: ReadonlyArray<ResortSectionNavItem>
+  label?: string
+}
+
+const { sections, label = '雪場頁面章節導覽' } = Astro.props
+---
+
+{
+  sections.length > 1 && (
+    <nav class="resort-section-nav" aria-label={label} data-resort-section-nav>
+      <ul class="resort-section-nav__list">
+        {sections.map((section, index) => (
+          <li class="resort-section-nav__item" data-nav-item-for={section.id}>
+            <a
+              class:list={[
+                'resort-section-nav__link',
+                index === 0 && 'resort-section-nav__link--active',
+              ]}
+              href={`#${section.id}`}
+              data-section-nav-link={section.id}
+              aria-current={index === 0 ? 'location' : undefined}
+            >
+              {section.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <canvas class="resort-section-nav__snow" data-resort-nav-snow aria-hidden="true"></canvas>
+    </nav>
+  )
+}
+
+<script>
+  const initResortSectionNav = () => {
+    const nav = document.querySelector<HTMLElement>('[data-resort-section-nav]')
+    if (!nav || nav.dataset.initialized === 'true') return
+
+    const links = Array.from(nav.querySelectorAll<HTMLAnchorElement>('[data-section-nav-link]'))
+    if (links.length === 0) return
+
+    nav.dataset.initialized = 'true'
+    const header = document.querySelector<HTMLElement>('.site-header')
+    const rootStyle = document.documentElement.style
+
+    const syncBackground = () => {
+      if (nav.hidden) return
+      const page = document.body.getBoundingClientRect()
+      const bar = nav.getBoundingClientRect()
+      // Paint the same gradient at its full page size and offset it to the sticky bar.
+      nav.style.setProperty('--resort-nav-background-size', `${page.width}px ${page.height}px`)
+      nav.style.setProperty('--resort-nav-background-position', `${page.left - bar.left}px ${page.top - bar.top}px`)
+    }
+
+    const syncStickyOffsets = () => {
+      if (header) {
+        const headerHeight = Math.ceil(header.getBoundingClientRect().height)
+        if (headerHeight > 0) rootStyle.setProperty('--site-header-height', `${headerHeight}px`)
+      }
+      const navHeight = Math.ceil(nav.getBoundingClientRect().height)
+      if (navHeight > 0) rootStyle.setProperty('--resort-nav-height', `${navHeight}px`)
+      syncBackground()
+    }
+
+    syncStickyOffsets()
+    if (typeof ResizeObserver !== 'undefined') {
+      const resizeObserver = new ResizeObserver(syncStickyOffsets)
+      if (header) resizeObserver.observe(header)
+      resizeObserver.observe(nav)
+      resizeObserver.observe(document.body)
+    } else {
+      window.addEventListener('resize', syncStickyOffsets, { passive: true })
+    }
+
+    const getVisibleEntries = () =>
+      links
+        .filter((link) => {
+          const item = link.closest<HTMLElement>('[data-nav-item-for]')
+          return Boolean(item && !item.hidden)
+        })
+        .map((link) => {
+          const id = link.dataset.sectionNavLink
+          const section = id ? document.getElementById(id) : null
+          return section ? { id: id!, link, section } : null
+        })
+        .filter((entry): entry is NonNullable<typeof entry> => entry !== null)
+
+    let activeId = links[0].dataset.sectionNavLink ?? ''
+    const setActive = (id: string) => {
+      if (!id || id === activeId) return
+      activeId = id
+
+      for (const link of links) {
+        const isCurrent = link.dataset.sectionNavLink === id
+        link.classList.toggle('resort-section-nav__link--active', isCurrent)
+        if (isCurrent) {
+          link.setAttribute('aria-current', 'location')
+        } else {
+          link.removeAttribute('aria-current')
+        }
+      }
+    }
+
+    let rafId = 0
+    let isClickLocked = false
+    const syncActiveFromScroll = () => {
+      rafId = 0
+      syncBackground()
+      if (isClickLocked) return
+      const entries = getVisibleEntries()
+      if (entries.length === 0) return
+
+      const headerHeight = Number.parseFloat(rootStyle.getPropertyValue('--site-header-height')) || 64
+      const navHeight = Number.parseFloat(rootStyle.getPropertyValue('--resort-nav-height')) || 48
+      const activationLine = headerHeight + navHeight + 32
+
+      const nearBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24
+      if (nearBottom) {
+        setActive(entries[entries.length - 1].id)
+        return
+      }
+
+      let current = entries[0]
+      for (const entry of entries) {
+        if (entry.section.getBoundingClientRect().top <= activationLine) {
+          current = entry
+        } else {
+          break
+        }
+      }
+      setActive(current.id)
+    }
+
+    const requestSync = () => {
+      if (rafId) return
+      rafId = window.requestAnimationFrame(syncActiveFromScroll)
+    }
+
+    const hasVisibleSection = (id: string) =>
+      getVisibleEntries().some((entry) => entry.id === id)
+
+    const syncVisibilityAndActive = () => {
+      const remaining = getVisibleEntries()
+      if (remaining.length <= 1) {
+        nav.hidden = true
+        rootStyle.setProperty('--resort-nav-height', '0px')
+        return false
+      }
+      nav.hidden = false
+      syncStickyOffsets()
+      syncActiveFromScroll()
+      return true
+    }
+
+    let clickLockTimer = 0
+    for (const link of links) {
+      link.addEventListener('click', () => {
+        const id = link.dataset.sectionNavLink
+        if (!id || !hasVisibleSection(id)) return
+        isClickLocked = true
+        setActive(id)
+        window.clearTimeout(clickLockTimer)
+        clickLockTimer = window.setTimeout(() => {
+          isClickLocked = false
+          requestSync()
+        }, 450)
+      })
+    }
+
+    window.addEventListener('scroll', requestSync, { passive: true })
+    window.addEventListener('resize', requestSync, { passive: true })
+    window.addEventListener('hashchange', () => {
+      const hashId = window.location.hash.replace(/^#/, '')
+      if (hashId && hasVisibleSection(hashId)) {
+        setActive(hashId)
+      }
+    })
+
+    // Expose hook so client-side cleanup (e.g., expired early-bird removal) can hide dead nav items.
+    nav.addEventListener('resort-nav:sync', () => {
+      syncVisibilityAndActive()
+    })
+
+    if (!syncVisibilityAndActive()) return
+
+    const initialHash = window.location.hash.replace(/^#/, '')
+    if (initialHash && hasVisibleSection(initialHash)) {
+      setActive(initialHash)
+    }
+  }
+
+  document.addEventListener('astro:page-load', initResortSectionNav)
+  initResortSectionNav()
+</script>

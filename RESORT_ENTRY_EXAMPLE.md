@@ -265,6 +265,12 @@ externalContent:
 
 範例滑雪場位於日本中部山區，具有初學者友善的緩坡、中級者可巡航的長距離雪道，以及進階玩家可挑戰的非壓雪區。此段是 Markdown body，可作為雪場頁面的概要說明。
 ```
+## 每日預估降雪量
+
+- 在 `snowWeather.forecast` 對應日期填入 `snowfallCm: 4`，網頁會顯示 `4 cm`。欄位填非負數，可用小數，單位由網頁加上。
+- 有明確的 0 公分預報時填 `snowfallCm: 0`。來源沒有提供數值時，省略該欄位，網頁會顯示 `—`。
+- `snowDepth` 填觀測到的積雪深度，`snowfallCm` 填當天預報的新降雪量。日期只寫月日時，頁面會用 `updatedAt` 判斷年份。
+
 ## `rjOpinion` Markdown 範例
 
 可以直接寫成：

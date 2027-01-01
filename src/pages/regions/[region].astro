@@ -5,7 +5,7 @@ import ListingFilterNav from '../../components/ListingFilterNav.astro'
 import ResortSearchResults from '../../components/ResortSearchResults.astro'
 import { regions } from '../../data/regions'
 import { getPrefectureStats, getTagStats } from '../../utils/resortBrowse'
-import { sortResortsForListing } from '../../utils/resortOrdering'
+import { sortResortsBySnowDepth } from '../../utils/resortOrdering'
 import { getPublishedResorts } from '../../utils/resortCatalog'
 
 export function getStaticPaths() {
@@ -17,7 +17,7 @@ export function getStaticPaths() {
 
 const { region } = Astro.props
 const publishedResorts = await getPublishedResorts()
-const resorts = sortResortsForListing(
+const resorts = sortResortsBySnowDepth(
   publishedResorts.filter((resort) => resort.data.region === region.key),
 )
 const prefectureStats = getPrefectureStats(resorts)
