@@ -78,6 +78,11 @@ export const getJapanDate = (now = new Date()) =>
     timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit',
   }).format(now)
 
+// Before 18:00 JST, the latest eligible forecast day is yesterday.
+// Japan has no daylight saving time, so shifting by 18 hours also handles year rollover.
+export const getJapanSnowDepthDate = (now = new Date()) =>
+  getJapanDate(new Date(now.getTime() - 18 * 60 * 60 * 1000))
+
 export const getSnowDepthSeries = (weather?: SnowDepthWeather): SnowDepthSeries | undefined => {
   const measured = getSnowDepthCentimeters(weather?.snowDepth)
   if (measured === undefined) return undefined
@@ -92,12 +97,13 @@ export const getSnowDepthSeries = (weather?: SnowDepthWeather): SnowDepthSeries 
     const date = getForecastCalendarDate(day.date, weather?.updatedAt)
     if (date) forecasts.set(date, day.snowfallCm)
   }
-  // Starting on the next display date, include the snapshot date's forecast
-  // when available. The snapshot itself remains the original reported depth.
+  // Include the snapshot day's forecast when available, starting at 18:00 JST.
+  // Before that cutoff, the display falls back to the original reported depth.
   const firstDaySnowfall = forecasts.get(measuredDate)
   let total = Number(measured)
   if (firstDaySnowfall !== undefined && Number.isFinite(firstDaySnowfall) && firstDaySnowfall >= 0) {
     total += firstDaySnowfall
+    estimates[measuredDate] = Math.floor(total / 5) * 5
   }
   const cursor = new Date(measuredDate + 'T00:00:00Z')
   // Later missing forecast amounts stop the projection; do not treat them as zero.
@@ -112,8 +118,8 @@ export const getSnowDepthSeries = (weather?: SnowDepthWeather): SnowDepthSeries 
   return { measured, measuredDate, estimates }
 }
 
-export const getSnowDepthDisplay = (series: SnowDepthSeries, today = getJapanDate()) => {
-  const estimate = series.estimates[today]
+export const getSnowDepthDisplay = (series: SnowDepthSeries, eligibleDate = getJapanSnowDepthDate()) => {
+  const estimate = series.estimates[eligibleDate]
   const estimated = estimate !== undefined
   const reportedDate = series.measuredDate ? `（${series.measuredDate}）` : ''
   return {

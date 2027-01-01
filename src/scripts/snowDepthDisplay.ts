@@ -1,15 +1,15 @@
-import { getJapanDate, getSnowDepthDisplay, type SnowDepthSeries } from '../utils/resortDetail'
+import { getJapanSnowDepthDate, getSnowDepthDisplay, type SnowDepthSeries } from '../utils/resortDetail'
 
 let previousDate: string | undefined
 
 export function refreshSnowDepths() {
-  const today = getJapanDate()
-  if (previousDate === today) return
-  previousDate = today
+  const eligibleDate = getJapanSnowDepthDate()
+  if (previousDate === eligibleDate) return
+  previousDate = eligibleDate
 
   for (const element of document.querySelectorAll<HTMLElement>('[data-snow-depth-series]')) {
     const series = JSON.parse(element.dataset.snowDepthSeries!) as SnowDepthSeries
-    const display = getSnowDepthDisplay(series, today)
+    const display = getSnowDepthDisplay(series, eligibleDate)
     element.dataset.snowDepthValue = display.value
     const value = element.querySelector<HTMLElement>('[data-snow-depth-number]')
     if (value) value.textContent = display.value

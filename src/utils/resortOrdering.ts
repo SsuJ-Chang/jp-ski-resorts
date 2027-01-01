@@ -1,7 +1,7 @@
 import { resortListingOrder } from '../data/resortListingOrder'
 import type { ResortEntry } from './resorts'
 import { getResortPrefecture } from './resortBrowse'
-import { getSnowDepthSeries, getSnowDepthDisplay } from './resortDetail'
+import { getSnowDepthSeries, getSnowDepthDisplay, getJapanSnowDepthDate } from './resortDetail'
 
 const collatorZh = new Intl.Collator('zh-Hant-TW', {
   numeric: true,
@@ -58,10 +58,11 @@ export function sortResortsForListing(resorts: ResortEntry[]) {
 }
 
 export function sortResortsBySnowDepth(resorts: ResortEntry[]) {
+  const eligibleDate = getJapanSnowDepthDate()
   return sortResortsForListing(resorts)
     .map((resort) => {
       const series = getSnowDepthSeries(resort.data.snowWeather)
-      return { resort, depth: series ? Number(getSnowDepthDisplay(series).value) : -1 }
+      return { resort, depth: series ? Number(getSnowDepthDisplay(series, eligibleDate).value) : -1 }
     })
     .toSorted((a, b) => b.depth - a.depth)
     .map(({ resort }) => resort)
